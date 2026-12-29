@@ -43,6 +43,28 @@
       "STATUS": "Status",
       "ORDER_BY": "Sortieren nach"
     },
+    "SORT_MENU": {
+      "GROUPS": {
+        "LAST_ACTIVITY": "Letzte Aktivität",
+        "LAST_MESSAGE": "Letzte Nachricht",
+        "DATE_CREATED": "Erstellungsdatum",
+        "PRIORITY": "Priorität",
+        "UNREAD_COUNT": "Anzahl ungelesen",
+        "PENDING_RESPONSE": "Ausstehende Antwort"
+      },
+      "ORDERS": {
+        "MOST_RECENT": "Neueste zuerst",
+        "LEAST_RECENT": "Älteste zuerst",
+        "NEWEST_CONVERSATION": "Neueste Konversation zuerst",
+        "OLDEST_CONVERSATION": "Älteste Konversation zuerst",
+        "HIGHEST_PRIORITY": "Höchste Priorität zuerst",
+        "LOWEST_PRIORITY": "Niedrigste Priorität zuerst",
+        "PRIORITY_THEN_AGE": "Höchste Priorität, dann älteste",
+        "HIGHEST_UNREAD": "Meiste zuerst",
+        "LONGEST_WAITING": "Am längsten wartend zuerst",
+        "SHORTEST_WAITING": "Am kürzesten wartend zuerst"
+      }
+    },
     "CHAT_TIME_STAMP": {
       "CREATED": {
         "OLDEST": "Erstellt am:"
@@ -59,10 +81,10 @@
         "TEXT": "Letzte Aktivität: Neueste zuerst"
       },
       "last_message_at_desc": {
-        "TEXT": "Last message: Newest first"
+        "TEXT": "Letzte Nachricht: neueste zuerst"
       },
       "last_message_at_asc": {
-        "TEXT": "Last message: Oldest first"
+        "TEXT": "Letzte Nachricht: älteste zuerst"
       },
       "created_at_desc": {
         "TEXT": "Erstellt am: Neueste zuerst"
@@ -83,7 +105,7 @@
         "TEXT": "Ausstehende Antwort: Kürzeste zuerst"
       },
       "priority_desc_created_at_asc": {
-        "TEXT": "Priority: Highest first, Created: Oldest first"
+        "TEXT": "Priorität: höchste zuerst, erstellt: älteste zuerst"
       },
       "unread": {
         "TEXT": "Ungelesene: höchste Anzahl zuerst"
@@ -115,7 +137,7 @@
         "CONTENT": "Geteilter Kontakt"
       },
       "embed": {
-        "CONTENT": "Embedded content"
+        "CONTENT": "Eingebetteter Inhalt"
       }
     },
     "CHAT_SORT_BY_FILTER": {

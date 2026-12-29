@@ -2,16 +2,16 @@
   "AGENT_BOTS": {
     "HEADER": "Bots",
     "LOADING_EDITOR": "Lade Editor...",
-    "DESCRIPTION": "Agent Bots are like the most fabulous members of your team. They can handle the small stuff, so you can focus on the stuff that matters. Give them a try. You can manage your bots from this page or create new ones using the 'Add Bot' button.",
-    "LEARN_MORE": "Learn about agent bots",
-    "COUNT": "{n} bot | {n} bots",
-    "SEARCH_PLACEHOLDER": "Search bots...",
-    "NO_RESULTS": "No bots found matching your search",
-    "GLOBAL_BOT": "System bot",
+    "DESCRIPTION": "Agenten-Bots sind besonders fleißige Mitglieder Ihres Teams. Sie erledigen die kleinen Dinge, damit Sie sich auf das Wesentliche konzentrieren können. Probieren Sie es aus. Auf dieser Seite verwalten Sie Ihre Bots oder legen über „Bot hinzufügen“ neue an.",
+    "LEARN_MORE": "Mehr über Agenten-Bots erfahren",
+    "COUNT": "{n} Bot | {n} Bots",
+    "SEARCH_PLACEHOLDER": "Bots suchen...",
+    "NO_RESULTS": "Keine passenden Bots gefunden",
+    "GLOBAL_BOT": "System-Bot",
     "GLOBAL_BOT_BADGE": "System",
     "AVATAR": {
-      "SUCCESS_DELETE": "Bot avatar deleted successfully",
-      "ERROR_DELETE": "Error deleting bot avatar, please try again"
+      "SUCCESS_DELETE": "Bot-Avatar erfolgreich gelöscht",
+      "ERROR_DELETE": "Fehler beim Löschen des Bot-Avatars, bitte versuchen Sie es erneut"
     },
     "BOT_CONFIGURATION": {
       "TITLE": "Agenten-Bot auswählen",
@@ -25,7 +25,7 @@
       "SELECT_PLACEHOLDER": "Bot auswählen"
     },
     "ADD": {
-      "TITLE": "Add Bot",
+      "TITLE": "Bot hinzufügen",
       "CANCEL_BUTTON_TEXT": "Stornieren",
       "API": {
         "SUCCESS_MESSAGE": "Bot erfolgreich hinzugefügt.",
@@ -33,10 +33,10 @@
       }
     },
     "LIST": {
-      "404": "No bots found. You can create a bot by clicking the 'Add Bot' button.",
+      "404": "Keine Bots gefunden. Über „Bot hinzufügen“ können Sie einen Bot anlegen.",
       "LOADING": "Bots werden geladen...",
       "TABLE_HEADER": {
-        "DETAILS": "Bot Details",
+        "DETAILS": "Bot-Details",
         "URL": "Webhook-URL",
         "ACTIONS": "Aktionen"
       }
@@ -46,7 +46,7 @@
       "TITLE": "Bot löschen",
       "CONFIRM": {
         "TITLE": "Löschung bestätigen",
-        "MESSAGE": "Are you sure you want to delete {name}?",
+        "MESSAGE": "Möchten Sie {name} wirklich löschen?",
         "YES": "Ja, löschen",
         "NO": "Nein, behalten"
       },
@@ -64,29 +64,29 @@
       }
     },
     "SECRET": {
-      "LABEL": "Webhook Secret",
-      "COPY": "Copy secret to clipboard",
-      "COPY_SUCCESS": "Secret copied to clipboard",
-      "TOGGLE": "Toggle secret visibility",
-      "CREATED_DESC": "Use the secret below to verify webhook signatures. Please copy it now, you can also find it later in the bot settings.",
-      "DONE": "Done",
-      "RESET_SUCCESS": "Webhook secret regenerated successfully",
-      "RESET_ERROR": "Unable to regenerate webhook secret. Please try again"
+      "LABEL": "Webhook-Geheimnis",
+      "COPY": "Geheimnis in die Zwischenablage kopieren",
+      "COPY_SUCCESS": "Geheimnis in die Zwischenablage kopiert",
+      "TOGGLE": "Geheimnis ein-/ausblenden",
+      "CREATED_DESC": "Mit dem folgenden Geheimnis prüfen Sie Webhook-Signaturen. Bitte kopieren Sie es jetzt, Sie finden es später auch in den Bot-Einstellungen.",
+      "DONE": "Fertig",
+      "RESET_SUCCESS": "Webhook-Geheimnis erfolgreich neu erzeugt",
+      "RESET_ERROR": "Webhook-Geheimnis konnte nicht neu erzeugt werden. Bitte versuchen Sie es erneut"
     },
     "ACCESS_TOKEN": {
       "TITLE": "Zugangstoken",
-      "DESCRIPTION": "Copy the access token and save it securely",
-      "COPY_SUCCESSFUL": "Access token copied to clipboard",
-      "RESET_SUCCESS": "Access token regenerated successfully",
-      "RESET_ERROR": "Unable to regenerate access token. Please try again"
+      "DESCRIPTION": "Kopieren Sie das Zugriffstoken und bewahren Sie es sicher auf",
+      "COPY_SUCCESSFUL": "Zugriffstoken in die Zwischenablage kopiert",
+      "RESET_SUCCESS": "Zugriffstoken erfolgreich neu erzeugt",
+      "RESET_ERROR": "Zugriffstoken konnte nicht neu erzeugt werden. Bitte versuchen Sie es erneut"
     },
     "FORM": {
       "AVATAR": {
-        "LABEL": "Bot avatar"
+        "LABEL": "Bot-Avatar"
       },
       "NAME": {
         "LABEL": "Bot Name",
-        "PLACEHOLDER": "Enter bot name",
+        "PLACEHOLDER": "Bot-Namen eingeben",
         "REQUIRED": "Bot Name ist erforderlich"
       },
       "DESCRIPTION": {
@@ -96,19 +96,19 @@
       "WEBHOOK_URL": {
         "LABEL": "Webhook-URL",
         "PLACEHOLDER": "https://example.com/webhook",
-        "REQUIRED": "Webhook URL is required"
+        "REQUIRED": "Webhook-URL ist erforderlich"
       },
       "ERRORS": {
         "NAME": "Bot Name ist erforderlich",
-        "URL": "Webhook URL is required",
-        "VALID_URL": "Please enter a valid URL starting with http:// or https://"
+        "URL": "Webhook-URL ist erforderlich",
+        "VALID_URL": "Bitte geben Sie eine gültige URL ein, die mit http:// oder https:// beginnt"
       },
       "CANCEL": "Stornieren",
-      "CREATE": "Create Bot",
-      "UPDATE": "Update Bot"
+      "CREATE": "Bot erstellen",
+      "UPDATE": "Bot aktualisieren"
     },
     "WEBHOOK": {
-      "DESCRIPTION": "Configure a webhook bot to integrate with your custom services. The bot will receive and process events from conversations and can respond to them."
+      "DESCRIPTION": "Richten Sie einen Webhook-Bot ein, um eigene Dienste anzubinden. Der Bot empfängt und verarbeitet Ereignisse aus Konversationen und kann darauf antworten."
     },
     "TYPES": {
       "WEBHOOK": "Webhook Bot"

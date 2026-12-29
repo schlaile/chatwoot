@@ -2,12 +2,12 @@
   "AUTOMATION": {
     "HEADER": "Automatisierung",
     "DESCRIPTION": "Mittels Automatisierung können bestehende Prozesse ersetzt und rationalisiert werden, die manuellen Aufwand erfordern, z. B. das Hinzufügen von Etiketten und die Zuweisung von Gesprächen an den am besten geeigneten Agenten. So kann sich das Team auf seine Stärken konzentrieren und gleichzeitig den Zeitaufwand für Routineaufgaben reduzieren.",
-    "LEARN_MORE": "Learn more about automation",
-    "COUNT": "{n} automation | {n} automations",
-    "HEADER_BTN_TXT": "Create Automation",
+    "LEARN_MORE": "Mehr über Automatisierung erfahren",
+    "COUNT": "{n} Automatisierung | {n} Automatisierungen",
+    "HEADER_BTN_TXT": "Automatisierung erstellen",
     "LOADING": "Automatisierungsregeln abrufen",
-    "SEARCH_PLACEHOLDER": "Search automation rules...",
-    "NO_RESULTS": "No automation rules found matching your search",
+    "SEARCH_PLACEHOLDER": "Automatisierungsregeln suchen...",
+    "NO_RESULTS": "Keine passenden Automatisierungsregeln gefunden",
     "ADD": {
       "TITLE": "Automatisierungsregel hinzufügen",
       "SUBMIT": "Erstellen",
@@ -153,7 +153,7 @@
       "CONTACT_CUSTOM_ATTR_LABEL": "Benutzerdefinierte Kontakt-Attribute",
       "CONVERSATION_CUSTOM_ATTR_LABEL": "Benutzerdefinierte Konversations-Attribute",
       "PLACEHOLDERS": {
-        "CAPTAIN": "Describe what to look for, e.g. customer wants to cancel"
+        "CAPTAIN": "Beschreiben Sie, worauf geachtet werden soll, z. B. Kunde möchte kündigen"
       }
     },
     "ACTION": {
@@ -162,7 +162,7 @@
       "TEAM_DROPDOWN_PLACEHOLDER": "Teams auswählen",
       "EMAIL_INPUT_PLACEHOLDER": "E-Mail eingeben",
       "URL_INPUT_PLACEHOLDER": "URL eingeben",
-      "INSERT_CONTACT_EMAIL": "Use contact's email",
+      "INSERT_CONTACT_EMAIL": "E-Mail-Adresse des Kontakts verwenden",
       "WHATSAPP_TEMPLATE": {
         "INBOX_LABEL": "WhatsApp inbox",
         "INBOX_PLACEHOLDER": "Posteingang auswählen",
@@ -203,36 +203,36 @@
     "EVENTS": {
       "CONVERSATION_CREATED": "Konversation erstellt",
       "CONVERSATION_UPDATED": "Konversation aktualisiert",
-      "MESSAGE_CREATED": "Message Created",
-      "CONVERSATION_RESOLVED": "Conversation Resolved",
-      "CONVERSATION_OPENED": "Conversation Opened",
+      "MESSAGE_CREATED": "Nachricht erstellt",
+      "CONVERSATION_RESOLVED": "Konversation gelöst",
+      "CONVERSATION_OPENED": "Konversation geöffnet",
       "MONITOR_MATCHED": "Monitor Matched"
     },
     "ACTIONS": {
-      "ASSIGN_AGENT": "Assign to Agent",
-      "ASSIGN_TEAM": "Assign a Team",
-      "REMOVE_ASSIGNED_AGENT": "Remove Assigned Agent",
-      "REMOVE_ASSIGNED_TEAM": "Remove Assigned Team",
-      "ADD_LABEL": "Add a Label",
-      "REMOVE_LABEL": "Remove a Label",
-      "SEND_EMAIL_TO_TEAM": "Send an Email to Team",
-      "SEND_EMAIL_TRANSCRIPT": "Send an Email Transcript",
+      "ASSIGN_AGENT": "Agent zuweisen",
+      "ASSIGN_TEAM": "Team zuweisen",
+      "REMOVE_ASSIGNED_AGENT": "Zugewiesenen Agent entfernen",
+      "REMOVE_ASSIGNED_TEAM": "Zugewiesenes Team entfernen",
+      "ADD_LABEL": "Label hinzufügen",
+      "REMOVE_LABEL": "Label entfernen",
+      "SEND_EMAIL_TO_TEAM": "E-Mail an Team senden",
+      "SEND_EMAIL_TRANSCRIPT": "Verlauf per E-Mail senden",
       "MUTE_CONVERSATION": "Unterhaltung stummschalten",
       "SNOOZE_CONVERSATION": "Snooze-Konversation",
       "RESOLVE_CONVERSATION": "Unterhaltung als gelöst kennzeichnen",
-      "SEND_WEBHOOK_EVENT": "Send Webhook Event",
-      "SEND_ATTACHMENT": "Send Attachment",
-      "SEND_MESSAGE": "Send a Message",
-      "ADD_PRIVATE_NOTE": "Add a Private Note",
+      "SEND_WEBHOOK_EVENT": "Webhook-Ereignis senden",
+      "SEND_ATTACHMENT": "Anhang senden",
+      "SEND_MESSAGE": "Nachricht senden",
+      "ADD_PRIVATE_NOTE": "Private Notiz hinzufügen",
       "SEND_WHATSAPP_TEMPLATE": "Send a WhatsApp Template",
       "CHANGE_PRIORITY": "Priorität ändern",
-      "ADD_SLA": "Add SLA",
+      "ADD_SLA": "SLA hinzufügen",
       "OPEN_CONVERSATION": "Unterhaltung öffnen",
-      "PENDING_CONVERSATION": "Mark conversation as pending"
+      "PENDING_CONVERSATION": "Konversation als ausstehend markieren"
     },
     "MESSAGE_TYPES": {
-      "INCOMING": "Incoming Message",
-      "OUTGOING": "Outgoing Message"
+      "INCOMING": "Eingehende Nachricht",
+      "OUTGOING": "Ausgehende Nachricht"
     },
     "PRIORITY_TYPES": {
       "NONE": "Keine",
@@ -242,19 +242,19 @@
       "URGENT": "Dringend"
     },
     "ATTRIBUTES": {
-      "MESSAGE_TYPE": "Message Type",
+      "MESSAGE_TYPE": "Nachrichtentyp",
       "PRIVATE_NOTE": "Private Notiz",
-      "MESSAGE_CONTAINS": "Message Content",
+      "MESSAGE_CONTAINS": "Nachrichteninhalt",
       "EMAIL": "E-Mail",
       "INBOX": "Posteingang",
-      "CONVERSATION_LANGUAGE": "Conversation Language",
+      "CONVERSATION_LANGUAGE": "Sprache der Konversation",
       "PHONE_NUMBER": "Telefonnummer",
       "STATUS": "Status",
       "BROWSER_LANGUAGE": "Browsersprache",
-      "MAIL_SUBJECT": "Email Subject",
+      "MAIL_SUBJECT": "E-Mail-Betreff",
       "COUNTRY_NAME": "Land",
       "COMPANY_NAME": "Firma",
-      "REFERER_LINK": "Referrer Link",
+      "REFERER_LINK": "Referrer-Link",
       "ASSIGNEE_NAME": "Zugewiesener",
       "TEAM_NAME": "Team",
       "PRIORITY": "Priorität",

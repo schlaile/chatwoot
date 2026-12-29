@@ -8,7 +8,7 @@
       "NO_NOTIFICATIONS": "Keine Benachrichtigungen",
       "NOTE": "Benachrichtigungen aus allen abonnierten Posteingängen",
       "NO_MESSAGES_AVAILABLE": "Hoppla! Nachrichten konnten nicht abgerufen werden",
-      "CONVERSATION_UNAVAILABLE": "Conversation no longer available",
+      "CONVERSATION_UNAVAILABLE": "Konversation nicht mehr verfügbar",
       "SNOOZED_UNTIL": "Stummschalten bis",
       "SNOOZED_UNTIL_TOMORROW": "Schlummern bis morgen",
       "SNOOZED_UNTIL_NEXT_WEEK": "Schlummern bis nächste Woche"
@@ -77,21 +77,21 @@
       "DELETE_ALL_READ": "Alle gelesenen Benachrichtigungen gelöscht"
     },
     "REAUTHORIZE": {
-      "TITLE": "Reauthorization Required",
-      "DESCRIPTION": "Your WhatsApp connection has expired. Please reconnect to continue receiving and sending messages.",
-      "BUTTON_TEXT": "Reconnect WhatsApp",
+      "TITLE": "Erneute Autorisierung nötig",
+      "DESCRIPTION": "Ihre WhatsApp-Verbindung ist abgelaufen. Bitte verbinden Sie sich neu, um weiter Nachrichten zu empfangen und zu senden.",
+      "BUTTON_TEXT": "WhatsApp neu verbinden",
       "LOADING_FACEBOOK": "Loading Facebook SDK...",
-      "SUCCESS": "WhatsApp reconnected successfully",
-      "ERROR": "Failed to reconnect WhatsApp. Please try again.",
+      "SUCCESS": "WhatsApp erfolgreich neu verbunden",
+      "ERROR": "WhatsApp konnte nicht neu verbunden werden. Bitte versuchen Sie es erneut.",
       "WHATSAPP_APP_ID_MISSING": "WhatsApp App ID is not configured. Please contact your administrator.",
       "WHATSAPP_CONFIG_ID_MISSING": "WhatsApp Configuration ID is not configured. Please contact your administrator.",
-      "CONFIGURATION_ERROR": "Configuration error occurred during reauthorization.",
+      "CONFIGURATION_ERROR": "Bei der erneuten Autorisierung ist ein Konfigurationsfehler aufgetreten.",
       "FACEBOOK_LOAD_ERROR": "Failed to load Facebook SDK. Please try again.",
       "TROUBLESHOOTING": {
-        "TITLE": "Troubleshooting",
-        "POPUP_BLOCKED": "Ensure pop-ups are allowed for this site",
-        "COOKIES": "Third-party cookies must be enabled",
-        "ADMIN_ACCESS": "You need admin access to the WhatsApp Business Account"
+        "TITLE": "Fehlerbehebung",
+        "POPUP_BLOCKED": "Pop-ups müssen für diese Seite erlaubt sein",
+        "COOKIES": "Cookies von Drittanbietern müssen aktiviert sein",
+        "ADMIN_ACCESS": "Sie benötigen Administratorrechte für das WhatsApp-Business-Konto"
       }
     }
   }

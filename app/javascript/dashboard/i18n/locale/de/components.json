@@ -4,15 +4,15 @@
     "CURRENT_PAGE_INFO": "{currentPage} of {totalPages} pages"
   },
   "COMBOBOX": {
-    "PLACEHOLDER": "Select an option...",
-    "EMPTY_SEARCH_RESULTS": "No items found for the search term `{searchTerm}`",
+    "PLACEHOLDER": "Option auswählen...",
+    "EMPTY_SEARCH_RESULTS": "Keine Einträge für den Suchbegriff `{searchTerm}` gefunden",
     "EMPTY_STATE": "Keine Ergebnisse gefunden.",
     "LOADING": "Laden...",
-    "SEARCH_PLACEHOLDER": "Search...",
-    "MORE": "+{count} more"
+    "SEARCH_PLACEHOLDER": "Suchen...",
+    "MORE": "+{count} weitere"
   },
   "DROPDOWN_MENU": {
-    "SEARCH_PLACEHOLDER": "Search...",
+    "SEARCH_PLACEHOLDER": "Suchen...",
     "EMPTY_STATE": "Keine Ergebnisse gefunden.",
     "SEARCHING": "Suchen..."
   },
@@ -23,8 +23,8 @@
     }
   },
   "PHONE_INPUT": {
-    "SEARCH_PLACEHOLDER": "Search country",
-    "ERROR": "Phone number should be empty or in E.164 format",
+    "SEARCH_PLACEHOLDER": "Land suchen",
+    "ERROR": "Die Telefonnummer muss leer oder im E.164-Format sein",
     "DIAL_CODE_ERROR": "Bitte wählen Sie die Landesvorwahl aus der Liste"
   },
   "THUMBNAIL": {
@@ -33,60 +33,61 @@
     }
   },
   "BREADCRUMB": {
-    "ARIA_LABEL": "Breadcrumb"
+    "ARIA_LABEL": "Navigationspfad"
   },
   "SWITCH": {
-    "TOGGLE": "Toggle switch"
+    "TOGGLE": "Umschalten"
   },
   "LABEL": {
-    "TAG_BUTTON": "tag"
+    "TAG_BUTTON": "Tag"
   },
   "FEATURE_ANNOUNCEMENT": {
-    "BADGE": "New",
-    "DISMISS": "Got it",
-    "PREVIOUS": "Previous",
-    "NEXT": "Next",
-    "DISMISS_HINT": "Press {key} to close",
+    "BADGE": "Neu",
+    "DISMISS": "Verstanden",
+    "PREVIOUS": "Zurück",
+    "NEXT": "Weiter",
+    "DISMISS_HINT": "Mit {key} schließen",
     "ESCAPE_KEY": "Esc",
     "CLOSE": "Schließen"
   },
   "FEATURE_SPOTLIGHT": {
     "LEARN_MORE": "Mehr erfahren",
-    "WATCH_VIDEO": "Watch video"
+    "WATCH_VIDEO": "Video ansehen"
   },
   "DURATION_INPUT": {
-    "MINUTES": "Minutes",
-    "HOURS": "Hours",
-    "DAYS": "Days",
-    "PLACEHOLDER": "Enter duration"
+    "MINUTES": "Minuten",
+    "HOURS": "Stunden",
+    "DAYS": "Tage",
+    "PLACEHOLDER": "Dauer eingeben"
   },
   "CHANNEL_SELECTOR": {
-    "COMING_SOON": "Coming Soon!"
+    "NEEDS_CARD": "Karte hinzufügen",
+    "COMING_SOON": "Demnächst!"
   },
   "SLASH_COMMANDS": {
-    "HEADING_1": "Heading 1",
-    "HEADING_2": "Heading 2",
-    "HEADING_3": "Heading 3",
-    "BOLD": "Bold",
-    "ITALIC": "Italic",
-    "STRIKETHROUGH": "Strikethrough",
+    "HEADING_1": "Überschrift 1",
+    "HEADING_2": "Überschrift 2",
+    "HEADING_3": "Überschrift 3",
+    "BOLD": "Fett",
+    "ITALIC": "Kursiv",
+    "STRIKETHROUGH": "Durchgestrichen",
     "CODE": "Code",
-    "BULLET_LIST": "Bullet List",
-    "ORDERED_LIST": "Ordered List",
-    "TABLE": "Table",
+    "BULLET_LIST": "Aufzählung",
+    "ORDERED_LIST": "Nummerierte Liste",
+    "TABLE": "Tabelle",
     "IMAGE": "Bild",
     "VIDEO": "Video",
     "DIVIDER": "Trennlinie"
   },
   "VIDEO_EMBED": {
-    "TAB_EMBED": "Embed link",
-    "TAB_UPLOAD": "Upload",
+    "TAB_EMBED": "Link einbetten",
+    "TAB_UPLOAD": "Hochladen",
     "PLACEHOLDER": "Videolink einfügen",
     "HINT": "Funktioniert mit Links zu YouTube, Vimeo, Loom, Wistia, Arcade, Bunny, CodePen und GuideJar sowie mit mp4-Links",
     "ERROR": "Das sieht nicht nach einem unterstützten Videolink aus",
-    "UPLOAD_LABEL": "Choose a video file",
-    "UPLOAD_HINT": "MP4 · up to {size}MB · or drop it here",
-    "UPLOAD_ERROR": "Only MP4 files can be uploaded",
+    "UPLOAD_LABEL": "Videodatei auswählen",
+    "UPLOAD_HINT": "MP4 · bis zu {size} MB · oder hierher ziehen",
+    "UPLOAD_ERROR": "Nur MP4-Dateien können hochgeladen werden",
     "ADD": "Einbetten",
     "CANCEL": "Abbrechen"
   }

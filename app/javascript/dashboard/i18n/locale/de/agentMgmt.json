@@ -9,13 +9,13 @@
       "ADMINISTRATOR": "Administrator",
       "AGENT": "Agent"
     },
-    "COUNT": "{n} agent | {n} agents",
+    "COUNT": "{n} Agent | {n} Agenten",
     "LIST": {
       "404": "Diesem Konto sind keine Agenten zugeordnet",
       "TITLE": "Verwalten Sie Agenten in Ihrem Team",
       "DESC": "Sie können Agenten zu / in Ihrem Team hinzufügen / entfernen.",
       "NAME": "Name",
-      "EMAIL": "EMAIL",
+      "EMAIL": "E-MAIL",
       "STATUS": "Status",
       "ACTIONS": "Aktionen",
       "VERIFIED": "Verifiziert",
@@ -98,7 +98,7 @@
       }
     },
     "SEARCH_PLACEHOLDER": "Agenten suchen...",
-    "NO_RESULTS": "No agents found matching your search",
+    "NO_RESULTS": "Keine passenden Agenten gefunden",
     "SEARCH": {
       "NO_RESULTS": "Keine Ergebnisse gefunden."
     },

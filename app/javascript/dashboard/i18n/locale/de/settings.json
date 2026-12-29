@@ -36,28 +36,28 @@
         }
       },
       "INTERFACE_SECTION": {
-        "TITLE": "Interface",
-        "NOTE": "Customize the look and feel of your Chatwoot dashboard.",
+        "TITLE": "Oberfläche",
+        "NOTE": "Passen Sie das Aussehen Ihres Chatwoot-Dashboards an.",
         "FONT_SIZE": {
-          "TITLE": "Font size",
-          "NOTE": "Adjust the text size across the dashboard based on your preference.",
-          "UPDATE_SUCCESS": "Your font settings have been updated successfully",
-          "UPDATE_ERROR": "There is an error while updating the font settings, please try again",
+          "TITLE": "Schriftgröße",
+          "NOTE": "Passen Sie die Textgröße im Dashboard nach Ihren Wünschen an.",
+          "UPDATE_SUCCESS": "Ihre Schrifteinstellungen wurden erfolgreich aktualisiert",
+          "UPDATE_ERROR": "Beim Aktualisieren der Schrifteinstellungen ist ein Fehler aufgetreten, bitte versuchen Sie es erneut",
           "OPTIONS": {
-            "SMALLER": "Smaller",
-            "SMALL": "Small",
+            "SMALLER": "Kleiner",
+            "SMALL": "Klein",
             "DEFAULT": "Standard",
-            "LARGE": "Large",
-            "LARGER": "Larger",
-            "EXTRA_LARGE": "Extra Large"
+            "LARGE": "Groß",
+            "LARGER": "Größer",
+            "EXTRA_LARGE": "Sehr groß"
           }
         },
         "LANGUAGE": {
-          "TITLE": "Preferred Language",
-          "NOTE": "Choose the language you want to use.",
-          "UPDATE_SUCCESS": "Your Language settings have been updated successfully",
-          "UPDATE_ERROR": "There is an error while updating the language settings, please try again",
-          "USE_ACCOUNT_DEFAULT": "Use account default"
+          "TITLE": "Bevorzugte Sprache",
+          "NOTE": "Wählen Sie die Sprache, die Sie verwenden möchten.",
+          "UPDATE_SUCCESS": "Ihre Spracheinstellungen wurden erfolgreich aktualisiert",
+          "UPDATE_ERROR": "Beim Aktualisieren der Spracheinstellungen ist ein Fehler aufgetreten, bitte versuchen Sie es erneut",
+          "USE_ACCOUNT_DEFAULT": "Kontostandard verwenden"
         }
       },
       "MESSAGE_SIGNATURE_SECTION": {
@@ -69,7 +69,7 @@
         "IMAGE_UPLOAD_ERROR": "Bild konnte nicht hochgeladen werden! Versuchen Sie es erneut",
         "IMAGE_UPLOAD_SUCCESS": "Bild erfolgreich hinzugefügt. Bitte klicken Sie auf Speichern, um die Signatur zu speichern",
         "IMAGE_UPLOAD_SIZE_ERROR": "Bildgröße sollte kleiner als {size}MB sein",
-        "INLINE_IMAGE_WARNING": "Pasted inline images were removed. Please use the image upload button to add images to your signature."
+        "INLINE_IMAGE_WARNING": "Eingefügte Bilder wurden entfernt. Bitte fügen Sie Bilder über die Schaltfläche zum Hochladen in Ihre Signatur ein."
       },
       "MESSAGE_SIGNATURE": {
         "LABEL": "Nachrichten-Signatur",
@@ -82,9 +82,9 @@
         "BTN_TEXT": "Passwort ändern"
       },
       "SECURITY_SECTION": {
-        "TITLE": "Security",
-        "NOTE": "Manage additional security features for your account.",
-        "MFA_BUTTON": "Manage Two-Factor Authentication"
+        "TITLE": "Sicherheit",
+        "NOTE": "Verwalten Sie weitere Sicherheitsfunktionen für Ihr Konto.",
+        "MFA_BUTTON": "Zwei-Faktor-Authentifizierung verwalten"
       },
       "SESSIONS_SECTION": {
         "TITLE": "Aktive Sitzungen",
@@ -103,38 +103,42 @@
         "PAID_PLAN_NOTE": "API-Zugriffstoken sind in kostenpflichtigen Tarifen verfügbar.",
         "COPY": "Kopieren",
         "RESET": "Zurücksetzen",
-        "CONFIRM_RESET": "Are you sure?",
-        "CONFIRM_HINT": "Click again to confirm",
-        "RESET_SUCCESS": "Access token regenerated successfully",
-        "RESET_ERROR": "Unable to regenerate access token. Please try again"
+        "CONFIRM_RESET": "Sind Sie sicher?",
+        "CONFIRM_HINT": "Zum Bestätigen erneut klicken",
+        "RESET_SUCCESS": "Zugriffstoken erfolgreich neu erzeugt",
+        "RESET_ERROR": "Zugriffstoken konnte nicht neu erzeugt werden. Bitte versuchen Sie es erneut"
       },
       "AUDIO_NOTIFICATIONS_SECTION": {
-        "TITLE": "Audio Alerts",
-        "NOTE": "Enable audio alerts in dashboard for new messages and conversations.",
-        "PLAY": "Play sound",
+        "TITLE": "Tonsignale",
+        "NOTE": "Tonsignale im Dashboard für neue Nachrichten und Konversationen aktivieren.",
+        "PLAY": "Ton abspielen",
         "ALERT_TYPES": {
           "NONE": "Keine",
           "MINE": "Zugewiesen",
           "ALL": "Alle",
-          "ASSIGNED": "My assigned conversations",
-          "UNASSIGNED": "Unassigned conversations",
-          "NOTME": "Open conversations assigned to others"
+          "ASSIGNED": "Mir zugewiesene Konversationen",
+          "UNASSIGNED": "Nicht zugewiesene Konversationen",
+          "NOTME": "Offene Konversationen, die anderen zugewiesen sind"
         },
         "ALERT_COMBINATIONS": {
           "NONE": "You haven't selected any options, you won't receive any audio alerts.",
-          "ASSIGNED": "You'll receive alerts for conversations assigned to you.",
-          "UNASSIGNED": "You'll receive alerts for any unassigned conversations.",
-          "NOTME": "You'll receive alerts for conversations assigned to others.",
-          "ASSIGNED+UNASSIGNED": "You'll receive alerts for your assigned conversations and any unattended ones.",
-          "ASSIGNED+NOTME": "You'll receive alerts for conversations assigned to you and to others, but not for unassigned ones.",
-          "NOTME+UNASSIGNED": "You'll receive alerts for unattended conversations and those assigned to others.",
-          "ASSIGNED+NOTME+UNASSIGNED": "You'll receive alerts for all conversations."
+          "ASSIGNED": "Sie erhalten Signale für Konversationen, die Ihnen zugewiesen sind.",
+          "UNASSIGNED": "Sie erhalten Signale für alle nicht zugewiesenen Konversationen.",
+          "NOTME": "Sie erhalten Signale für Konversationen, die anderen zugewiesen sind.",
+          "ASSIGNED+UNASSIGNED": "Sie erhalten Signale für Ihre zugewiesenen und alle unbeantworteten Konversationen.",
+          "ASSIGNED+NOTME": "Sie erhalten Signale für Konversationen, die Ihnen oder anderen zugewiesen sind, aber nicht für nicht zugewiesene.",
+          "NOTME+UNASSIGNED": "Sie erhalten Signale für unbeantwortete Konversationen und solche, die anderen zugewiesen sind.",
+          "ASSIGNED+NOTME+UNASSIGNED": "Sie erhalten Signale für alle Konversationen."
         },
         "ALERT_TYPE": {
           "TITLE": "Ereignisse für Konversationen zu alarmieren",
           "NONE": "Keine",
           "ASSIGNED": "Zugewiesene Unterhaltungen",
           "ALL_CONVERSATIONS": "Alle Konversationen"
+        },
+        "ASSIGNMENT_ALERTS": {
+          "TITLE": "Signale bei Zuweisungen",
+          "CONVERSATION_ASSIGNED": "Mir wird eine Konversation zugewiesen"
         },
         "DEFAULT_TONE": {
           "TITLE": "Alarmton:"
@@ -144,7 +148,7 @@
           "CONDITION_ONE": "Audio-Alarm nur dann senden, wenn das Browserfenster nicht aktiv ist",
           "CONDITION_TWO": "Sende Benachrichtigungen alle 30 Sekunden, bis alle zugewiesenen Unterhaltungen gelesen werden"
         },
-        "SOUND_PERMISSION_ERROR": "Autoplay is disabled in your browser. To hear alerts automatically, enable sound permission in your browser settings or interact with the page.",
+        "SOUND_PERMISSION_ERROR": "Die automatische Wiedergabe ist in Ihrem Browser deaktiviert. Erlauben Sie Ton in den Browsereinstellungen oder klicken Sie auf die Seite, damit Signale automatisch zu hören sind.",
         "READ_MORE": "Mehr erfahren"
       },
       "EMAIL_NOTIFICATIONS_SECTION": {
@@ -219,7 +223,7 @@
         },
         "SET_AVAILABILITY_SUCCESS": "Verfügbarkeit wurde erfolgreich gesetzt",
         "SET_AVAILABILITY_ERROR": "Verfügbarkeit konnte nicht gesetzt werden, bitte versuchen Sie es erneut",
-        "IMPERSONATING_ERROR": "Cannot change availability while impersonating a user"
+        "IMPERSONATING_ERROR": "Die Verfügbarkeit kann nicht geändert werden, während Sie als eine andere Person angemeldet sind"
       },
       "EMAIL": {
         "LABEL": "Deine Emailadresse",
@@ -245,19 +249,19 @@
   },
   "SIDEBAR_ITEMS": {
     "CHANGE_AVAILABILITY_STATUS": "Ändern",
-    "CHANGE_ACCOUNTS": "Switch account",
-    "SWITCH_ACCOUNT": "Switch account",
-    "CONTACT_SUPPORT": "Contact support",
+    "CHANGE_ACCOUNTS": "Konto wechseln",
+    "SWITCH_ACCOUNT": "Konto wechseln",
+    "CONTACT_SUPPORT": "Support kontaktieren",
     "SELECTOR_SUBTITLE": "Wählen Sie ein Benutzerkonto aus der folgenden Liste",
-    "PROFILE_SETTINGS": "Profile settings",
+    "PROFILE_SETTINGS": "Profileinstellungen",
     "YEAR_IN_REVIEW": "Year in Review",
-    "KEYBOARD_SHORTCUTS": "Keyboard shortcuts",
-    "APPEARANCE": "Change appearance",
-    "SUPER_ADMIN_CONSOLE": "SuperAdmin console",
-    "DOCS": "Read documentation",
-    "CHANGELOG": "Changelog",
-    "CHANGELOG_DISMISS_ALL": "Dismiss all",
-    "LOGOUT": "Log out"
+    "KEYBOARD_SHORTCUTS": "Tastenkürzel",
+    "APPEARANCE": "Darstellung ändern",
+    "SUPER_ADMIN_CONSOLE": "SuperAdmin-Konsole",
+    "DOCS": "Dokumentation lesen",
+    "CHANGELOG": "Änderungsprotokoll",
+    "CHANGELOG_DISMISS_ALL": "Alle ausblenden",
+    "LOGOUT": "Abmelden"
   },
   "APP_GLOBAL": {
     "TRIAL_MESSAGE": "Tage der Testversion verbleibend.",
@@ -267,8 +271,8 @@
     "RESEND_VERIFICATION_MAIL": "Verifizierungs-E-Mail erneut senden",
     "EMAIL_VERIFICATION_SENT": "Verifizierungs-E-Mail wurde versendet. Bitte überprüfen Sie Ihren Posteingang.",
     "IMPERSONATION": {
-      "MESSAGE": "You are impersonating {name} ({email}). Any action you take will appear as this user.",
-      "STOP": "Stop impersonating"
+      "MESSAGE": "Sie sind als {name} ({email}) angemeldet. Alles, was Sie tun, erscheint unter diesem Namen.",
+      "STOP": "Wieder als ich selbst arbeiten"
     },
     "ACCOUNT_SUSPENDED": {
       "TITLE": "Konto gesperrt",
@@ -276,10 +280,10 @@
       "MANAGE_BILLING": "Abrechnung verwalten"
     },
     "NO_ACCOUNTS": {
-      "TITLE": "No account found",
-      "MESSAGE_CLOUD": "You are not part of any accounts right now. If you think this is a mistake, please reach out to our support team.",
-      "MESSAGE_SELF_HOSTED": "You are not part of any accounts right now. Please reach out to your administrator.",
-      "LOGOUT": "Log out"
+      "TITLE": "Kein Konto gefunden",
+      "MESSAGE_CLOUD": "Sie gehören derzeit zu keinem Konto. Wenn Sie das für einen Fehler halten, wenden Sie sich bitte an unseren Support.",
+      "MESSAGE_SELF_HOSTED": "Sie gehören derzeit zu keinem Konto. Bitte wenden Sie sich an die Administration.",
+      "LOGOUT": "Abmelden"
     }
   },
   "COMPONENTS": {
@@ -287,7 +291,7 @@
       "BUTTON_TEXT": "Kopieren",
       "CODEPEN": "In CodePen öffnen",
       "COPY_SUCCESSFUL": "Code erfolgreich in die Zwischenablage kopiert",
-      "COPY_ERROR": "Unable to copy to clipboard. Please try again."
+      "COPY_ERROR": "Kopieren in die Zwischenablage nicht möglich. Bitte versuchen Sie es erneut."
     },
     "SHOW_MORE_BLOCK": {
       "SHOW_MORE": "Mehr zeigen",
@@ -306,8 +310,8 @@
       "SUBMIT": "Abschicken"
     },
     "MEDIA": {
-      "IMAGE_UNAVAILABLE": "This image is no longer available.",
-      "LOADING_FAILED": "Loading failed"
+      "IMAGE_UNAVAILABLE": "Dieses Bild ist nicht mehr verfügbar.",
+      "LOADING_FAILED": "Laden fehlgeschlagen"
     }
   },
   "CONFIRM_EMAIL": "Überprüfen...",
@@ -332,16 +336,16 @@
     "CONTACTS": "Kontakte",
     "ACTIVE": "Aktiv",
     "COMPANIES": "Unternehmen",
-    "ALL_COMPANIES": "All Companies",
+    "ALL_COMPANIES": "Alle Unternehmen",
     "CAPTAIN": "Kapitän",
     "CALLS": "Anrufe",
-    "CAPTAIN_ASSISTANTS": "Assistants",
+    "CAPTAIN_ASSISTANTS": "Assistenten",
     "CAPTAIN_OVERVIEW": "Übersicht",
-    "CAPTAIN_DOCUMENTS": "Documents",
+    "CAPTAIN_DOCUMENTS": "Dokumente",
     "CAPTAIN_RESPONSES": "FAQs",
-    "CAPTAIN_TOOLS": "Tools",
-    "CAPTAIN_TOOLS_AND_MCP": "Tools & MCP",
-    "CAPTAIN_SCENARIOS": "Scenarios",
+    "CAPTAIN_TOOLS": "Werkzeuge",
+    "CAPTAIN_TOOLS_AND_MCP": "Werkzeuge & MCP",
+    "CAPTAIN_SCENARIOS": "Szenarien",
     "CAPTAIN_PLAYGROUND": "Playground",
     "CAPTAIN_INBOXES": "Posteingänge",
     "CAPTAIN_SETTINGS": "Einstellungen",
@@ -373,7 +377,7 @@
     "NEW_INBOX": "Neuer Posteingang",
     "REPORTS_CONVERSATION": "Gespräche",
     "CSAT": "CSAT",
-    "LIVE_CHAT": "Live Chat",
+    "LIVE_CHAT": "Live-Chat",
     "SMS": "SMS",
     "WHATSAPP": "WhatsApp",
     "CAMPAIGNS": "Kampagnen",
@@ -385,11 +389,11 @@
     "REPORTS_LABEL": "Labels",
     "REPORTS_INBOX": "Posteingang",
     "REPORTS_TEAM": "Team",
-    "AGENT_ASSIGNMENT": "Agent Assignment",
+    "AGENT_ASSIGNMENT": "Agentenzuweisung",
     "SET_AVAILABILITY_TITLE": "Setzen Sie sich als",
     "SET_YOUR_AVAILABILITY": "Legen Sie Ihre Verfügbarkeit fest",
     "SLA": "SLA",
-    "CUSTOM_ROLES": "Custom Roles",
+    "CUSTOM_ROLES": "Benutzerdefinierte Rollen",
     "BETA": "Beta",
     "REPORTS_OVERVIEW": "Übersicht",
     "REAUTHORIZE": "Ihre Posteingangsverbindung ist abgelaufen. Bitte erneut verbinden,\n um weiterhin Nachrichten empfangen und senden zu können",
@@ -402,18 +406,18 @@
     },
     "CHANNELS": "Kanäle",
     "ACCEPT_CONVERSATIONS": {
-      "TEXT": "Receive conversations",
-      "INFO_SHORT": "Get new conversations assigned to you automatically."
+      "TEXT": "Konversationen annehmen",
+      "INFO_SHORT": "Neue Konversationen werden Ihnen automatisch zugewiesen."
     },
     "ACCEPT_CALLS": {
-      "TEXT": "Receive voice calls",
-      "INFO_SHORT": "Receive incoming calls on web and mobile."
+      "TEXT": "Anrufe annehmen",
+      "INFO_SHORT": "Eingehende Anrufe im Browser und auf dem Handy annehmen."
     },
-    "WORK_PAUSED": "You won't get new conversations or calls until you're back Online.",
+    "WORK_PAUSED": "Sie erhalten keine neuen Konversationen oder Anrufe, bis Sie wieder online sind.",
     "SET_AUTO_OFFLINE": {
       "TEXT": "Automatisch offline markieren",
       "INFO_TEXT": "Lassen Sie sich vom System automatisch als offline markieren, wenn Sie die App oder das Dashboard nicht verwenden.",
-      "INFO_SHORT": "Automatically mark offline when you aren't using the app."
+      "INFO_SHORT": "Automatisch auf offline setzen, wenn Sie die App nicht verwenden."
     },
     "SORT_TOOLTIP": "Sortieren",
     "SORT_BY": "Sortieren nach",
@@ -431,15 +435,15 @@
       "UNREAD_COUNT_ASC": "Wenigste zuerst"
     },
     "DOCS": "Dokumente lesen",
-    "SECURITY": "Security",
+    "SECURITY": "Sicherheit",
     "CAPTAIN_AI": "Kapitän",
-    "CONVERSATION_WORKFLOW": "Conversation Workflow",
+    "CONVERSATION_WORKFLOW": "Konversationsablauf",
     "COPILOT": "Copilot"
   },
   "DATA_IMPORTS": {
     "HEADER": "Daten",
-    "DESCRIPTION": "Import customer data and manage exports of your contacts and conversations.",
-    "LOADING": "Fetching imports and exports",
+    "DESCRIPTION": "Importieren Sie Kundendaten und verwalten Sie Exporte Ihrer Kontakte und Konversationen.",
+    "LOADING": "Importe und Exporte werden abgerufen",
     "DEFAULT_IMPORT_NAME": "Intercom-Import",
     "DEFAULT_IMPORT_NAMES": {
       "CSV": "Contacts Import - {date}",
@@ -447,8 +451,8 @@
       "FRESHDESK": "Freshdesk Import - {date}"
     },
     "TABS": {
-      "IMPORT": "Imports",
-      "EXPORT": "Exports"
+      "IMPORT": "Importe",
+      "EXPORT": "Exporte"
     },
     "TYPES": {
       "CONTACTS": "Kontakte",
@@ -472,42 +476,42 @@
       "VALIDATING": "Zugriffsschlüssel wird überprüft...",
       "VALID_KEY": "Zugriffsschlüssel erfolgreich überprüft.",
       "INVALID_KEY": "Dieser Zugriffsschlüssel konnte nicht überprüft werden.",
-      "ACTIVE_IMPORT": "There is already an active import in this account. Wait for it to finish before starting another one.",
+      "ACTIVE_IMPORT": "In diesem Konto läuft bereits ein Import. Warten Sie, bis er abgeschlossen ist, bevor Sie einen weiteren starten.",
       "CANCEL": "Abbrechen",
       "IMPORT": "Importieren"
     },
     "CSV": {
-      "ROW_ERRORS": "Row errors",
-      "SOURCE": "CSV file",
-      "FILE": "Contact CSV file",
-      "HELP": "Use the sample column names and existing labels. Up to 250,000 rows and 1 MiB per field.",
-      "SILENT_UPDATES": "Matching contacts are updated. Imports do not trigger contact automations or webhooks.",
-      "INVALID_FILE": "Choose a nonempty CSV file of 50 MiB or smaller.",
-      "SAMPLE": "Download sample CSV",
-      "UPLOADING": "Uploading {percent}%. Processing starts after the upload finishes.",
-      "OUTCOMES": "{created} created · {updated} updated · {failed} failed",
-      "PROCESSED": "of {total} processed",
-      "REJECTED_HELP": "Download the rejected rows, make corrections, and upload them as a new import. Files are available for 30 days.",
-      "DOWNLOAD_REJECTED": "Download rejected rows",
-      "EXPIRED": "The source and rejected-row files have expired. Upload a new file to import these contacts again.",
-      "FILE_REMOVED": "This file was removed after 30 days.",
-      "CHOOSE_FILE": "Click to upload or drag and drop",
-      "FILE_LIMIT": "CSV only · up to 50 MiB",
-      "REMOVE_FILE": "Remove file",
-      "PREVIEW_TITLE": "File preview",
-      "PREVIEW_DESCRIPTION": "Showing up to {count} rows. The file is uploaded when you start the import.",
-      "PREVIEW_LOADING": "Reading preview...",
-      "PREVIEW_ERROR": "We couldn't preview this CSV. You can still start the import to check the file.",
-      "PREVIEW_EMPTY": "No data rows found in this file.",
-      "REJECTED_TITLE": "Some rows need attention",
+      "ROW_ERRORS": "Zeilenfehler",
+      "SOURCE": "CSV-Datei",
+      "FILE": "CSV-Datei mit Kontakten",
+      "HELP": "Verwenden Sie die Spaltennamen der Beispieldatei und vorhandene Labels. Bis zu 250.000 Zeilen und 1 MiB je Feld.",
+      "SILENT_UPDATES": "Übereinstimmende Kontakte werden aktualisiert. Importe lösen keine Automatisierungen oder Webhooks für Kontakte aus.",
+      "INVALID_FILE": "Wählen Sie eine nicht leere CSV-Datei mit höchstens 50 MiB.",
+      "SAMPLE": "CSV-Beispiel herunterladen",
+      "UPLOADING": "{percent} % hochgeladen. Die Verarbeitung beginnt nach dem Hochladen.",
+      "OUTCOMES": "{created} erstellt · {updated} aktualisiert · {failed} fehlgeschlagen",
+      "PROCESSED": "von {total} verarbeitet",
+      "REJECTED_HELP": "Laden Sie die abgelehnten Zeilen herunter, korrigieren Sie sie und laden Sie sie als neuen Import hoch. Die Dateien stehen 30 Tage lang bereit.",
+      "DOWNLOAD_REJECTED": "Abgelehnte Zeilen herunterladen",
+      "EXPIRED": "Die Quelldatei und die abgelehnten Zeilen sind abgelaufen. Laden Sie eine neue Datei hoch, um diese Kontakte erneut zu importieren.",
+      "FILE_REMOVED": "Diese Datei wurde nach 30 Tagen entfernt.",
+      "CHOOSE_FILE": "Zum Hochladen klicken oder Datei hierher ziehen",
+      "FILE_LIMIT": "Nur CSV · bis zu 50 MiB",
+      "REMOVE_FILE": "Datei entfernen",
+      "PREVIEW_TITLE": "Dateivorschau",
+      "PREVIEW_DESCRIPTION": "Es werden bis zu {count} Zeilen angezeigt. Die Datei wird hochgeladen, wenn Sie den Import starten.",
+      "PREVIEW_LOADING": "Vorschau wird gelesen...",
+      "PREVIEW_ERROR": "Für diese CSV-Datei ist keine Vorschau möglich. Sie können den Import trotzdem starten, um die Datei zu prüfen.",
+      "PREVIEW_EMPTY": "In dieser Datei wurden keine Datenzeilen gefunden.",
+      "REJECTED_TITLE": "Einige Zeilen müssen geprüft werden",
       "CREATED": "Erstellt",
       "UPDATED": "Aktualisiert",
-      "FAILED": "Failed"
+      "FAILED": "Fehlgeschlagen"
     },
     "TABLE": {
       "TITLE": "Letzte Importe",
       "EMPTY": "Noch keine Importe",
-      "EMPTY_DESCRIPTION": "Import contacts from a CSV file or bring over customer history from another support tool.",
+      "EMPTY_DESCRIPTION": "Importieren Sie Kontakte aus einer CSV-Datei oder übernehmen Sie die Kundenhistorie aus einem anderen Support-Werkzeug.",
       "NEW_IMPORT": "Neuer Import",
       "COUNT": "{count} Importe",
       "UNNAMED": "Unbenannter Import",
@@ -519,7 +523,7 @@
       "IMPORTED": "Importiert",
       "CREATED": "Erstellt",
       "RETRY": "Erneut versuchen",
-      "RESUME": "Resume",
+      "RESUME": "Fortsetzen",
       "ABANDON": "Abbrechen"
     },
     "DETAIL": {
@@ -555,7 +559,7 @@
       "STAGES": {
         "unknown": "Warten auf Aktualisierung",
         "queued": "In der Warteschlange",
-        "preparing": "Validating and preparing CSV",
+        "preparing": "CSV wird geprüft und vorbereitet",
         "contacts": "Kontakte werden importiert",
         "conversations": "Unterhaltungen werden importiert",
         "finalizing": "Import wird abgeschlossen",
@@ -566,7 +570,7 @@
       }
     },
     "ALERTS": {
-      "LOAD_FAILED": "Could not refresh imports and exports. Please try again.",
+      "LOAD_FAILED": "Importe und Exporte konnten nicht aktualisiert werden. Bitte versuchen Sie es erneut.",
       "IMPORT_STARTED": "Der Import wurde gestartet.",
       "IMPORT_RETRIED": "Der Import wurde zur Fortsetzung in die Warteschlange gestellt.",
       "IMPORT_RETRY_FAILED": "Der Import konnte nicht erneut gestartet werden.",
@@ -578,50 +582,50 @@
       "PROCESSING": "Läuft",
       "COMPLETED": "Erledigt",
       "COMPLETED_WITH_ERRORS": "Mit Fehlern abgeschlossen",
-      "FAILED": "Failed",
+      "FAILED": "Fehlgeschlagen",
       "ABANDONED": "Abgebrochen"
     }
   },
   "DATA_EXPORTS": {
-    "INITIATOR": "Started by {name} on {date}",
-    "TITLE": "Data export",
+    "INITIATOR": "Gestartet von {name} am {date}",
+    "TITLE": "Datenexport",
     "NEW": "Kontakte exportieren",
-    "START": "Start export",
-    "EMPTY": "No exports yet",
-    "ALL_CONTACTS": "All contacts",
-    "FILTERED_CONTACTS": "Contacts matching the current filters",
-    "SCOPE": "Contacts to export: {scope}",
-    "DESCRIPTION": "Export the selected contacts to CSV. Data is captured when the export runs.",
+    "START": "Export starten",
+    "EMPTY": "Noch keine Exporte",
+    "ALL_CONTACTS": "Alle Kontakte",
+    "FILTERED_CONTACTS": "Kontakte, die den aktuellen Filtern entsprechen",
+    "SCOPE": "Zu exportierende Kontakte: {scope}",
+    "DESCRIPTION": "Exportieren Sie die ausgewählten Kontakte als CSV. Maßgeblich ist der Datenstand, wenn der Export läuft.",
     "DOWNLOAD": "Datei herunterladen",
-    "STALLED": "This export has stopped reporting progress. Retry to restart it.",
-    "EXPIRED": "This file has expired. Start a new export to download fresh data.",
-    "RETENTION": "Export files are available for 30 days after completion.",
-    "ERROR": "Could not load or start this export. Please try again.",
-    "LOAD_ERROR": "Could not load this export. Please try again.",
+    "STALLED": "Dieser Export meldet keinen Fortschritt mehr. Versuchen Sie es erneut, um ihn neu zu starten.",
+    "EXPIRED": "Diese Datei ist abgelaufen. Starten Sie einen neuen Export, um aktuelle Daten herunterzuladen.",
+    "RETENTION": "Exportdateien stehen nach Abschluss 30 Tage lang bereit.",
+    "ERROR": "Dieser Export konnte nicht geladen oder gestartet werden. Bitte versuchen Sie es erneut.",
+    "LOAD_ERROR": "Dieser Export konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
     "RETRY": "Erneut versuchen",
-    "SLOT_AVAILABLE": "Your export did not start because both slots were in use. A slot is now available. Please try again.",
-    "RETRY_UNAVAILABLE": "This export is no longer eligible for retry.",
-    "LOAD_OLDER": "Load older exports",
-    "LOAD_OLDER_ERROR": "Could not load older exports. Try again.",
-    "DOWNLOAD_ERROR": "This file is no longer available. Refresh the page to see its current status.",
-    "DRAFT_UNAVAILABLE": "The export selection is unavailable or expired. Return to Contacts and choose Export again. No export has been started.",
-    "EMPTY_DESCRIPTION": "Your exports will appear here when you request one.",
-    "NOTIFICATION": "We’ll email you when your CSV is ready. You can also track progress and download it here.",
-    "FILE_FORMAT": "CSV file (.csv)",
-    "SELECTION": "Selection",
-    "PROGRESS": "Export progress",
-    "FILE_READY": "Your export is ready",
-    "IN_PROGRESS": "Preparing your export. We’ll email you when the file is ready.",
+    "SLOT_AVAILABLE": "Ihr Export wurde nicht gestartet, weil beide Plätze belegt waren. Jetzt ist ein Platz frei. Bitte versuchen Sie es erneut.",
+    "RETRY_UNAVAILABLE": "Dieser Export kann nicht mehr wiederholt werden.",
+    "LOAD_OLDER": "Ältere Exporte laden",
+    "LOAD_OLDER_ERROR": "Ältere Exporte konnten nicht geladen werden. Bitte erneut versuchen.",
+    "DOWNLOAD_ERROR": "Diese Datei ist nicht mehr verfügbar. Laden Sie die Seite neu, um den aktuellen Status zu sehen.",
+    "DRAFT_UNAVAILABLE": "Die Auswahl für den Export ist nicht verfügbar oder abgelaufen. Gehen Sie zurück zu den Kontakten und wählen Sie erneut „Exportieren“. Es wurde kein Export gestartet.",
+    "EMPTY_DESCRIPTION": "Ihre Exporte erscheinen hier, sobald Sie einen anfordern.",
+    "NOTIFICATION": "Sie erhalten eine E-Mail, wenn Ihre CSV-Datei fertig ist. Den Fortschritt sehen Sie auch hier, ebenso den Download.",
+    "FILE_FORMAT": "CSV-Datei (.csv)",
+    "SELECTION": "Auswahl",
+    "PROGRESS": "Fortschritt des Exports",
+    "FILE_READY": "Ihr Export ist fertig",
+    "IN_PROGRESS": "Ihr Export wird vorbereitet. Sie erhalten eine E-Mail, wenn die Datei fertig ist.",
     "TABLE": {
-      "EXPORTED": "Exported",
-      "COUNT": "Showing {count} export | Showing {count} exports"
+      "EXPORTED": "Exportiert",
+      "COUNT": "{count} Export wird angezeigt | {count} Exporte werden angezeigt"
     },
-    "EXPIRES": "Available until {date}.",
-    "CONTACT_COUNT": "{done} of {total} contacts",
-    "CONVERSATION_COUNT": "{done} of {total} conversations",
+    "EXPIRES": "Verfügbar bis {date}.",
+    "CONTACT_COUNT": "{done} von {total} Kontakten",
+    "CONVERSATION_COUNT": "{done} von {total} Konversationen",
     "CANCEL": "Abbrechen",
-    "MOVE_UP": "Move {column} up",
-    "MOVE_DOWN": "Move {column} down"
+    "MOVE_UP": "{column} nach oben verschieben",
+    "MOVE_DOWN": "{column} nach unten verschieben"
   },
   "CAPTAIN_SETTINGS": {
     "TITLE": "Captain Settings",
@@ -870,11 +874,11 @@
     }
   },
   "SECURITY_SETTINGS": {
-    "TITLE": "Security",
-    "DESCRIPTION": "Manage your account security settings.",
-    "LINK_TEXT": "Learn more about SAML SSO",
+    "TITLE": "Sicherheit",
+    "DESCRIPTION": "Verwalten Sie die Sicherheitseinstellungen Ihres Kontos.",
+    "LINK_TEXT": "Mehr über SAML-SSO erfahren",
     "SAML_DISABLED_MESSAGE": "SAML SSO is currently disabled. Please contact your administrator to enable this feature.",
-    "NO_SETTINGS_AVAILABLE": "No security settings are available for this installation. Configure MFA encryption keys to enable two-factor enforcement.",
+    "NO_SETTINGS_AVAILABLE": "Für diese Installation gibt es keine Sicherheitseinstellungen. Richten Sie MFA-Verschlüsselungsschlüssel ein, um die Zwei-Faktor-Pflicht zu ermöglichen.",
     "SAML": {
       "TITLE": "SAML SSO",
       "NOTE": "Configure SAML single sign-on for your account. Users will authenticate through your identity provider instead of using email/password.",
@@ -958,8 +962,8 @@
   "CONVERSATION_WORKFLOW": {
     "INDEX": {
       "HEADER": {
-        "TITLE": "Conversation Workflows",
-        "DESCRIPTION": "Configure rules and required fields for conversation resolution."
+        "TITLE": "Konversationsabläufe",
+        "DESCRIPTION": "Legen Sie Regeln und Pflichtfelder für das Lösen von Konversationen fest."
       }
     },
     "REQUIRED_ATTRIBUTES": {
@@ -1019,7 +1023,7 @@
     "FORM": {
       "NAME": {
         "LABEL": "Firmenname",
-        "PLACEHOLDER": "Wayne Enterprises"
+        "PLACEHOLDER": "Muster GmbH"
       },
       "SUBMIT": "Abschicken",
       "CANCEL": "Stornieren"
@@ -1047,16 +1051,16 @@
   "ASSIGNMENT_POLICY": {
     "INDEX": {
       "HEADER": {
-        "TITLE": "Agent assignment",
-        "DESCRIPTION": "Define policies to effectively manage workload and route conversations based on the needs of inboxes and agents. Learn more here"
+        "TITLE": "Agentenzuweisung",
+        "DESCRIPTION": "Legen Sie Richtlinien fest, um die Arbeit zu verteilen und Konversationen passend zu Posteingängen und Agenten zuzuweisen. Mehr erfahren"
       },
       "ASSIGNMENT_POLICY": {
-        "TITLE": "Assignment policy",
-        "DESCRIPTION": "Manage how conversations get assigned in inboxes.",
+        "TITLE": "Zuweisungsrichtlinie",
+        "DESCRIPTION": "Verwalten Sie, wie Konversationen in Posteingängen zugewiesen werden.",
         "FEATURES": [
-          "Assign by conversations evenly or by available capacity",
-          "Add fair distribution rules to avoid overloading any agent",
-          "Add inboxes to a policy - one policy per inbox"
+          "Gleichmäßig nach Konversationen oder nach freier Kapazität zuweisen",
+          "Regeln zur fairen Verteilung hinzufügen, damit niemand überlastet wird",
+          "Posteingänge zu einer Richtlinie hinzufügen, je Posteingang eine Richtlinie"
         ]
       },
       "AGENT_CAPACITY_POLICY": {
@@ -1072,66 +1076,66 @@
     "AGENT_ASSIGNMENT_POLICY": {
       "INDEX": {
         "HEADER": {
-          "TITLE": "Assignment policy",
-          "CREATE_POLICY": "New policy"
+          "TITLE": "Zuweisungsrichtlinie",
+          "CREATE_POLICY": "Neue Richtlinie"
         },
         "CARD": {
-          "ORDER": "Order",
+          "ORDER": "Reihenfolge",
           "PRIORITY": "Priorität",
           "ACTIVE": "Aktiv",
-          "INACTIVE": "Inactive",
-          "POPOVER": "Added inboxes",
+          "INACTIVE": "Inaktiv",
+          "POPOVER": "Hinzugefügte Posteingänge",
           "EDIT": "Bearbeiten"
         },
-        "NO_RECORDS_FOUND": "No assignment policies found"
+        "NO_RECORDS_FOUND": "Keine Zuweisungsrichtlinien gefunden"
       },
       "CREATE": {
         "HEADER": {
-          "TITLE": "Create assignment policy"
+          "TITLE": "Zuweisungsrichtlinie erstellen"
         },
-        "CREATE_BUTTON": "Create policy",
+        "CREATE_BUTTON": "Richtlinie erstellen",
         "API": {
-          "SUCCESS_MESSAGE": "Assignment policy created successfully",
-          "ERROR_MESSAGE": "Failed to create assignment policy",
-          "INBOX_LINKED": "Inbox has been linked to the policy"
+          "SUCCESS_MESSAGE": "Zuweisungsrichtlinie erfolgreich erstellt",
+          "ERROR_MESSAGE": "Zuweisungsrichtlinie konnte nicht erstellt werden",
+          "INBOX_LINKED": "Der Posteingang wurde mit der Richtlinie verknüpft"
         }
       },
       "EDIT": {
         "HEADER": {
-          "TITLE": "Edit assignment policy"
+          "TITLE": "Zuweisungsrichtlinie bearbeiten"
         },
-        "EDIT_BUTTON": "Update policy",
+        "EDIT_BUTTON": "Richtlinie aktualisieren",
         "CONFIRM_ADD_INBOX_DIALOG": {
-          "TITLE": "Add inbox",
-          "DESCRIPTION": "{inboxName} inbox is already linked to another policy. Are you sure you want to link it to this policy? It will be unlinked from the other policy.",
+          "TITLE": "Posteingang hinzufügen",
+          "DESCRIPTION": "Der Posteingang {inboxName} ist bereits mit einer anderen Richtlinie verknüpft. Möchten Sie ihn wirklich mit dieser Richtlinie verknüpfen? Die andere Verknüpfung wird dann aufgehoben.",
           "CONFIRM_BUTTON_LABEL": "Weiter",
           "CANCEL_BUTTON_LABEL": "Stornieren"
         },
         "INBOX_LINK_PROMPT": {
-          "TITLE": "Link inbox to policy",
-          "DESCRIPTION": "Would you like to link this inbox to the assignment policy?",
-          "LINK_BUTTON": "Link inbox",
+          "TITLE": "Posteingang mit Richtlinie verknüpfen",
+          "DESCRIPTION": "Möchten Sie diesen Posteingang mit der Zuweisungsrichtlinie verknüpfen?",
+          "LINK_BUTTON": "Posteingang verknüpfen",
           "CANCEL_BUTTON": "Überspringen"
         },
         "API": {
-          "SUCCESS_MESSAGE": "Assignment policy updated successfully",
-          "ERROR_MESSAGE": "Failed to update assignment policy"
+          "SUCCESS_MESSAGE": "Zuweisungsrichtlinie erfolgreich aktualisiert",
+          "ERROR_MESSAGE": "Zuweisungsrichtlinie konnte nicht aktualisiert werden"
         },
         "INBOX_API": {
           "ADD": {
-            "SUCCESS_MESSAGE": "Inbox added to policy successfully",
-            "ERROR_MESSAGE": "Failed to add inbox to policy"
+            "SUCCESS_MESSAGE": "Posteingang erfolgreich zur Richtlinie hinzugefügt",
+            "ERROR_MESSAGE": "Posteingang konnte nicht zur Richtlinie hinzugefügt werden"
           },
           "REMOVE": {
-            "SUCCESS_MESSAGE": "Inbox removed from policy successfully",
-            "ERROR_MESSAGE": "Failed to remove inbox from policy"
+            "SUCCESS_MESSAGE": "Posteingang erfolgreich aus der Richtlinie entfernt",
+            "ERROR_MESSAGE": "Posteingang konnte nicht aus der Richtlinie entfernt werden"
           }
         }
       },
       "FORM": {
         "NAME": {
-          "LABEL": "Policy name:",
-          "PLACEHOLDER": "Enter policy name"
+          "LABEL": "Name der Richtlinie:",
+          "PLACEHOLDER": "Namen der Richtlinie eingeben"
         },
         "DESCRIPTION": {
           "LABEL": "Beschreibung:",
@@ -1140,61 +1144,61 @@
         "STATUS": {
           "LABEL": "Status:",
           "PLACEHOLDER": "Status auswählen",
-          "ACTIVE": "Policy is active",
-          "INACTIVE": "Policy is inactive"
+          "ACTIVE": "Richtlinie ist aktiv",
+          "INACTIVE": "Richtlinie ist inaktiv"
         },
         "ASSIGNMENT_ORDER": {
-          "LABEL": "Assignment order",
+          "LABEL": "Reihenfolge der Zuweisung",
           "ROUND_ROBIN": {
-            "LABEL": "Round robin",
-            "DESCRIPTION": "Assign conversations evenly among agents."
+            "LABEL": "Reihum",
+            "DESCRIPTION": "Konversationen gleichmäßig auf die Agenten verteilen."
           },
           "BALANCED": {
-            "LABEL": "Balanced",
-            "DESCRIPTION": "Assign conversations based on available capacity.",
-            "PREMIUM_MESSAGE": "Upgrade to access balanced assignment and agent capacity management.",
+            "LABEL": "Ausgewogen",
+            "DESCRIPTION": "Konversationen nach freier Kapazität zuweisen.",
+            "PREMIUM_MESSAGE": "Für ausgewogene Zuweisung und Kapazitätsverwaltung ist ein höherer Tarif nötig.",
             "PREMIUM_BADGE": "Premium"
           }
         },
         "ASSIGNMENT_PRIORITY": {
-          "LABEL": "Assignment priority",
+          "LABEL": "Priorität der Zuweisung",
           "EARLIEST_CREATED": {
-            "LABEL": "Earliest created",
-            "DESCRIPTION": "The conversation that was created first gets assigned first."
+            "LABEL": "Zuerst erstellt",
+            "DESCRIPTION": "Die zuerst erstellte Konversation wird zuerst zugewiesen."
           },
           "LONGEST_WAITING": {
-            "LABEL": "Longest waiting",
-            "DESCRIPTION": "The conversation waiting the longest gets assigned first."
+            "LABEL": "Am längsten wartend",
+            "DESCRIPTION": "Die am längsten wartende Konversation wird zuerst zugewiesen."
           }
         },
         "FAIR_DISTRIBUTION": {
-          "LABEL": "Fair distribution policy",
+          "LABEL": "Richtlinie zur fairen Verteilung",
           "DESCRIPTION": "Lege fest, wie viele Konversationen einem Agenten innerhalb eines Zeitraums maximal zugewiesen werden können, damit einzelne Agenten nicht überlastet werden. Dieses Pflichtfeld ist standardmäßig auf 100 Konversationen pro Stunde eingestellt.",
-          "INPUT_MAX": "Assign max",
-          "DURATION": "Conversations per agent in every"
+          "INPUT_MAX": "Höchstens zuweisen",
+          "DURATION": "Konversationen je Agent, jeweils innerhalb von"
         },
         "EXCLUDE_OLDER_THAN": {
           "LABEL": "Veraltete Unterhaltungen überspringen",
           "DESCRIPTION": "Überspringe nicht zugewiesene Unterhaltungen, die älter als dieser Zeitraum sind. Der Standardwert beträgt 7 Tage. Leere das Feld, um die Funktion zu deaktivieren."
         },
         "INBOXES": {
-          "LABEL": "Added inboxes",
-          "DESCRIPTION": "Add inboxes for which this policy will be applicable.",
-          "ADD_BUTTON": "Add inbox",
+          "LABEL": "Hinzugefügte Posteingänge",
+          "DESCRIPTION": "Fügen Sie die Posteingänge hinzu, für die diese Richtlinie gilt.",
+          "ADD_BUTTON": "Posteingang hinzufügen",
           "DROPDOWN": {
-            "SEARCH_PLACEHOLDER": "Search and select inboxes to add",
+            "SEARCH_PLACEHOLDER": "Posteingänge suchen und auswählen",
             "ADD_BUTTON": "Hinzufügen"
           },
-          "EMPTY_STATE": "No inboxes added to this policy, add an inbox to get started",
+          "EMPTY_STATE": "Diese Richtlinie hat noch keine Posteingänge. Fügen Sie einen hinzu, um zu beginnen",
           "API": {
-            "SUCCESS_MESSAGE": "Inbox successfully added to policy",
-            "ERROR_MESSAGE": "Failed to add inbox to policy"
+            "SUCCESS_MESSAGE": "Posteingang erfolgreich zur Richtlinie hinzugefügt",
+            "ERROR_MESSAGE": "Posteingang konnte nicht zur Richtlinie hinzugefügt werden"
           }
         }
       },
       "DELETE_POLICY": {
-        "SUCCESS_MESSAGE": "Assignment policy deleted successfully",
-        "ERROR_MESSAGE": "Failed to delete assignment policy"
+        "SUCCESS_MESSAGE": "Zuweisungsrichtlinie erfolgreich gelöscht",
+        "ERROR_MESSAGE": "Zuweisungsrichtlinie konnte nicht gelöscht werden"
       }
     },
     "AGENT_CAPACITY_POLICY": {
@@ -1315,8 +1319,8 @@
       }
     },
     "DELETE_POLICY": {
-      "TITLE": "Delete policy",
-      "DESCRIPTION": "Are you sure you want to delete this policy? This action cannot be undone.",
+      "TITLE": "Richtlinie löschen",
+      "DESCRIPTION": "Möchten Sie diese Richtlinie wirklich löschen? Das kann nicht rückgängig gemacht werden.",
       "CONFIRM_BUTTON_LABEL": "Löschen",
       "CANCEL_BUTTON_LABEL": "Stornieren"
     }

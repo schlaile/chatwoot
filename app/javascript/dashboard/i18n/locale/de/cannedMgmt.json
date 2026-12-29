@@ -5,31 +5,31 @@
     "DESCRIPTION": "Vorgefertigte Antworten sind vorgeschriebene Antwortvorlagen, die Ihnen helfen, schnell auf eine Konversation zu reagieren. Agenten können das Zeichen '/' gefolgt von dem Kurzbefehl eingeben, um während einer Konversation eine vorgefertigte Antwort einzufügen. ",
     "HEADER_BTN_TXT": "Vorgefertigte Antwort hinzufügen",
     "LOADING": "Lade vorgefertigte Antworten...",
-    "SEARCH_PLACEHOLDER": "Search canned responses...",
-    "NO_RESULTS": "No canned responses found matching your search",
+    "SEARCH_PLACEHOLDER": "Vorgefertigte Antworten suchen...",
+    "NO_RESULTS": "Keine passenden vorgefertigten Antworten gefunden",
     "SEARCH_404": "Es existieren keine Elemente, die dieser Abfrage entsprechen.",
     "TABS": {
-      "PERSONAL": "My responses",
-      "SHARED": "Shared",
+      "PERSONAL": "Meine Antworten",
+      "SHARED": "Gemeinsame",
       "ALL": "Alle"
     },
     "VISIBILITY": {
-      "LABEL": "Who can use this response",
+      "LABEL": "Wer kann diese Antwort verwenden?",
       "PERSONAL": {
-        "LABEL": "Only me",
-        "DESCRIPTION": "Visible to you only. Other agents and admins won't see it.",
-        "BADGE": "Personal"
+        "LABEL": "Nur ich",
+        "DESCRIPTION": "Nur für Sie sichtbar. Andere Agenten und Administratoren sehen sie nicht.",
+        "BADGE": "Persönlich"
       },
       "SHARED": {
-        "LABEL": "Everyone",
-        "DESCRIPTION": "All agents in this account can use it.",
-        "BADGE": "Shared"
+        "LABEL": "Alle",
+        "DESCRIPTION": "Alle Agenten in diesem Konto können sie verwenden.",
+        "BADGE": "Gemeinsam"
       }
     },
     "LIST": {
       "404": "In diesem Konto sind keine gespeicherten Antworten verfügbar.",
-      "NO_PERSONAL": "You don't have any personal canned responses yet. Only you can see the ones you add.",
-      "NO_SHARED": "There are no shared canned responses in this account.",
+      "NO_PERSONAL": "Sie haben noch keine persönlichen vorgefertigten Antworten. Was Sie hier hinzufügen, sehen nur Sie.",
+      "NO_SHARED": "In diesem Konto gibt es keine gemeinsamen vorgefertigten Antworten.",
       "TITLE": "Verwalten Sie vordefinierte Antworten",
       "DESC": "Vorgefertigte Antworten sind vorgeschriebene Antwortvorlagen, die verwendet werden können, um schnell auf Gespräche zu antworten.",
       "TABLE_HEADER": {
@@ -70,37 +70,37 @@
     },
     "FILES": {
       "LABEL": "Anhänge",
-      "ADD": "Add file",
-      "REMOVE": "Remove file",
+      "ADD": "Datei hinzufügen",
+      "REMOVE": "Datei entfernen",
       "UPLOADING": "Hochladen...",
-      "UPLOAD_ERROR": "Could not upload {fileName}. Please try again.",
-      "TYPE_NOT_SUPPORTED": "{fileName} is not a supported file type.",
-      "LIMIT": "A canned response can have up to {count} files.",
-      "NOTE": "Formatting, images and files are adapted to each channel when this response is inserted into a reply. Check the preview to see what customers receive."
+      "UPLOAD_ERROR": "{fileName} konnte nicht hochgeladen werden. Bitte versuchen Sie es erneut.",
+      "TYPE_NOT_SUPPORTED": "Der Dateityp von {fileName} wird nicht unterstützt.",
+      "LIMIT": "Eine vorgefertigte Antwort kann höchstens {count} Dateien enthalten.",
+      "NOTE": "Formatierung, Bilder und Dateien werden beim Einfügen in eine Antwort an den jeweiligen Kanal angepasst. In der Vorschau sehen Sie, was Kunden erhalten."
     },
     "PREVIEW": {
-      "TITLE": "Customer preview",
-      "EMPTY": "Write a message to see what customers receive.",
+      "TITLE": "Kundenvorschau",
+      "EMPTY": "Schreiben Sie eine Nachricht, um zu sehen, was Kunden erhalten.",
       "STATUS": {
-        "UNCHANGED": "Sent as written",
-        "ADJUSTED": "Adjusted for this channel",
-        "BLOCKED": "Some content can't be sent"
+        "UNCHANGED": "Wird unverändert gesendet",
+        "ADJUSTED": "Für diesen Kanal angepasst",
+        "BLOCKED": "Ein Teil des Inhalts kann nicht gesendet werden"
       },
-      "SHOW_MORE": "Show {count} more",
+      "SHOW_MORE": "{count} weitere anzeigen",
       "SHOW_LESS": "Weniger anzeigen",
       "CHANGES": {
-        "BOLD": "Bold is removed. The words stay.",
-        "ITALIC": "Italic is removed. The words stay.",
-        "CODE": "Code formatting is removed. The text stays.",
-        "STRIKETHROUGH": "Strikethrough is removed. The text stays.",
-        "QUOTE": "Quote formatting is removed. The text stays.",
-        "LINK": "Links are shown as text followed by the URL.",
-        "LIST": "Lists are sent as plain lines.",
-        "IMAGE_MOVED": "Images are moved out of the text and sent as separate messages after it.",
-        "IMAGE_ATTACHED": "Images are moved out of the text and sent as attachments.",
-        "IMAGE_BLOCKED": "Images this channel can't send are removed from the text.",
-        "FILE_SEPARATE": "Files are sent as separate messages after the text.",
-        "FILE_BLOCKED": "{fileName} can't be sent on this channel."
+        "BOLD": "Fettschrift wird entfernt. Der Text bleibt.",
+        "ITALIC": "Kursivschrift wird entfernt. Der Text bleibt.",
+        "CODE": "Code-Formatierung wird entfernt. Der Text bleibt.",
+        "STRIKETHROUGH": "Durchstreichung wird entfernt. Der Text bleibt.",
+        "QUOTE": "Zitat-Formatierung wird entfernt. Der Text bleibt.",
+        "LINK": "Links erscheinen als Text, gefolgt von der URL.",
+        "LIST": "Listen werden als einfache Zeilen gesendet.",
+        "IMAGE_MOVED": "Bilder werden aus dem Text genommen und danach als eigene Nachrichten gesendet.",
+        "IMAGE_ATTACHED": "Bilder werden aus dem Text genommen und als Anhänge gesendet.",
+        "IMAGE_BLOCKED": "Bilder, die dieser Kanal nicht senden kann, werden aus dem Text entfernt.",
+        "FILE_SEPARATE": "Dateien werden nach dem Text als eigene Nachrichten gesendet.",
+        "FILE_BLOCKED": "{fileName} kann über diesen Kanal nicht gesendet werden."
       }
     },
     "DELETE": {
