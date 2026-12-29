@@ -4,7 +4,8 @@ OmniAuth.config.full_host = ENV.fetch('FRONTEND_URL', 'http://localhost:3000')
 
 Rails.application.config.middleware.use OmniAuth::Builder do
   provider :google_oauth2, ENV.fetch('GOOGLE_OAUTH_CLIENT_ID', nil), ENV.fetch('GOOGLE_OAUTH_CLIENT_SECRET', nil), {
-    provider_ignores_state: true
+    access_type: 'online',
+    overridable_authorize_options: []
   }
 
   # Single sign-on against an OpenID Connect provider such as Authentik.
