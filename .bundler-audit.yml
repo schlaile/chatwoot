@@ -16,3 +16,7 @@ ignore:
   # reassess if the supported Ruby runtime changes.
   - CVE-2026-67987
   - CVE-2026-67989
+  # Development/test groups only; the production image is installed without them.
+  - GHSA-vpwq-mhp7-6mvh # rack-mini-profiler
+  - GHSA-v34c-wjr3-v6v9 # simplecov
+  - GHSA-9fvq-2m75-4m4w # tidewave

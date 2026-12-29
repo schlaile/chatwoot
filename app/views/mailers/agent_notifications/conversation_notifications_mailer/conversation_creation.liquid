@@ -1,8 +1,8 @@
-<p>{{ agent_notification.greeting }}</p>
+<p>{{ agent_notification.greeting | escape }}</p>
 
 <p>
-  {{ agent_notification.conversation_creation_before_id }} (<a href="{{ action_url }}">#{{conversation.display_id}}</a>) {{ agent_notification.conversation_creation_after_id }}
-  <strong>{{ conversation.contact_name }}</strong> {{ agent_notification.wrote }}
+  {{ agent_notification.conversation_creation_before_id }} (<a href="{{ action_url }}">#{{conversation.display_id}}</a>) {{ agent_notification.conversation_creation_after_id | escape }}
+  <strong>{{ conversation.contact_name | escape }}</strong> {{ agent_notification.wrote }}
 </p>
 
 {% for chat_message in conversation.recent_messages %}
@@ -11,7 +11,7 @@
       {% if chat_message.sender == user.available_name %}
         {{ agent_notification.you }}
       {% else %}
-        {{chat_message.sender}}
+        {{ chat_message.sender | escape }}
       {% endif %}
     </h4>
   </div>

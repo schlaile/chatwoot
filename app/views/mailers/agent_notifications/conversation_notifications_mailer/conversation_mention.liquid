@@ -1,6 +1,6 @@
-<p>{{ agent_notification.greeting }}</p>
+<p>{{ agent_notification.greeting | escape }}</p>
 
-<p>{{ agent_notification.mentioned }} <b>{{message.sender_display_name}}</b> {{ agent_notification.wrote }}</p>
+<p>{{ agent_notification.mentioned }} <b>{{ message.sender_display_name | escape }}</b> {{ agent_notification.wrote }}</p>
 <blockquote style="box-sizing:border-box; padding:8px 16px; margin:0 0 20px; font-size:14px; border-left:5px solid #eeeeee">
   {{message.text_content}}
 </blockquote>
@@ -12,7 +12,7 @@
       {% if chat_message.sender == user.available_name %}
         {{ agent_notification.you }}
       {% else %}
-        {{chat_message.sender}}
+        {{ chat_message.sender | escape }}
       {% endif %}
     </h4>
   </div>
