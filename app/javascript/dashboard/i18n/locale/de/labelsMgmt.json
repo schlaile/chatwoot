@@ -5,9 +5,9 @@
     "LOADING": "Label werden abgerufen",
     "DESCRIPTION": "Labels helfen Ihnen, Konversationen und Leads zu kategorisieren und zu priorisieren. Sie können einer Konversation oder einem Kontakt über das Seitenpanel ein Label zuweisen.",
     "LEARN_MORE": "Mehr über Labels erfahren",
-    "COUNT": "{n} label | {n} labels",
+    "COUNT": "{n} Label | {n} Labels",
     "SEARCH_PLACEHOLDER": "Labels suchen...",
-    "NO_RESULTS": "No labels found matching your search",
+    "NO_RESULTS": "Keine passenden Labels gefunden",
     "SEARCH_404": "Es existieren keine Elemente, die dieser Abfrage entsprechen",
     "LIST": {
       "404": "In diesem Konto sind keine Labels verfügbar.",

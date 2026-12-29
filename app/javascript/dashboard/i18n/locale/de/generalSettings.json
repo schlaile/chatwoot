@@ -41,41 +41,41 @@
         "NOTE": ""
       },
       "ACCOUNT_ID": {
-        "TITLE": "Account ID",
+        "TITLE": "Konto-ID",
         "NOTE": "Diese ID ist erforderlich, wenn Sie eine API-basierte Integration erstellen"
       },
       "TRANSLATION": {
-        "TITLE": "Translation",
-        "NOTE": "Speak every customer's language, whatever languages your team knows.",
+        "TITLE": "Übersetzung",
+        "NOTE": "Sprechen Sie die Sprache jedes Kunden, egal welche Sprachen Ihr Team beherrscht.",
         "CAPTAIN": {
           "TITLE": "Captain",
-          "NOTE": "Reads the whole conversation, so short replies like \"ok\" or \"gracias\" stay in the right language. Keeps your tone and formality.",
-          "RECOMMENDED": "Recommended",
+          "NOTE": "Liest die ganze Konversation, damit kurze Antworten wie „ok“ oder „gracias“ in der richtigen Sprache bleiben. Behält Tonfall und Anrede bei.",
+          "RECOMMENDED": "Empfohlen",
           "BILLING": "Uses Captain credits from your plan"
         },
-        "OTHER_PROVIDERS": "Use other providers",
+        "OTHER_PROVIDERS": "Andere Anbieter verwenden",
         "GOOGLE": {
           "TITLE": "Google Übersetzer",
-          "NOTE": "Translates each message on its own, so short messages can be detected as the wrong language.",
+          "NOTE": "Übersetzt jede Nachricht einzeln, bei kurzen Nachrichten kann daher die falsche Sprache erkannt werden.",
           "BILLING": "Billed separately by Google on your Google Cloud account",
-          "SWITCH_BUTTON": "Switch to Captain",
-          "NOT_CONNECTED": "Not connected",
+          "SWITCH_BUTTON": "Zu Captain wechseln",
+          "NOT_CONNECTED": "Nicht verbunden",
           "CONNECT": "Verbinden",
-          "NOT_CONNECTED_HINT": "Google Translate isn't connected yet."
+          "NOT_CONNECTED_HINT": "Google Translate ist noch nicht verbunden."
         },
         "UPGRADE": {
           "NOTE": "Upgrade to a paid plan to translate conversations with Captain or Google Translate.",
           "BUTTON": "Upgrade durchführen"
         },
         "AUTO_TRANSLATE": {
-          "TITLE": "Auto-translate conversations",
-          "NOTE": "Read every message in your language. Customers get replies in theirs.",
-          "LOCKED": "Choose a service to turn this on.",
-          "NOT_AVAILABLE": "Auto-translate isn't enabled for this account yet."
+          "TITLE": "Konversationen automatisch übersetzen",
+          "NOTE": "Lesen Sie jede Nachricht in Ihrer Sprache. Kunden erhalten Antworten in ihrer.",
+          "LOCKED": "Wählen Sie einen Dienst, um dies einzuschalten.",
+          "NOT_AVAILABLE": "Die automatische Übersetzung ist für dieses Konto noch nicht freigeschaltet."
         },
         "API": {
-          "SUCCESS": "Translation settings updated successfully",
-          "ERROR": "Failed to update translation settings"
+          "SUCCESS": "Übersetzungseinstellungen erfolgreich aktualisiert",
+          "ERROR": "Übersetzungseinstellungen konnten nicht aktualisiert werden"
         }
       },
       "AUTO_RESOLVE": {
@@ -85,26 +85,26 @@
           "LABEL": "Dauer der Inaktivität",
           "HELP": "Zeit der Inaktivität, nach der die Unterhaltung automatisch gelöst wird",
           "PLACEHOLDER": "30",
-          "ERROR": "Auto resolve duration should be between {minDuration} minutes and 999 days",
+          "ERROR": "Die Dauer bis zum automatischen Lösen muss zwischen {minDuration} Minuten und 999 Tagen liegen",
           "API": {
-            "SUCCESS": "Auto resolve settings updated successfully",
-            "ERROR": "Failed to update auto resolve settings"
+            "SUCCESS": "Einstellungen zum automatischen Lösen erfolgreich aktualisiert",
+            "ERROR": "Einstellungen zum automatischen Lösen konnten nicht aktualisiert werden"
           }
         },
         "MESSAGE": {
-          "LABEL": "Custom auto-resolution message",
+          "LABEL": "Eigene Nachricht beim automatischen Lösen",
           "PLACEHOLDER": "Die Unterhaltung wurde durch das System aufgrund von 15 Tagen Inaktivität geschlossen",
-          "HELP": "Message sent to the customer after conversation is auto-resolved"
+          "HELP": "Nachricht an den Kunden, nachdem die Konversation automatisch gelöst wurde"
         },
         "PREFERENCES": "Einstellungen",
         "LABEL": {
-          "LABEL": "Add label after auto-resolution",
-          "PLACEHOLDER": "Select a label"
+          "LABEL": "Label nach dem automatischen Lösen hinzufügen",
+          "PLACEHOLDER": "Label auswählen"
         },
         "IGNORE_WAITING": {
-          "LABEL": "Skip conversations waiting for agent’s reply"
+          "LABEL": "Konversationen überspringen, die auf die Antwort eines Agenten warten"
         },
-        "UPDATE_BUTTON": "Save Changes"
+        "UPDATE_BUTTON": "Änderungen speichern"
       },
       "NAME": {
         "LABEL": "Kontobezeichnung",
@@ -127,38 +127,38 @@
         "ERROR": ""
       },
       "AUTO_RESOLVE_IGNORE_WAITING": {
-        "LABEL": "Exclude unattended conversations",
-        "HELP": "When enabled, the system will skip resolving conversations that are still waiting for an agent's reply."
+        "LABEL": "Unbeantwortete Konversationen ausnehmen",
+        "HELP": "Wenn aktiviert, löst das System keine Konversationen, die noch auf die Antwort eines Agenten warten."
       },
       "AUDIO_TRANSCRIPTION": {
-        "TITLE": "Transcribe Audio Messages",
-        "NOTE": "Automatically transcribe audio messages in conversations. Generate a text transcript whenever an audio message is sent or received, and display it alongside the message.",
+        "TITLE": "Sprachnachrichten transkribieren",
+        "NOTE": "Sprachnachrichten in Konversationen automatisch transkribieren. Zu jeder gesendeten oder empfangenen Sprachnachricht wird ein Text erstellt und neben der Nachricht angezeigt.",
         "API": {
-          "SUCCESS": "Audio transcription setting updated successfully",
-          "ERROR": "Failed to update audio transcription setting"
+          "SUCCESS": "Einstellung zur Transkription erfolgreich aktualisiert",
+          "ERROR": "Einstellung zur Transkription konnte nicht aktualisiert werden"
         }
       },
       "ENFORCE_MFA": {
-        "TITLE": "Enforce two-factor authentication",
-        "NOTE": "Require every member of this account to set up two-factor authentication. Members without it will be asked to set it up at their next password sign-in. Sign-ins through Google or SAML are exempt. API access tokens of members who have not set up two-factor authentication stop working for this account until they enrol.",
+        "TITLE": "Zwei-Faktor-Authentifizierung erzwingen",
+        "NOTE": "Alle Mitglieder dieses Kontos müssen die Zwei-Faktor-Authentifizierung einrichten. Wer sie noch nicht hat, wird bei der nächsten Anmeldung mit Passwort dazu aufgefordert. Anmeldungen über Google oder SAML sind ausgenommen. API-Zugriffstoken von Mitgliedern ohne Zwei-Faktor-Authentifizierung funktionieren für dieses Konto erst wieder nach der Einrichtung.",
         "API": {
-          "SUCCESS": "Two-factor authentication enforcement updated successfully",
-          "ERROR": "Failed to update two-factor authentication enforcement"
+          "SUCCESS": "Pflicht zur Zwei-Faktor-Authentifizierung erfolgreich aktualisiert",
+          "ERROR": "Pflicht zur Zwei-Faktor-Authentifizierung konnte nicht aktualisiert werden"
         }
       },
       "AUTO_RESOLVE_DURATION": {
-        "LABEL": "Inactivity duration for resolution",
-        "HELP": "Duration after a conversation should auto resolve if there is no activity",
+        "LABEL": "Inaktivitätsdauer bis zum Lösen",
+        "HELP": "Dauer, nach der eine Konversation ohne Aktivität automatisch gelöst wird",
         "PLACEHOLDER": "30",
         "ERROR": "Automatische Auflösungsdauer sollte zwischen 10 Minuten und 999 Tagen liegen",
         "API": {
-          "SUCCESS": "Auto resolve settings updated successfully",
-          "ERROR": "Failed to update auto resolve settings"
+          "SUCCESS": "Einstellungen zum automatischen Lösen erfolgreich aktualisiert",
+          "ERROR": "Einstellungen zum automatischen Lösen konnten nicht aktualisiert werden"
         },
         "UPDATE_BUTTON": "Aktualisieren",
-        "MESSAGE_LABEL": "Custom resolution message",
+        "MESSAGE_LABEL": "Eigene Nachricht beim Lösen",
         "MESSAGE_PLACEHOLDER": "Die Unterhaltung wurde durch das System aufgrund von 15 Tagen Inaktivität geschlossen",
-        "MESSAGE_HELP": "This message is sent to the customer when a conversation is automatically resolved by the system due to inactivity."
+        "MESSAGE_HELP": "Diese Nachricht erhält der Kunde, wenn das System eine Konversation wegen Inaktivität automatisch löst."
       },
       "FEATURES": {
         "INBOUND_EMAIL_ENABLED": "Konversationskontinuität mit E-Mails ist für Ihr Konto aktiviert.",
@@ -179,7 +179,7 @@
     "MULTISELECT": {
       "ENTER_TO_SELECT": "Drücken Sie zur Auswahl die Eingabetaste",
       "ENTER_TO_REMOVE": "Drücken Sie zum Entfernen die Eingabetaste",
-      "NO_OPTIONS": "List is empty",
+      "NO_OPTIONS": "Die Liste ist leer",
       "SELECT_ONE": "Eines wählen",
       "SELECT": "Auswählen"
     }
@@ -196,13 +196,13 @@
   },
   "COMMAND_BAR": {
     "SEARCH_PLACEHOLDER": "Suchen oder springen zu",
-    "SNOOZE_PLACEHOLDER": "Type a time e.g. tomorrow, 2 hours, next friday, jan 15...",
-    "CONFIRM_BULK_PLACEHOLDER": "Apply to {n} conversation? | Apply to {n} conversations?",
-    "EMPTY": "No matches for \"{query}\"",
-    "LINK_COPIED": "Conversation link copied",
-    "SELECTED_COUNT": "{count} selected",
+    "SNOOZE_PLACEHOLDER": "Zeit eingeben, z. B. morgen, 2 Stunden, Freitag, 15 Januar...",
+    "CONFIRM_BULK_PLACEHOLDER": "Auf {n} Konversation anwenden? | Auf {n} Konversationen anwenden?",
+    "EMPTY": "Keine Treffer für „{query}“",
+    "LINK_COPIED": "Link zur Konversation kopiert",
+    "SELECTED_COUNT": "{count} ausgewählt",
     "HINTS": {
-      "NAVIGATE": "navigate",
+      "NAVIGATE": "navigieren",
       "SELECT": "Auswählen",
       "BACK": "zurück",
       "CLOSE": "schließen"
@@ -216,7 +216,7 @@
       "CHANGE_PRIORITY": "Priorität ändern",
       "CHANGE_TEAM": "Team wechseln",
       "SNOOZE_CONVERSATION": "Konversation stummschalten",
-      "EXECUTE_MACRO": "Execute Macro",
+      "EXECUTE_MACRO": "Makro ausführen",
       "ADD_LABEL": "Label zur Konversation hinzufügen",
       "REMOVE_LABEL": "Label aus der Konversation entfernen",
       "SETTINGS": "Einstellungen",
@@ -226,38 +226,38 @@
       "CONVERSATIONS": "Gespräche",
       "CONTACTS": "Kontakte",
       "ARTICLES": "Artikel",
-      "CANNED_RESPONSES": "Canned responses",
-      "ACCOUNT": "Account",
-      "HELP": "Help",
-      "PAGE": "This page",
+      "CANNED_RESPONSES": "Vorgefertigte Antworten",
+      "ACCOUNT": "Konto",
+      "HELP": "Hilfe",
+      "PAGE": "Diese Seite",
       "CREATE": "Erstellen",
-      "LIST": "Conversation list"
+      "LIST": "Konversationsliste"
     },
     "COMMANDS": {
       "GO_TO_MY_INBOX": "Zu „Mein Postfach“",
       "GO_TO_CONVERSATION_DASHBOARD": "Zur Konversationsübersicht",
-      "GO_TO_MENTIONS": "Go to Mentions",
-      "GO_TO_PARTICIPATING": "Go to Participating Conversations",
-      "GO_TO_UNATTENDED": "Go to Unattended Conversations",
+      "GO_TO_MENTIONS": "Zu Erwähnungen",
+      "GO_TO_PARTICIPATING": "Zu Konversationen mit meiner Beteiligung",
+      "GO_TO_UNATTENDED": "Zu unbeantworteten Konversationen",
       "GO_TO_CONTACTS_DASHBOARD": "Zur Kontaktübersicht",
-      "GO_TO_ACTIVE_CONTACTS": "Go to Active Contacts",
-      "GO_TO_COMPANIES": "Go to Companies",
+      "GO_TO_ACTIVE_CONTACTS": "Zu aktiven Kontakten",
+      "GO_TO_COMPANIES": "Zu Unternehmen",
       "GO_TO_CAPTAIN": "Zu Captain",
-      "GO_TO_CAPTAIN_FAQS": "Go to Captain FAQs",
-      "GO_TO_CAPTAIN_DOCUMENTS": "Go to Captain Documents",
-      "GO_TO_CAPTAIN_SCENARIOS": "Go to Captain Scenarios",
-      "GO_TO_CAPTAIN_PLAYGROUND": "Go to Captain Playground",
-      "GO_TO_CAPTAIN_INBOXES": "Go to Captain Inboxes",
-      "GO_TO_CAPTAIN_TOOLS": "Go to Captain Tools",
+      "GO_TO_CAPTAIN_FAQS": "Zu Captain-FAQs",
+      "GO_TO_CAPTAIN_DOCUMENTS": "Zu Captain-Dokumenten",
+      "GO_TO_CAPTAIN_SCENARIOS": "Zu Captain-Szenarien",
+      "GO_TO_CAPTAIN_PLAYGROUND": "Zum Captain-Playground",
+      "GO_TO_CAPTAIN_INBOXES": "Zu Captain-Posteingängen",
+      "GO_TO_CAPTAIN_TOOLS": "Zu Captain-Werkzeugen",
       "GO_TO_CAPTAIN_SETTINGS": "Go to Captain Settings",
       "GO_TO_CALLS_DASHBOARD": "Zum Anruf-Dashboard",
       "GO_TO_CAMPAIGNS": "Zu Kampagnen",
       "GO_TO_SMS_CAMPAIGNS": "Go to SMS Campaigns",
       "GO_TO_WHATSAPP_CAMPAIGNS": "Go to WhatsApp Campaigns",
       "GO_TO_HELP_CENTER": "Zum Help Center",
-      "GO_TO_HELP_CENTER_CATEGORIES": "Go to Help Center Categories",
-      "GO_TO_HELP_CENTER_LOCALES": "Go to Help Center Locales",
-      "GO_TO_HELP_CENTER_SETTINGS": "Go to Help Center Settings",
+      "GO_TO_HELP_CENTER_CATEGORIES": "Zu Kategorien des Hilfezentrums",
+      "GO_TO_HELP_CENTER_LOCALES": "Zu Sprachen des Hilfezentrums",
+      "GO_TO_HELP_CENTER_SETTINGS": "Zu Einstellungen des Hilfezentrums",
       "GO_TO_REPORTS_OVERVIEW": "Zur Berichtsübersicht",
       "GO_TO_CONVERSATION_REPORTS": "Gehen Sie zu Konversationsberichten",
       "GO_TO_AGENT_REPORTS": "Zu den Agentenberichten",
@@ -267,7 +267,7 @@
       "GO_TO_CSAT_REPORTS": "Zu den CSAT-Berichten",
       "GO_TO_BOT_REPORTS": "Zu den Bot-Berichten",
       "GO_TO_SLA_REPORTS": "Zu den SLA-Berichten",
-      "GO_TO_MONITOR_REPORTS": "Go to Monitors",
+      "GO_TO_MONITOR_REPORTS": "Zu Monitoren",
       "GO_TO_SETTINGS_AGENTS": "Zu den Agenten-Einstellungen",
       "GO_TO_SETTINGS_TEAMS": "Zu den Team Einstellungen",
       "GO_TO_SETTINGS_INBOXES": "Zu den Posteingangseinstellungen",
@@ -275,16 +275,16 @@
       "GO_TO_SETTINGS_LABELS": "Zu den Labeleinstellungen",
       "GO_TO_SETTINGS_CUSTOM_ATTRIBUTES": "Zu den benutzerdefinierten Attributen",
       "GO_TO_SETTINGS_AUTOMATION": "Zu Automatisierungen",
-      "GO_TO_SETTINGS_AGENT_BOTS": "Go to Agent Bots",
+      "GO_TO_SETTINGS_AGENT_BOTS": "Zu Agenten-Bots",
       "GO_TO_SETTINGS_MACROS": "Zu Makros",
       "GO_TO_SETTINGS_CANNED_RESPONSES": "Zu den Einstellungen für vorgefertigte Antworten",
       "GO_TO_SETTINGS_SLA": "Zu den SLA-Einstellungen",
-      "GO_TO_SETTINGS_CONVERSATION_WORKFLOW": "Go to Conversation Workflow",
-      "GO_TO_SETTINGS_INTEGRATIONS": "Go to Integration Settings",
+      "GO_TO_SETTINGS_CONVERSATION_WORKFLOW": "Zum Konversationsablauf",
+      "GO_TO_SETTINGS_INTEGRATIONS": "Zu Integrationseinstellungen",
       "GO_TO_SETTINGS_DATA": "Zu Daten",
       "GO_TO_SETTINGS_AUDIT_LOGS": "Zu den Audit-Protokollen",
-      "GO_TO_SETTINGS_CUSTOM_ROLES": "Go to Custom Roles",
-      "GO_TO_SETTINGS_SECURITY": "Go to Security Settings",
+      "GO_TO_SETTINGS_CUSTOM_ROLES": "Zu benutzerdefinierten Rollen",
+      "GO_TO_SETTINGS_SECURITY": "Zu Sicherheitseinstellungen",
       "GO_TO_SETTINGS_BILLING": "Zur Abrechnung",
       "GO_TO_SETTINGS_ACCOUNT": "Zu den Kontoeinstellungen",
       "GO_TO_SETTINGS_PROFILE": "Zu Profileinstellungen",
@@ -293,8 +293,8 @@
       "AI_ASSIST": "AI-Assistent",
       "ASSIGN_PRIORITY": "Priorität zuweisen",
       "ASSIGN_A_TEAM": "Ein Team zuweisen",
-      "EXECUTE_A_MACRO": "Execute a macro",
-      "CONFIRM_BULK_ACTION": "Yes, apply to {n} conversation | Yes, apply to {n} conversations",
+      "EXECUTE_A_MACRO": "Makro ausführen",
+      "CONFIRM_BULK_ACTION": "Ja, auf {n} Konversation anwenden | Ja, auf {n} Konversationen anwenden",
       "MUTE_CONVERSATION": "Konversation stummschalten",
       "UNMUTE_CONVERSATION": "Konversation entstummen",
       "REMOVE_LABEL_FROM_CONVERSATION": "Label aus der Konversation entfernen",
@@ -313,35 +313,35 @@
       "DARK_MODE": "Dunkel",
       "SYSTEM_MODE": "System",
       "SNOOZE_NOTIFICATION": "Ungelesene Benachrichtigungen",
-      "GO_TO_INBOX": "Go to inbox",
-      "GO_TO_TEAM": "Go to team",
-      "GO_TO_LABEL": "Go to label",
-      "GO_TO_FOLDER": "Go to folder",
-      "GO_TO_SEGMENT": "Go to contact segment",
-      "GO_TO_TAGGED_CONTACTS": "Go to contacts tagged with",
-      "VIEW_CONTACT": "View contact",
+      "GO_TO_INBOX": "Zum Posteingang",
+      "GO_TO_TEAM": "Zum Team",
+      "GO_TO_LABEL": "Zum Label",
+      "GO_TO_FOLDER": "Zum Ordner",
+      "GO_TO_SEGMENT": "Zum Kontaktsegment",
+      "GO_TO_TAGGED_CONTACTS": "Zu Kontakten mit dem Label",
+      "VIEW_CONTACT": "Kontakt anzeigen",
       "COPY_CONVERSATION_LINK": "Konversationslink kopieren",
-      "INSERT_CANNED_RESPONSE": "Insert canned response",
+      "INSERT_CANNED_RESPONSE": "Vorgefertigte Antwort einfügen",
       "SET_AVAILABILITY": "Verfügbarkeit festlegen",
-      "SWITCH_ACCOUNT": "Switch account",
-      "SWITCH_ASSISTANT": "Switch assistant",
-      "SWITCH_PORTAL": "Switch portal",
-      "KEYBOARD_SHORTCUTS": "Keyboard shortcuts",
-      "SEE_ALL_RESULTS": "See all results for \"{query}\"",
+      "SWITCH_ACCOUNT": "Konto wechseln",
+      "SWITCH_ASSISTANT": "Assistent wechseln",
+      "SWITCH_PORTAL": "Portal wechseln",
+      "KEYBOARD_SHORTCUTS": "Tastenkürzel",
+      "SEE_ALL_RESULTS": "Alle Ergebnisse für „{query}“ anzeigen",
       "NEW_INBOX": "Neuer Posteingang",
       "NEW_TEAM": "Neues Team",
-      "NEW_MACRO": "New macro",
-      "PAGE_DOCS": "{title} documentation",
-      "DELETE_AGENT": "Delete agent",
-      "DELETE_LABEL": "Delete label",
-      "DELETE_CANNED_RESPONSE": "Delete canned response",
-      "DELETE_CUSTOM_ATTRIBUTE": "Delete custom attribute",
+      "NEW_MACRO": "Neues Makro",
+      "PAGE_DOCS": "Dokumentation zu {title}",
+      "DELETE_AGENT": "Agent löschen",
+      "DELETE_LABEL": "Label löschen",
+      "DELETE_CANNED_RESPONSE": "Vorgefertigte Antwort löschen",
+      "DELETE_CUSTOM_ATTRIBUTE": "Benutzerdefiniertes Attribut löschen",
       "BACK_TO": "Zurück zu {page}",
-      "SWITCH_TAB": "Switch tab",
+      "SWITCH_TAB": "Tab wechseln",
       "FILTER_BY_STATUS": "Nach Status filtern",
       "SORT_BY": "Sortieren nach",
-      "SHOW_CONTACT_PANEL": "Show contact panel",
-      "HIDE_CONTACT_PANEL": "Hide contact panel"
+      "SHOW_CONTACT_PANEL": "Kontaktbereich einblenden",
+      "HIDE_CONTACT_PANEL": "Kontaktbereich ausblenden"
     }
   },
   "DASHBOARD_APPS": {

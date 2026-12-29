@@ -1,46 +1,46 @@
 {
   "CONVERSATION_EXPORT": {
-    "TITLE": "Download conversation report",
-    "FILTERS": "Conversation filters",
-    "SELECT_COLUMNS": "Export columns ({count})",
-    "HISTORY": "Full message history",
+    "TITLE": "Konversationsbericht herunterladen",
+    "FILTERS": "Konversationsfilter",
+    "SELECT_COLUMNS": "Spalten für den Export ({count})",
+    "HISTORY": "Vollständiger Nachrichtenverlauf",
     "REQUIRED_COLUMN": "Benötigt",
-    "SEARCH_COLUMNS": "Search columns",
-    "NO_MATCHING_COLUMNS": "No matching columns",
-    "CSV": "CSV with one row per conversation.",
-    "ZIP": "ZIP with the conversation CSV, all messages including activity and private notes, and a manifest.",
-    "PREVIEW": "Preview · up to 5 conversations",
-    "NO_VALUE": "No recorded value for this conversation",
-    "INCOMPLETE_FILTER": "Complete or remove each filter to preview these conversations.",
-    "REMOVE_FILTER": "Remove {field} filter",
-    "LOADING": "Loading preview…",
-    "PREVIEW_ERROR": "Could not load the preview.",
-    "EMPTY": "No conversations match these filters.",
-    "EDIT_FILTERS": "Edit filters",
-    "UTC": "All exported timestamps are in UTC. Conversations are selected when the export runs.",
-    "PREVIOUS": "View previous exports in Settings → Data → Exports",
-    "ACTIVE_ERROR": "Could not check exports in progress.",
-    "ACTIVE": "Exports in progress",
+    "SEARCH_COLUMNS": "Spalten suchen",
+    "NO_MATCHING_COLUMNS": "Keine passenden Spalten",
+    "CSV": "CSV mit einer Zeile je Konversation.",
+    "ZIP": "ZIP mit der CSV der Konversationen, allen Nachrichten einschließlich Aktivitäten und privater Notizen sowie einem Inhaltsverzeichnis.",
+    "PREVIEW": "Vorschau · bis zu 5 Konversationen",
+    "NO_VALUE": "Für diese Konversation ist kein Wert erfasst",
+    "INCOMPLETE_FILTER": "Füllen Sie jeden Filter aus oder entfernen Sie ihn, um diese Konversationen in der Vorschau zu sehen.",
+    "REMOVE_FILTER": "Filter {field} entfernen",
+    "LOADING": "Vorschau wird geladen…",
+    "PREVIEW_ERROR": "Die Vorschau konnte nicht geladen werden.",
+    "EMPTY": "Keine Konversation passt zu diesen Filtern.",
+    "EDIT_FILTERS": "Filter bearbeiten",
+    "UTC": "Alle exportierten Zeiten sind in UTC. Die Konversationen werden ausgewählt, wenn der Export läuft.",
+    "PREVIOUS": "Frühere Exporte unter Einstellungen → Daten → Exporte ansehen",
+    "ACTIVE_ERROR": "Laufende Exporte konnten nicht geprüft werden.",
+    "ACTIVE": "Laufende Exporte",
     "COUNTS": "{done} von {total}",
-    "LIMIT": "All {count} export slots are in use. You can start an export when a slot becomes available.",
-    "EXPORT": "Export",
-    "EXPORT_ALL": "Export all conversations",
-    "DATE": "Filter date",
-    "END_DATE": "End date",
+    "LIMIT": "Alle {count} Exportplätze sind belegt. Sobald einer frei wird, können Sie einen Export starten.",
+    "EXPORT": "Exportieren",
+    "EXPORT_ALL": "Alle Konversationen exportieren",
+    "DATE": "Filterdatum",
+    "END_DATE": "Enddatum",
     "UNASSIGNED": "Nicht zugewiesen",
-    "NO_TEAM": "No team",
-    "NO_LABEL": "Unlabeled",
-    "NO_PRIORITY": "No priority",
-    "CHOICES_ERROR": "Could not load export filter options.",
-    "FILTERED": "Filtered conversations",
-    "ALL": "All conversations",
+    "NO_TEAM": "Kein Team",
+    "NO_LABEL": "Ohne Label",
+    "NO_PRIORITY": "Keine Priorität",
+    "CHOICES_ERROR": "Die Filteroptionen für den Export konnten nicht geladen werden.",
+    "FILTERED": "Gefilterte Konversationen",
+    "ALL": "Alle Konversationen",
     "MODES": {
-      "before": "Before",
-      "after": "After",
-      "between": "Between"
+      "before": "Vor",
+      "after": "Nach",
+      "between": "Zwischen"
     },
     "FIELDS": {
-      "created_at": "Conversation created at",
+      "created_at": "Konversation erstellt am",
       "assignee_ids": "Zugewiesener",
       "team_ids": "Team",
       "inbox_ids": "Posteingang",
@@ -49,29 +49,29 @@
       "priorities": "Priorität"
     },
     "COLUMNS": {
-      "conversation_display_id": "Conversation display ID",
+      "conversation_display_id": "Anzeige-ID der Konversation",
       "created_at": "Erstellt am",
       "last_activity_at": "Letzte Aktivität am",
-      "last_resolved_at": "Resolved at",
+      "last_resolved_at": "Gelöst am",
       "inbox_name": "Posteingang",
       "team_name": "Team",
       "assignee_name": "Zugewiesener",
-      "contact_name": "Contact name",
+      "contact_name": "Name des Kontakts",
       "status": "Status",
       "priority": "Priorität",
       "labels": "Labels",
-      "contact_id": "Contact ID",
-      "channel": "Channel",
-      "contact_phone_number": "Contact phone",
-      "contact_email": "Contact email",
-      "contact_country": "Contact country",
-      "first_reply_at": "First reply at",
-      "first_response_time_seconds": "First response time (seconds)",
-      "resolution_time_seconds": "Resolution time (seconds)",
-      "avg_next_response_time_seconds": "Average next response time (seconds)",
-      "last_captain_handoff_at": "Handed off from Captain at",
-      "sla_policy_name": "SLA policy",
-      "sla_status": "SLA status"
+      "contact_id": "Kontakt-ID",
+      "channel": "Kanal",
+      "contact_phone_number": "Telefon des Kontakts",
+      "contact_email": "E-Mail des Kontakts",
+      "contact_country": "Land des Kontakts",
+      "first_reply_at": "Erste Antwort am",
+      "first_response_time_seconds": "Zeit bis zur ersten Antwort (Sekunden)",
+      "resolution_time_seconds": "Zeit bis zur Lösung (Sekunden)",
+      "avg_next_response_time_seconds": "Durchschnittliche Zeit bis zur nächsten Antwort (Sekunden)",
+      "last_captain_handoff_at": "Von Captain übergeben am",
+      "sla_policy_name": "SLA-Richtlinie",
+      "sla_status": "SLA-Status"
     }
   },
   "MONITORS": {
@@ -257,7 +257,7 @@
     "HEADER": "Gespräche",
     "LOADING_CHART": "Diagrammdaten laden ...",
     "NO_ENOUGH_DATA": "Wir haben nicht genügend Datenpunkte erhalten, um einen Bericht zu erstellen. Bitte versuchen Sie es später erneut.",
-    "DOWNLOAD_CONVERSATION_REPORTS": "Download conversation reports",
+    "DOWNLOAD_CONVERSATION_REPORTS": "Konversationsberichte herunterladen",
     "DATA_FETCHING_FAILED": "Daten konnten nicht abgerufen werden. Bitte versuchen Sie es später erneut.",
     "SUMMARY_FETCHING_FAILED": "Zusammenfassung konnte nicht abgerufen werden. Bitte versuchen Sie es später erneut.",
     "METRICS": {
@@ -277,14 +277,14 @@
         "NAME": "Erste Antwortzeit",
         "DESC": "( Durchschnitt )",
         "INFO_TEXT": "Gesamtzahl der Konversationen, die für die Berechnung verwendet wurden:",
-        "TOOLTIP_DESCRIPTION": "Based on {count} conversation | Based on {count} conversations",
+        "TOOLTIP_DESCRIPTION": "Basierend auf {count} Konversation | Basierend auf {count} Konversationen",
         "TOOLTIP_TEXT": "Die Zeit bis zur ersten Reaktion beträgt {metricValue} (basierend auf {conversationCount} Konversationen)"
       },
       "RESOLUTION_TIME": {
         "NAME": "Lösungszeit",
         "DESC": "( Durchschnitt )",
         "INFO_TEXT": "Gesamtzahl der Konversationen, die für die Berechnung verwendet wurden:",
-        "TOOLTIP_DESCRIPTION": "Based on {count} conversation | Based on {count} conversations",
+        "TOOLTIP_DESCRIPTION": "Basierend auf {count} Konversation | Basierend auf {count} Konversationen",
         "TOOLTIP_TEXT": "Die Lösungszeit beträgt {metricValue} (basierend auf {conversationCount} Konversationen)"
       },
       "RESOLUTION_COUNT": {
@@ -301,8 +301,8 @@
       },
       "REPLY_TIME": {
         "NAME": "Wartezeit des Kunden",
-        "TOOLTIP_LABEL": "Waiting time",
-        "TOOLTIP_DESCRIPTION": "Based on {count} reply | Based on {count} replies",
+        "TOOLTIP_LABEL": "Wartezeit",
+        "TOOLTIP_DESCRIPTION": "Basierend auf {count} Antwort | Basierend auf {count} Antworten",
         "TOOLTIP_TEXT": "Die Wartezeit beträgt {metricValue} (basierend auf {conversationCount} Antworten)",
         "DESC": ""
       }
@@ -311,8 +311,8 @@
       "LAST_7_DAYS": "Letzten 7 Tage",
       "LAST_14_DAYS": "Letzten 14 Tage",
       "LAST_30_DAYS": "Letzte 30 Tage",
-      "THIS_MONTH": "This month",
-      "LAST_MONTH": "Last month",
+      "THIS_MONTH": "Dieser Monat",
+      "LAST_MONTH": "Letzter Monat",
       "LAST_3_MONTHS": "Die letzten 3 Monate",
       "LAST_6_MONTHS": "Die letzten 6 Monate",
       "LAST_YEAR": "Letztes Jahr",
@@ -386,7 +386,7 @@
       "EMPTY": "Für diesen Balken wurden keine Einträge gefunden.",
       "ERROR": "Einträge konnten nicht geladen werden. Bitte versuche es erneut.",
       "ADMIN_ONLY": "Nur Administratoren können die Einträge eines Berichts aufschlüsseln.",
-      "LOAD_MORE": "Load more",
+      "LOAD_MORE": "Mehr laden",
       "PREVIOUS_BUCKET": "Vorheriger Balken",
       "NEXT_BUCKET": "Nächster Balken",
       "VIEW_ALL": "Alle anzeigen",
@@ -400,13 +400,13 @@
       "OUTGOING_MESSAGE": "Ausgehende Nachricht"
     },
     "PAGINATION": {
-      "RESULTS": "Showing {start} to {end} of {total} results",
-      "PER_PAGE_TEMPLATE": "{size} / page"
+      "RESULTS": "{start} bis {end} von {total} Ergebnissen",
+      "PER_PAGE_TEMPLATE": "{size} / Seite"
     }
   },
   "AGENT_REPORTS": {
     "HEADER": "Agenten-Übersicht",
-    "DESCRIPTION": "Easily track agent performance with key metrics such as conversations, response times, resolution times, and resolved cases. Click an agent's name to learn more.",
+    "DESCRIPTION": "Behalten Sie die Leistung der Agenten im Blick, mit Kennzahlen wie Konversationen, Antwortzeiten, Lösungszeiten und gelösten Fällen. Klicken Sie auf einen Namen, um mehr zu erfahren.",
     "LOADING_CHART": "Diagrammdaten laden ...",
     "NO_ENOUGH_DATA": "Wir haben nicht genügend Datenpunkte erhalten, um einen Bericht zu erstellen. Bitte versuchen Sie es später erneut.",
     "DOWNLOAD_AGENT_REPORTS": "Agenten-Berichte herunterladen",
@@ -479,7 +479,7 @@
   },
   "LABEL_REPORTS": {
     "HEADER": "Label-Übersicht",
-    "DESCRIPTION": "Track label performance with key metrics including conversations, response times, resolution times, and resolved cases. Click a label name for detailed insights.",
+    "DESCRIPTION": "Behalten Sie Labels im Blick, mit Kennzahlen wie Konversationen, Antwortzeiten, Lösungszeiten und gelösten Fällen. Klicken Sie auf ein Label für Einzelheiten.",
     "LOADING_CHART": "Diagrammdaten laden...",
     "NO_ENOUGH_DATA": "Wir haben nicht genügend Datenpunkte erhalten, um einen Bericht zu erstellen. Bitte versuchen Sie es später erneut.",
     "DOWNLOAD_LABEL_REPORTS": "Label-Berichte herunterladen",
@@ -552,16 +552,16 @@
   },
   "INBOX_REPORTS": {
     "HEADER": "Posteingangsübersicht",
-    "DESCRIPTION": "Quickly view your inbox performance with key metrics like conversations, response times, resolution times, and resolved cases—all in one place. Click an inbox name for more details.",
+    "DESCRIPTION": "Sehen Sie die wichtigsten Kennzahlen Ihrer Posteingänge auf einen Blick: Konversationen, Antwortzeiten, Lösungszeiten und gelöste Fälle. Klicken Sie auf einen Posteingang für Einzelheiten.",
     "LOADING_CHART": "Diagrammdaten laden ...",
     "NO_ENOUGH_DATA": "Wir haben nicht genügend Datenpunkte erhalten, um einen Bericht zu erstellen. Bitte versuchen Sie es später erneut.",
     "DOWNLOAD_INBOX_REPORTS": "Agenten-Berichte herunterladen",
     "FILTER_DROPDOWN_LABEL": "Eingang auswählen",
-    "ALL_INBOXES": "All Inboxes",
-    "SEARCH_INBOX": "Search Inbox",
+    "ALL_INBOXES": "Alle Posteingänge",
+    "SEARCH_INBOX": "Posteingang suchen",
     "FILTERS": {
       "INPUT_PLACEHOLDER": {
-        "INBOXES": "Search inboxes"
+        "INBOXES": "Posteingänge suchen"
       }
     },
     "METRICS": {
@@ -627,7 +627,7 @@
   },
   "TEAM_REPORTS": {
     "HEADER": "Team-Übersicht",
-    "DESCRIPTION": "Get a snapshot of your team's performance with essential metrics, including conversations, response times, resolution times, and resolved cases. Click a team name for more details.",
+    "DESCRIPTION": "Verschaffen Sie sich einen Überblick über Ihre Teams, mit Kennzahlen wie Konversationen, Antwortzeiten, Lösungszeiten und gelösten Fällen. Klicken Sie auf ein Team für Einzelheiten.",
     "LOADING_CHART": "Diagrammdaten laden ...",
     "NO_ENOUGH_DATA": "Wir haben nicht genügend Datenpunkte erhalten, um einen Bericht zu erstellen. Bitte versuchen Sie es später erneut.",
     "DOWNLOAD_TEAM_REPORTS": "Team-Berichte herunterladen",
@@ -703,8 +703,8 @@
   },
   "CSAT_REPORTS": {
     "HEADER": "CSAT-Berichte",
-    "NO_RECORDS": "No responses yet",
-    "NO_RECORDS_DESCRIPTION": "CSAT survey responses will appear here once customers start providing feedback.",
+    "NO_RECORDS": "Noch keine Antworten",
+    "NO_RECORDS_DESCRIPTION": "Antworten auf CSAT-Umfragen erscheinen hier, sobald Kunden Rückmeldung geben.",
     "DOWNLOAD": "CSAT-Berichte herunterladen",
     "DOWNLOAD_FAILED": "CSAT-Berichte konnten nicht heruntergeladen werden",
     "FILTERS": {
@@ -713,9 +713,9 @@
       "NO_FILTER": "Keine Filter verfügbar",
       "INPUT_PLACEHOLDER": {
         "AGENTS": "Agenten suchen",
-        "INBOXES": "Search inboxes",
+        "INBOXES": "Posteingänge suchen",
         "TEAMS": "Teams suchen",
-        "RATINGS": "Search ratings"
+        "RATINGS": "Bewertungen suchen"
       },
       "AGENTS": {
         "LABEL": "Agent"
@@ -737,14 +737,14 @@
         "RATING": "Bewertung",
         "FEEDBACK_TEXT": "Feedback-Kommentar",
         "CONVERSATION": "Konversation",
-        "CUSTOMER": "Customer",
+        "CUSTOMER": "Kunde",
         "RESPONSE": "Antwort",
-        "HANDLED_BY": "Handled by"
+        "HANDLED_BY": "Bearbeitet von"
       },
-      "UNKNOWN_CUSTOMER": "Unknown customer"
+      "UNKNOWN_CUSTOMER": "Unbekannter Kunde"
     },
-    "NO_AGENT": "No assigned agent",
-    "NO_FEEDBACK": "No feedback provided",
+    "NO_AGENT": "Kein Agent zugewiesen",
+    "NO_FEEDBACK": "Keine Rückmeldung",
     "METRIC": {
       "TOTAL_RESPONSES": {
         "LABEL": "Antworten gesamt",
@@ -758,7 +758,7 @@
         "LABEL": "Antwortrate",
         "TOOLTIP": "Anzahl aller Antworten / Anzahl der gesendeten CSAT-Umfrage * 100"
       },
-      "RATING_DISTRIBUTION": "Rating distribution"
+      "RATING_DISTRIBUTION": "Verteilung der Bewertungen"
     },
     "REVIEW_NOTES": {
       "TITLE": "Review notes",
@@ -803,7 +803,7 @@
   "OVERVIEW_REPORTS": {
     "HEADER": "Übersicht",
     "LIVE": "Live",
-    "HEATMAP_ARIA_LABEL": "{metric} by day and hour",
+    "HEATMAP_ARIA_LABEL": "{metric} nach Tag und Stunde",
     "ACCOUNT_CONVERSATIONS": {
       "HEADER": "Offene Konversationen",
       "LOADING_MESSAGE": "Konversationsdaten werden geladen...",
@@ -820,7 +820,7 @@
       "DOWNLOAD_REPORT": "Bericht herunterladen"
     },
     "RESOLUTION_HEATMAP": {
-      "HEADER": "Resolutions",
+      "HEADER": "Lösungen",
       "NO_CONVERSATIONS": "Keine Konversation",
       "CONVERSATION": "{count} Konversation",
       "CONVERSATIONS": "{count} Konversationen",
@@ -838,10 +838,10 @@
       }
     },
     "TEAM_CONVERSATIONS": {
-      "ALL_TEAMS": "All Teams",
-      "HEADER": "Conversations by teams",
-      "LOADING_MESSAGE": "Loading team metrics...",
-      "NO_TEAMS": "There is no data available",
+      "ALL_TEAMS": "Alle Teams",
+      "HEADER": "Konversationen nach Teams",
+      "LOADING_MESSAGE": "Teamkennzahlen werden geladen...",
+      "NO_TEAMS": "Keine Daten vorhanden",
       "TABLE_HEADER": {
         "TEAM": "Team",
         "OPEN": "Öffnen",
@@ -920,9 +920,9 @@
     "AGENT": "Agent",
     "TEAM": "Team",
     "LABEL": "Label",
-    "AVG_RESOLUTION_TIME": "Avg. Resolution Time",
-    "AVG_FIRST_RESPONSE_TIME": "Avg. First Response Time",
-    "AVG_REPLY_TIME": "Avg. Customer Waiting Time",
+    "AVG_RESOLUTION_TIME": "Ø Zeit bis zur Lösung",
+    "AVG_FIRST_RESPONSE_TIME": "Ø Zeit bis zur ersten Antwort",
+    "AVG_REPLY_TIME": "Ø Wartezeit der Kunden",
     "RESOLUTION_COUNT": "Auflösungsanzahl",
     "CONVERSATIONS": "Anzahl der Konversationen"
   }

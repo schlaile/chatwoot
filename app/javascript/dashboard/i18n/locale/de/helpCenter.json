@@ -2,7 +2,7 @@
   "HELP_CENTER": {
     "TITLE": "Hilfezentrum",
     "NEW_PAGE": {
-      "DESCRIPTION": "Create self-service help center portals for your customers. Help them find answers quickly, without waiting. Streamline inquiries, boost agent efficiency, and elevate customer support.",
+      "DESCRIPTION": "Erstellen Sie Hilfezentren zur Selbsthilfe für Ihre Kunden, damit sie Antworten schnell und ohne Warten finden. Das bündelt Anfragen, entlastet die Agenten und verbessert den Kundendienst.",
       "CREATE_PORTAL_BUTTON": "Portal erstellen"
     },
     "HEADER": {
@@ -45,14 +45,14 @@
         "TITLE": "Bild hochladen",
         "UPLOADING": "Hochladen...",
         "SUCCESS": "Bild erfolgreich hochgeladen",
-        "UPLOAD_FAILED": "Upload failed",
-        "RATE_LIMITED": "Upload limit reached. Try again in a few minutes.",
+        "UPLOAD_FAILED": "Hochladen fehlgeschlagen",
+        "RATE_LIMITED": "Grenze für Uploads erreicht. Bitte in einigen Minuten erneut versuchen.",
         "RETRY": "Erneut versuchen",
         "REMOVE": "Entfernen",
-        "CANCEL": "Cancel upload",
+        "CANCEL": "Hochladen abbrechen",
         "ERROR_FILE_SIZE": "Bildgröße sollte kleiner als {size}MB sein",
-        "ERROR_ATTACHMENT_FILE_SIZE": "File size should be less than {size}MB",
-        "ERROR_UNSUPPORTED_TYPE": "This file type is not supported",
+        "ERROR_ATTACHMENT_FILE_SIZE": "Die Datei muss kleiner als {size} MB sein",
+        "ERROR_UNSUPPORTED_TYPE": "Dieser Dateityp wird nicht unterstützt",
         "ERROR_FILE_FORMAT": "Bildformat sollte jpg, jpeg oder png sein",
         "ERROR_FILE_DIMENSIONS": "Bildgröße sollte kleiner als 2000 x 2000 sein"
       }
@@ -165,8 +165,8 @@
         },
         "SEND_CNAME_INSTRUCTIONS": {
           "API": {
-            "SUCCESS_MESSAGE": "CNAME instructions sent successfully",
-            "ERROR_MESSAGE": "Error while sending CNAME instructions"
+            "SUCCESS_MESSAGE": "CNAME-Anleitung erfolgreich gesendet",
+            "ERROR_MESSAGE": "Fehler beim Senden der CNAME-Anleitung"
           }
         }
       },
@@ -216,7 +216,7 @@
             "BODY": "Portal anpassen"
           },
           "FINISH": {
-            "TITLE": "Voila! 🎉",
+            "TITLE": "Geschafft! 🎉",
             "BODY": "Sie sind bereit!"
           }
         },
@@ -260,13 +260,13 @@
         "DOMAIN": {
           "LABEL": "Benutzerdefinierte Domain",
           "PLACEHOLDER": "Benutzerdefinierte Domain des Portals",
-          "HELP_TEXT": "Add only If you want to use a custom domain for your portals. Eg: {exampleURL}",
+          "HELP_TEXT": "Nur nötig, wenn Sie für Ihre Portale eine eigene Domain verwenden möchten. Z. B.: {exampleURL}",
           "ERROR": "Geben Sie eine gültige Domänen-URL ein"
         },
         "HOME_PAGE_LINK": {
           "LABEL": "Homepage-Link",
           "PLACEHOLDER": "Link zur Startseite des Portals",
-          "HELP_TEXT": "The link used to return from the portal to the home page. Eg: {exampleURL}",
+          "HELP_TEXT": "Der Link, der vom Portal zurück zur Startseite führt. Z. B.: {exampleURL}",
           "ERROR": "Geben Sie eine gültige Startseiten-URL ein"
         },
         "THEME_COLOR": {
@@ -318,9 +318,9 @@
       },
       "DELETE_LOCALE": {
         "DIALOG": {
-          "TITLE": "Delete {locale}?",
-          "DESCRIPTION": "This will permanently delete {articles} and {categories} in this locale. This action cannot be undone.",
-          "CONFIRM": "Delete locale"
+          "TITLE": "{locale} löschen?",
+          "DESCRIPTION": "Dadurch werden {articles} und {categories} in dieser Sprache endgültig gelöscht. Das kann nicht rückgängig gemacht werden.",
+          "CONFIRM": "Sprache löschen"
         },
         "API": {
           "SUCCESS_MESSAGE": "Sprache wurde erfolgreich aus dem Portal entfernt",
@@ -329,14 +329,14 @@
       },
       "DRAFT_LOCALE": {
         "API": {
-          "SUCCESS_MESSAGE": "Locale moved to draft successfully",
-          "ERROR_MESSAGE": "Unable to move locale to draft. Try again."
+          "SUCCESS_MESSAGE": "Sprache erfolgreich in Entwürfe verschoben",
+          "ERROR_MESSAGE": "Sprache konnte nicht in Entwürfe verschoben werden. Bitte erneut versuchen."
         }
       },
       "PUBLISH_LOCALE": {
         "API": {
-          "SUCCESS_MESSAGE": "Locale published successfully",
-          "ERROR_MESSAGE": "Unable to publish locale. Try again."
+          "SUCCESS_MESSAGE": "Sprache erfolgreich veröffentlicht",
+          "ERROR_MESSAGE": "Sprache konnte nicht veröffentlicht werden. Bitte erneut versuchen."
         }
       }
     },
@@ -378,8 +378,8 @@
     },
     "DRAFT_ARTICLE": {
       "API": {
-        "ERROR": "Error while drafting article",
-        "SUCCESS": "Article drafted successfully"
+        "ERROR": "Fehler beim Verschieben des Artikels in die Entwürfe",
+        "SUCCESS": "Artikel erfolgreich in die Entwürfe verschoben"
       }
     },
     "DELETE_ARTICLE": {
@@ -398,12 +398,12 @@
     },
     "REORDER_ARTICLE": {
       "API": {
-        "ERROR_MESSAGE": "Unable to reorder articles. Please try again."
+        "ERROR_MESSAGE": "Artikel konnten nicht neu sortiert werden. Bitte versuchen Sie es erneut."
       }
     },
     "REORDER_CATEGORY": {
       "API": {
-        "ERROR_MESSAGE": "Unable to reorder categories. Please try again."
+        "ERROR_MESSAGE": "Kategorien konnten nicht neu sortiert werden. Bitte versuchen Sie es erneut."
       }
     },
     "CREATE_ARTICLE": {
@@ -536,11 +536,11 @@
     "ARTICLES_PAGE": {
       "ARTICLE_CARD": {
         "CARD": {
-          "VIEWS": "{count} view | {count} views",
+          "VIEWS": "{count} Aufruf | {count} Aufrufe",
           "DROPDOWN_MENU": {
             "PUBLISH": "Veröffentlichen",
             "DRAFT": "Entwürfe",
-            "ARCHIVE": "Archive",
+            "ARCHIVE": "Archivieren",
             "TRANSLATE": "Übersetzen",
             "DELETE": "Löschen"
           },
@@ -552,58 +552,58 @@
           "PENDING_EDITS": "Unveröffentlichte Änderungen",
           "PENDING_EDITS_TOOLTIP": "Dieser veröffentlichte Artikel enthält unveröffentlichte Änderungen",
           "CATEGORY": {
-            "UNCATEGORISED": "Uncategorised"
+            "UNCATEGORISED": "Ohne Kategorie"
           }
         }
       },
       "ARTICLES_HEADER": {
         "TABS": {
-          "ALL": "All articles",
+          "ALL": "Alle Artikel",
           "DRAFT": "Entwürfe",
           "PUBLISHED": "Veröffentlicht",
           "ARCHIVED": "Archiviert"
         },
         "AUTHOR": {
-          "LABEL": "Filter by author: {author}",
-          "ALL": "All authors",
+          "LABEL": "Nach Autor filtern: {author}",
+          "ALL": "Alle Autoren",
           "ME": "Ich",
-          "SELECTED": "Selected author",
-          "SEARCH_PLACEHOLDER": "Search teammates..."
+          "SELECTED": "Ausgewählter Autor",
+          "SEARCH_PLACEHOLDER": "Teammitglieder suchen..."
         },
         "CATEGORY": {
-          "ALL": "All categories"
+          "ALL": "Alle Kategorien"
         },
         "LOCALE": {
-          "ALL": "All locales"
+          "ALL": "Alle Sprachen"
         },
         "SEARCH_PLACEHOLDER": "Artikel suchen...",
-        "NEW_ARTICLE": "New article"
+        "NEW_ARTICLE": "Neuer Artikel"
       },
       "EMPTY_STATE": {
         "ALL": {
-          "TITLE": "Write an article",
-          "SUBTITLE": "Write a rich article, let’s get started!",
-          "BUTTON_LABEL": "New article"
+          "TITLE": "Artikel schreiben",
+          "SUBTITLE": "Schreiben Sie einen ausführlichen Artikel, los geht’s!",
+          "BUTTON_LABEL": "Neuer Artikel"
         },
         "AUTHOR": {
           "TITLE": "Keine passenden Artikel",
-          "SUBTITLE": "Try another author or change the selected filters."
+          "SUBTITLE": "Wählen Sie einen anderen Autor oder ändern Sie die Filter."
         },
         "DRAFT": {
-          "TITLE": "There are no articles in drafts",
-          "SUBTITLE": "Draft articles will appear here"
+          "TITLE": "Keine Artikel in den Entwürfen",
+          "SUBTITLE": "Entwürfe erscheinen hier"
         },
         "PUBLISHED": {
-          "TITLE": "There are no published articles",
-          "SUBTITLE": "Published articles will appear here"
+          "TITLE": "Keine veröffentlichten Artikel",
+          "SUBTITLE": "Veröffentlichte Artikel erscheinen hier"
         },
         "ARCHIVED": {
-          "TITLE": "There are no articles in the archive",
-          "SUBTITLE": "Archived articles don't show up on the portal, you can use it to mark deprecated or outdated pages"
+          "TITLE": "Keine Artikel im Archiv",
+          "SUBTITLE": "Archivierte Artikel erscheinen nicht im Portal. Nutzen Sie das Archiv für veraltete Seiten"
         },
         "CATEGORY": {
-          "TITLE": "There are no articles in this category",
-          "SUBTITLE": "Articles in this category will appear here"
+          "TITLE": "Keine Artikel in dieser Kategorie",
+          "SUBTITLE": "Artikel dieser Kategorie erscheinen hier"
         },
         "SEARCH": {
           "TITLE": "Keine passenden Artikel",
@@ -619,7 +619,7 @@
         "CATEGORY_PLACEHOLDER": "Kategorie auswählen",
         "OPTIONAL": "(optional)",
         "CONFIRM": "Übersetzen",
-        "SELECTED_COUNT": "{count} selected",
+        "SELECTED_COUNT": "{count} ausgewählt",
         "CLEAR_SELECTION": "Auswahl löschen",
         "TRANSLATE_BUTTON": "Übersetzen",
         "CONFIRM_OVERWRITE": "Überschreiben und übersetzen",
@@ -633,12 +633,12 @@
       "BULK_ACTIONS": {
         "PUBLISH": "Veröffentlichen",
         "DRAFT": "Entwürfe",
-        "ARCHIVE": "Archive",
+        "ARCHIVE": "Archivieren",
         "TRANSLATE": "Übersetzen",
         "MOVE_TO_CATEGORY": "Kategorie",
         "DELETE": "Löschen",
-        "SELECT_ALL_MATCHING": "Select all {count} articles",
-        "ALL_IN_PROGRESS": "Working on {count} articles in the background. This may take a moment.",
+        "SELECT_ALL_MATCHING": "Alle {count} Artikel auswählen",
+        "ALL_IN_PROGRESS": "{count} Artikel werden im Hintergrund bearbeitet. Das kann einen Moment dauern.",
         "STATUS_SUCCESS": "Artikel erfolgreich aktualisiert",
         "STATUS_ERROR": "Artikel konnten nicht aktualisiert werden",
         "STATUS_SKIPPED": "1 Artikel mit unveröffentlichten Änderungen wurde übersprungen — öffne ihn, um die Änderungen zu veröffentlichen oder zu verwerfen. | {count} Artikel mit unveröffentlichten Änderungen wurden übersprungen — öffne sie, um die Änderungen zu veröffentlichen oder zu verwerfen.",
@@ -657,22 +657,22 @@
         "NEW_CATEGORY": "Neue Kategorie",
         "EDIT_CATEGORY": "Kategorie bearbeiten",
         "SEARCH_PLACEHOLDER": "Kategorien durchsuchen...",
-        "CATEGORIES_COUNT": "{n} category | {n} categories",
+        "CATEGORIES_COUNT": "{n} Kategorie | {n} Kategorien",
         "BREADCRUMB": {
-          "CATEGORY_LOCALE": "Categories ({localeCode})",
-          "ACTIVE_CATEGORY": "{categoryName} ({categoryCount} articles) | {categoryName} ({categoryCount} article)"
+          "CATEGORY_LOCALE": "Kategorien ({localeCode})",
+          "ACTIVE_CATEGORY": "{categoryName} ({categoryCount} Artikel) | {categoryName} ({categoryCount} Artikel)"
         }
       },
       "CATEGORY_EMPTY_STATE": {
         "TITLE": "Keine Kategorien gefunden",
-        "SUBTITLE": "Categories will appear here. You can add a category by clicking the 'New Category' button."
+        "SUBTITLE": "Kategorien erscheinen hier. Über „Neue Kategorie“ können Sie eine hinzufügen."
       },
       "SEARCH_EMPTY_STATE": {
         "TITLE": "Keine passenden Kategorien",
         "SUBTITLE": "Wir konnten keine Kategorien finden, die deiner Suche entsprechen. Versuche es mit einem anderen Begriff."
       },
       "CATEGORY_CARD": {
-        "ARTICLES_COUNT": "{count} article | {count} articles"
+        "ARTICLES_COUNT": "{count} Artikel | {count} Artikel"
       },
       "CATEGORY_DIALOG": {
         "CREATE": {
@@ -726,22 +726,22 @@
       }
     },
     "LOCALES_PAGE": {
-      "LOCALES_COUNT": "No locales available | {n} locale | {n} locales",
-      "NEW_LOCALE_BUTTON_TEXT": "New locale",
+      "LOCALES_COUNT": "Keine Sprachen verfügbar | {n} Sprache | {n} Sprachen",
+      "NEW_LOCALE_BUTTON_TEXT": "Neue Sprache",
       "SEARCH_PLACEHOLDER": "Sprachversionen durchsuchen...",
       "SEARCH_EMPTY_STATE": {
         "TITLE": "Keine passenden Sprachversionen",
         "SUBTITLE": "Wir konnten keine Sprachversionen finden, die deiner Suche entsprechen. Versuche es mit einem anderen Begriff."
       },
       "LOCALE_CARD": {
-        "ARTICLES_COUNT": "{count} article | {count} articles",
-        "CATEGORIES_COUNT": "{count} category | {count} categories",
+        "ARTICLES_COUNT": "{count} Artikel | {count} Artikel",
+        "CATEGORIES_COUNT": "{count} Kategorie | {count} Kategorien",
         "DEFAULT": "Standard",
         "DRAFT": "Entwürfe",
         "DROPDOWN_MENU": {
-          "MAKE_DEFAULT": "Make default",
-          "MOVE_TO_DRAFT": "Move to draft",
-          "PUBLISH_LOCALE": "Publish locale",
+          "MAKE_DEFAULT": "Als Standard festlegen",
+          "MOVE_TO_DRAFT": "In Entwürfe verschieben",
+          "PUBLISH_LOCALE": "Sprache veröffentlichen",
           "CUSTOMIZE_CONTENT": "Inhalte lokalisieren",
           "SELECT_POPULAR_CONTENT": "Empfohlene Inhalte auswählen",
           "DELETE": "Löschen"
@@ -750,7 +750,7 @@
       "POPULAR_CONTENT_DIALOG": {
         "TITLE": "Empfohlene Inhalte",
         "DESCRIPTION": "Wähle bis zu 3 Kategorien und 6 Artikel aus, die auf der Startseite des Help Centers für diese Sprachversion hervorgehoben werden sollen. Ziehe sie in die Reihenfolge, in der deine Besucher sie sehen sollen.",
-        "SEARCH": "Search...",
+        "SEARCH": "Suchen...",
         "EMPTY": "Keine passenden Ergebnisse",
         "ADD_ANOTHER": "Weitere hinzufügen...",
         "SLOTS_LEFT": "Noch {count} Plätze verfügbar",
@@ -777,10 +777,10 @@
           "LABEL": "Name"
         },
         "PAGE_TITLE": {
-          "LABEL": "Page title"
+          "LABEL": "Seitentitel"
         },
         "HEADER_TEXT": {
-          "LABEL": "Header text"
+          "LABEL": "Kopfzeilentext"
         },
         "API": {
           "SUCCESS_MESSAGE": "Inhalte der Sprachversion erfolgreich aktualisiert",
@@ -789,7 +789,7 @@
       },
       "ADD_LOCALE_DIALOG": {
         "TITLE": "Neues Gebietsschema hinzufügen",
-        "DESCRIPTION": "Select the language in which this article will be written. This will be added to your list of translations, and you can add more later.",
+        "DESCRIPTION": "Wählen Sie die Sprache, in der dieser Artikel geschrieben wird. Sie wird Ihrer Liste der Übersetzungen hinzugefügt, weitere können später folgen.",
         "COMBOBOX": {
           "PLACEHOLDER": "Sprache auswählen..."
         },
@@ -813,28 +813,28 @@
           "SAVED": "Gespeichert"
         },
         "PREVIEW": "Vorschau",
-        "PREVIEW_ERROR": "Could not open the preview. Please try again.",
-        "PREVIEW_POPUP_BLOCKED": "Allow popups for this site to open the preview.",
+        "PREVIEW_ERROR": "Die Vorschau konnte nicht geöffnet werden. Bitte versuchen Sie es erneut.",
+        "PREVIEW_POPUP_BLOCKED": "Erlauben Sie Pop-ups für diese Seite, um die Vorschau zu öffnen.",
         "PUBLISH": "Veröffentlichen",
         "PUBLISH_CHANGES": "Änderungen veröffentlichen",
         "PUBLISH_CHANGES_SUCCESS": "Änderungen erfolgreich veröffentlicht",
         "PUBLISH_CHANGES_ERROR": "Änderungen konnten nicht veröffentlicht werden",
         "SAVE_IN_PROGRESS": "Deine letzten Änderungen werden noch gespeichert. Bitte versuche es gleich noch einmal.",
-        "UPLOAD_IN_PROGRESS": "A file upload is unfinished. Wait for it to finish or remove it first.",
-        "CREATE_IN_PROGRESS": "The article is still being created. Add files again in a moment.",
+        "UPLOAD_IN_PROGRESS": "Eine Datei wird noch hochgeladen. Warten Sie, bis sie fertig ist, oder entfernen Sie sie zuerst.",
+        "CREATE_IN_PROGRESS": "Der Artikel wird noch angelegt. Fügen Sie die Dateien gleich noch einmal hinzu.",
         "DISCARD_CHANGES": "Änderungen verwerfen",
         "DISCARD_CHANGES_SUCCESS": "Änderungen verworfen",
         "DISCARD_CHANGES_ERROR": "Änderungen konnten nicht verworfen werden",
         "PENDING_CHANGES": "Ausstehende Änderungen",
         "VIEW_CHANGES": "Unveröffentlichte Änderungen anzeigen",
         "DRAFT": "Entwürfe",
-        "ARCHIVE": "Archive",
-        "BACK_TO_ARTICLES": "Back to articles"
+        "ARCHIVE": "Archivieren",
+        "BACK_TO_ARTICLES": "Zurück zu den Artikeln"
       },
       "NEWER_VERSION": {
-        "LABEL": "Load latest version",
-        "TOOLTIP": "This article was changed by a teammate or in another tab. Click to load the latest version.",
-        "LOAD_ERROR": "Couldn't load the latest version. Try again."
+        "LABEL": "Neueste Version laden",
+        "TOOLTIP": "Dieser Artikel wurde von einem Teammitglied oder in einem anderen Tab geändert. Klicken Sie, um die neueste Version zu laden.",
+        "LOAD_ERROR": "Die neueste Version konnte nicht geladen werden. Bitte erneut versuchen."
       },
       "PENDING_CHANGES_POPOVER": {
         "TITLE": "Unveröffentlichte Änderungen",
@@ -843,20 +843,20 @@
         "DISCARD": "Änderungen verwerfen"
       },
       "VERSION_HISTORY": {
-        "TITLE": "Version history",
-        "EMPTY": "No versions yet. A copy is saved each time you publish.",
-        "LOAD_ERROR": "Couldn't load version history. Try again.",
-        "ALL_VERSIONS": "All versions",
-        "CURRENT": "Live",
-        "PUBLISHED_BY": "Published by {name}",
+        "TITLE": "Versionsverlauf",
+        "EMPTY": "Noch keine Versionen. Bei jeder Veröffentlichung wird eine Kopie gespeichert.",
+        "LOAD_ERROR": "Der Versionsverlauf konnte nicht geladen werden. Bitte erneut versuchen.",
+        "ALL_VERSIONS": "Alle Versionen",
+        "CURRENT": "Veröffentlicht",
+        "PUBLISHED_BY": "Veröffentlicht von {name}",
         "VERSION_META": "{name} · {title}",
-        "SAVED_BEFORE_HISTORY": "Saved before version history",
-        "RESTORE": "Restore this version",
-        "RESTORE_HINT": "Opens as a draft. Nothing goes live until you publish.",
-        "REPLACES_DRAFT": "Replaces your unpublished changes. Nothing goes live until you publish.",
-        "RESTORE_SUCCESS": "Version restored as a draft. Publish to make it live.",
-        "RESTORE_ERROR": "Couldn't restore this version. Try again.",
-        "RESTORE_IN_PROGRESS": "A version is still being restored. Add files again in a moment.",
+        "SAVED_BEFORE_HISTORY": "Vor Einführung des Versionsverlaufs gespeichert",
+        "RESTORE": "Diese Version wiederherstellen",
+        "RESTORE_HINT": "Wird als Entwurf geöffnet. Erst mit dem Veröffentlichen geht etwas online.",
+        "REPLACES_DRAFT": "Ersetzt Ihre unveröffentlichten Änderungen. Erst mit dem Veröffentlichen geht etwas online.",
+        "RESTORE_SUCCESS": "Version als Entwurf wiederhergestellt. Veröffentlichen Sie sie, um sie online zu stellen.",
+        "RESTORE_ERROR": "Diese Version konnte nicht wiederhergestellt werden. Bitte erneut versuchen.",
+        "RESTORE_IN_PROGRESS": "Eine Version wird noch wiederhergestellt. Fügen Sie die Dateien gleich noch einmal hinzu.",
         "PAYWALL": {
           "TITLE": "Unlock version history",
           "AVAILABLE_ON": "Version history is available on Business and Enterprise plans.",
@@ -876,73 +876,73 @@
         "TITLE_LABEL": "Titel"
       },
       "EDIT_ARTICLE": {
-        "MORE_PROPERTIES": "More properties",
+        "MORE_PROPERTIES": "Weitere Eigenschaften",
         "UNCATEGORIZED": "Nicht kategorisiert",
         "EDITOR_PLACEHOLDER": "Write something..."
       },
       "ARTICLE_PROPERTIES": {
-        "ARTICLE_PROPERTIES": "Article properties",
-        "ORIGINAL_ARTICLE": "Original article",
-        "ORIGINAL_ARTICLE_PLACEHOLDER": "This is the original article",
+        "ARTICLE_PROPERTIES": "Artikeleigenschaften",
+        "ORIGINAL_ARTICLE": "Originalartikel",
+        "ORIGINAL_ARTICLE_PLACEHOLDER": "Dies ist der Originalartikel",
         "ORIGINAL_ARTICLE_SEARCH": "Artikel suchen...",
         "ORIGINAL_ARTICLE_EMPTY": "Keine Artikel gefunden",
         "META_DESCRIPTION": "Meta-Beschreibung",
-        "META_DESCRIPTION_PLACEHOLDER": "Add meta description",
+        "META_DESCRIPTION_PLACEHOLDER": "Meta-Beschreibung hinzufügen",
         "META_TITLE": "Meta-Titel",
-        "META_TITLE_PLACEHOLDER": "Add meta title",
+        "META_TITLE_PLACEHOLDER": "Meta-Titel hinzufügen",
         "META_TAGS": "Meta-Tags",
-        "META_TAGS_PLACEHOLDER": "Add meta tags",
-        "SEARCH_ENGINE_VISIBILITY": "Show in search results",
-        "SEARCH_ENGINE_VISIBILITY_DESCRIPTION": "Turn off to keep this article out of Google and other search engines. It stays published and visible in your help center.",
-        "SEARCH_ENGINE_VISIBILITY_PORTAL_OVERRIDE": "Disabled because this help center is hidden from search results. Change it in Settings → SEO.",
+        "META_TAGS_PLACEHOLDER": "Meta-Tags hinzufügen",
+        "SEARCH_ENGINE_VISIBILITY": "In Suchergebnissen anzeigen",
+        "SEARCH_ENGINE_VISIBILITY_DESCRIPTION": "Ausschalten, damit dieser Artikel nicht bei Google und anderen Suchmaschinen erscheint. Im Hilfezentrum bleibt er veröffentlicht und sichtbar.",
+        "SEARCH_ENGINE_VISIBILITY_PORTAL_OVERRIDE": "Deaktiviert, weil dieses Hilfezentrum nicht in Suchergebnissen erscheint. Ändern unter Einstellungen → SEO.",
         "SLUG": "Slug",
-        "SLUG_PLACEHOLDER": "Add slug",
-        "SLUG_USE_TITLE": "Use title as slug",
-        "SLUG_WARNING": "The current URL will stop working, and existing links to it will break.",
+        "SLUG_PLACEHOLDER": "Slug hinzufügen",
+        "SLUG_USE_TITLE": "Titel als Slug verwenden",
+        "SLUG_WARNING": "Die bisherige URL funktioniert dann nicht mehr, vorhandene Links auf den Artikel gehen ins Leere.",
         "SLUG_UPDATE": "Aktualisieren",
-        "SLUG_UPDATED": "Slug updated. The article is now available at the new URL.",
-        "SLUG_OPEN": "Open URL"
+        "SLUG_UPDATED": "Slug aktualisiert. Der Artikel ist jetzt unter der neuen URL erreichbar.",
+        "SLUG_OPEN": "URL öffnen"
       },
       "API": {
         "ERROR": "Fehler beim Speichern des Artikels"
       }
     },
     "PORTAL_SWITCHER": {
-      "NEW_PORTAL": "New portal",
+      "NEW_PORTAL": "Neues Portal",
       "PORTALS": "Portale",
-      "CREATE_PORTAL": "Create and manage multiple portals",
+      "CREATE_PORTAL": "Mehrere Portale erstellen und verwalten",
       "ARTICLES": "Artikel",
-      "DOMAIN": "domain",
+      "DOMAIN": "Domain",
       "PORTAL_NAME": "Portalname"
     },
     "CREATE_PORTAL_DIALOG": {
-      "TITLE": "Create new portal",
-      "DESCRIPTION": "Give your portal a name and create a user-friendly URL slug. You can modify both later in the settings.",
+      "TITLE": "Neues Portal erstellen",
+      "DESCRIPTION": "Geben Sie Ihrem Portal einen Namen und einen gut lesbaren URL-Slug. Beides können Sie später in den Einstellungen ändern.",
       "CONFIRM_BUTTON_LABEL": "Erstellen",
       "NAME": {
         "LABEL": "Name",
-        "PLACEHOLDER": "User Guide | Chatwoot",
-        "MESSAGE": "Choose an name for your portal.",
+        "PLACEHOLDER": "Benutzerhandbuch | Chatwoot",
+        "MESSAGE": "Wählen Sie einen Namen für Ihr Portal.",
         "ERROR": "Name wird benötigt"
       },
       "SLUG": {
         "LABEL": "Slug",
-        "PLACEHOLDER": "user-guide",
+        "PLACEHOLDER": "benutzerhandbuch",
         "ERROR": "Slug ist erforderlich",
-        "FORMAT_ERROR": "Please enter a valid slug, for eg: user-guide"
+        "FORMAT_ERROR": "Bitte geben Sie einen gültigen Slug ein, z. B. benutzerhandbuch"
       }
     },
     "PORTAL_SETTINGS": {
       "FORM": {
         "AVATAR": {
           "LABEL": "Logo",
-          "ADD_DARK_MODE": "Add dark mode logo",
-          "LIGHT_MODE": "Light mode",
-          "DARK_MODE": "Dark mode",
+          "ADD_DARK_MODE": "Logo für den Dunkelmodus hinzufügen",
+          "LIGHT_MODE": "Hellmodus",
+          "DARK_MODE": "Dunkelmodus",
           "IMAGE_UPLOAD_ERROR": "Bild konnte nicht hochgeladen werden! Versuchen Sie es erneut",
-          "IMAGE_UPLOAD_SUCCESS": "Image added successfully. Please click on save changes to save the logo",
+          "IMAGE_UPLOAD_SUCCESS": "Bild erfolgreich hinzugefügt. Bitte klicken Sie auf „Änderungen speichern“, um das Logo zu speichern",
           "IMAGE_DELETE_SUCCESS": "Logo erfolgreich gelöscht",
-          "IMAGE_DELETE_ERROR": "Unable to delete logo",
+          "IMAGE_DELETE_ERROR": "Logo konnte nicht gelöscht werden",
           "IMAGE_UPLOAD_SIZE_ERROR": "Bildgröße sollte kleiner als {size}MB sein"
         },
         "NAME": {
@@ -951,24 +951,24 @@
           "ERROR": "Name wird benötigt"
         },
         "HEADER_TEXT": {
-          "LABEL": "Header text",
+          "LABEL": "Kopfzeilentext",
           "PLACEHOLDER": "Portal-Header-Text"
         },
         "PAGE_TITLE": {
-          "LABEL": "Page title",
+          "LABEL": "Seitentitel",
           "PLACEHOLDER": "Titel der Portalseite"
         },
         "HOME_PAGE_LINK": {
-          "LABEL": "Home page link",
+          "LABEL": "Link zur Startseite",
           "PLACEHOLDER": "Link zur Startseite des Portals",
-          "ERROR": "Enter a valid URL. The Home page link must start with 'http://' or 'https://'."
+          "ERROR": "Geben Sie eine gültige URL ein. Der Link zur Startseite muss mit „http://“ oder „https://“ beginnen."
         },
         "SLUG": {
           "LABEL": "Slug",
-          "PLACEHOLDER": "Portal slug"
+          "PLACEHOLDER": "Portal-Slug"
         },
         "BRAND_COLOR": {
-          "LABEL": "Brand color"
+          "LABEL": "Markenfarbe"
         },
         "SAVE_CHANGES": "Änderungen speichern"
       },
@@ -976,50 +976,50 @@
         "CUSTOM_DOMAIN": {
           "HEADER": "Benutzerdefinierte Domain",
           "LABEL": "Benutzerdefinierte Domain:",
-          "DESCRIPTION": "You can host your portal on a custom domain. For instance, if your website is yourdomain.com and you want your portal available at docs.yourdomain.com, simply enter that in this field.",
-          "STATUS_DESCRIPTION": "Your custom portal will start working as soon as it is verified.",
+          "DESCRIPTION": "Sie können Ihr Portal unter einer eigenen Domain betreiben. Ist Ihre Website zum Beispiel yourdomain.com und soll das Portal unter docs.yourdomain.com erreichbar sein, tragen Sie das hier ein.",
+          "STATUS_DESCRIPTION": "Ihr Portal ist unter der eigenen Domain erreichbar, sobald sie bestätigt ist.",
           "PLACEHOLDER": "Benutzerdefinierte Domain des Portals",
           "EDIT_BUTTON": "Bearbeiten",
-          "ADD_BUTTON": "Add custom domain",
+          "ADD_BUTTON": "Eigene Domain hinzufügen",
           "STATUS": {
-            "LIVE": "Live",
-            "PENDING": "Awaiting verification",
-            "ERROR": "Verification failed"
+            "LIVE": "Aktiv",
+            "PENDING": "Bestätigung steht aus",
+            "ERROR": "Bestätigung fehlgeschlagen"
           },
           "DIALOG": {
-            "ADD_HEADER": "Add custom domain",
-            "EDIT_HEADER": "Edit custom domain",
-            "ADD_CONFIRM_BUTTON_LABEL": "Add domain",
-            "EDIT_CONFIRM_BUTTON_LABEL": "Update domain",
+            "ADD_HEADER": "Eigene Domain hinzufügen",
+            "EDIT_HEADER": "Eigene Domain bearbeiten",
+            "ADD_CONFIRM_BUTTON_LABEL": "Domain hinzufügen",
+            "EDIT_CONFIRM_BUTTON_LABEL": "Domain aktualisieren",
             "LABEL": "Benutzerdefinierte Domain",
             "PLACEHOLDER": "Benutzerdefinierte Domain des Portals",
-            "ERROR": "Custom domain is required",
-            "FORMAT_ERROR": "Please enter a valid domain URL e.g. docs.yourdomain.com"
+            "ERROR": "Eigene Domain ist erforderlich",
+            "FORMAT_ERROR": "Bitte geben Sie eine gültige Domain ein, z. B. docs.yourdomain.com"
           },
           "DNS_CONFIGURATION_DIALOG": {
-            "HEADER": "DNS configuration",
-            "DESCRIPTION": "Log in to the account you have with your DNS provider, and add a CNAME record for subdomain pointing to chatwoot.help",
-            "COPY": "Successfully copied CNAME",
+            "HEADER": "DNS-Konfiguration",
+            "DESCRIPTION": "Melden Sie sich bei Ihrem DNS-Anbieter an und legen Sie für die Subdomain einen CNAME-Eintrag auf chatwoot.help an",
+            "COPY": "CNAME erfolgreich kopiert",
             "SEND_INSTRUCTIONS": {
-              "HEADER": "Send instructions",
-              "DESCRIPTION": "If you would prefer to have someone from your development team to handle this step, you can enter email address below, and we will send them the required instructions.",
-              "PLACEHOLDER": "Enter their email",
-              "ERROR": "Enter a valid email address",
+              "HEADER": "Anleitung senden",
+              "DESCRIPTION": "Wenn jemand aus Ihrem Entwicklungsteam diesen Schritt übernehmen soll, geben Sie unten die E-Mail-Adresse ein. Wir senden dann die nötige Anleitung.",
+              "PLACEHOLDER": "E-Mail-Adresse eingeben",
+              "ERROR": "Geben Sie eine gültige E-Mail-Adresse ein",
               "SEND_BUTTON": "Senden"
             }
           }
         },
         "DELETE_PORTAL": {
-          "BUTTON": "Delete {portalName}",
+          "BUTTON": "{portalName} löschen",
           "HEADER": "Portal löschen",
-          "DESCRIPTION": "Permanently delete this portal. This action is irreversible",
+          "DESCRIPTION": "Dieses Portal endgültig löschen. Das kann nicht rückgängig gemacht werden",
           "DIALOG": {
-            "HEADER": "Sure you want to delete {portalName}?",
-            "DESCRIPTION": "This is a permanent action that cannot be reversed.",
+            "HEADER": "Möchten Sie {portalName} wirklich löschen?",
+            "DESCRIPTION": "Das ist endgültig und kann nicht rückgängig gemacht werden.",
             "CONFIRM_BUTTON_LABEL": "Löschen"
           }
         },
-        "EDIT_CONFIGURATION": "Edit configuration"
+        "EDIT_CONFIGURATION": "Konfiguration bearbeiten"
       },
       "LAYOUT_CONTENT": {
         "HEADER": "Darstellung",
@@ -1037,25 +1037,25 @@
         "SOCIAL_LINKS": {
           "HEADER": "Social-Media-Links",
           "DESCRIPTION": "Füge für jedes Netzwerk den Handle hinzu. Dein Help Center erstellt daraus den vollständigen Link. Wird in der Fußzeile des Dokumentationslayouts angezeigt.",
-          "PLACEHOLDER": "handle",
+          "PLACEHOLDER": "Benutzername",
           "ADD": "Social-Media-Link hinzufügen",
           "REMOVE": "Entfernen"
         },
         "FOOTER": {
-          "HEADER": "Footer",
-          "DESCRIPTION": "Add a short note and links to pages such as your privacy policy or terms. Shown at the bottom of every help center page.",
-          "TEXT_PLACEHOLDER": "© Acme Inc. All rights reserved.",
+          "HEADER": "Fußzeile",
+          "DESCRIPTION": "Fügen Sie einen kurzen Hinweis und Links hinzu, etwa zu Datenschutz oder AGB. Erscheint unten auf jeder Seite des Hilfezentrums.",
+          "TEXT_PLACEHOLDER": "© Muster GmbH. Alle Rechte vorbehalten.",
           "COLUMNS": {
-            "NAME_PLACEHOLDER": "Column name (optional)",
-            "ADD": "Add column",
-            "REMOVE": "Remove column"
+            "NAME_PLACEHOLDER": "Spaltenname (optional)",
+            "ADD": "Spalte hinzufügen",
+            "REMOVE": "Spalte entfernen"
           },
           "LINKS": {
-            "LABEL_PLACEHOLDER": "Label",
-            "LABEL_ERROR": "Enter a label",
+            "LABEL_PLACEHOLDER": "Bezeichnung",
+            "LABEL_ERROR": "Bezeichnung eingeben",
             "URL_PLACEHOLDER": "https://example.com/privacy",
-            "URL_ERROR": "Enter a valid URL starting with http:// or https://",
-            "ADD": "Add link",
+            "URL_ERROR": "Geben Sie eine gültige URL ein, die mit http:// oder https:// beginnt",
+            "ADD": "Link hinzufügen",
             "REMOVE": "Entfernen"
           }
         },
@@ -1063,10 +1063,10 @@
       },
       "SEO": {
         "HEADER": "SEO",
-        "DESCRIPTION": "Control how search engines discover your help center.",
+        "DESCRIPTION": "Legen Sie fest, wie Suchmaschinen Ihr Hilfezentrum finden.",
         "SEARCH_ENGINE_VISIBILITY": {
-          "LABEL": "Show in search results",
-          "DESCRIPTION": "Let search engines like Google list this help center. When turned off, your help center works exactly the same for visitors. It just stops appearing in search engine results, which can take a few days or weeks."
+          "LABEL": "In Suchergebnissen anzeigen",
+          "DESCRIPTION": "Suchmaschinen wie Google dürfen dieses Hilfezentrum aufnehmen. Wenn ausgeschaltet, ändert sich für Besucher nichts. Es verschwindet nur aus den Suchergebnissen, das kann einige Tage oder Wochen dauern."
         }
       },
       "INTEGRATIONS": {
@@ -1134,16 +1134,37 @@
         "DOMAIN": "Domain",
         "APPEARANCE": "Darstellung",
         "SEO": "SEO",
-        "INTEGRATIONS": "Integrationen"
+        "INTEGRATIONS": "Integrationen",
+        "ACCESS": "Zugriff"
+      },
+      "ACCESS": {
+        "HEADER": "Zugriff",
+        "DESCRIPTION": "Legen Sie fest, wer dieses Hilfezentrum lesen kann.",
+        "PUBLIC": {
+          "LABEL": "Öffentlich",
+          "DESCRIPTION": "Jeder mit dem Link kann es lesen, und Suchmaschinen können es aufnehmen."
+        },
+        "PASSWORD": {
+          "LABEL": "Passwortgeschützt",
+          "DESCRIPTION": "Besucher müssen ein gemeinsames Passwort eingeben, bevor sie etwas lesen können."
+        },
+        "PASSWORD_FIELD": {
+          "LABEL": "Passwort",
+          "PLACEHOLDER": "Passwort eingeben",
+          "HELP": "Geben Sie dieses Passwort an alle weiter, die Zugriff haben sollen.",
+          "CHANGE_HELP": "Leer lassen, um das aktuelle Passwort zu behalten. Eine Änderung meldet alle ab."
+        },
+        "LINKED_INBOXES": "Entfernen Sie dieses Hilfezentrum zuerst aus diesen Posteingängen. Deren Besucher können dort kein Passwort eingeben.",
+        "SAVE": "Änderungen speichern"
       },
       "API": {
         "CREATE_PORTAL": {
           "SUCCESS_MESSAGE": "Portal erfolgreich erstellt",
-          "ERROR_MESSAGE": "Unable to create portal"
+          "ERROR_MESSAGE": "Portal konnte nicht erstellt werden"
         },
         "UPDATE_PORTAL": {
           "SUCCESS_MESSAGE": "Portal erfolgreich aktualisiert",
-          "ERROR_MESSAGE": "Unable to update portal"
+          "ERROR_MESSAGE": "Portal konnte nicht aktualisiert werden"
         }
       }
     },

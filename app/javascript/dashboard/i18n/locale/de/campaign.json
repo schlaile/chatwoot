@@ -1,8 +1,8 @@
 {
   "CAMPAIGN": {
     "LIVE_CHAT": {
-      "HEADER_TITLE": "Live chat campaigns",
-      "NEW_CAMPAIGN": "Create campaign",
+      "HEADER_TITLE": "Live-Chat-Kampagnen",
+      "NEW_CAMPAIGN": "Kampagne erstellen",
       "CARD": {
         "STATUS": {
           "ENABLED": "Aktiviert",
@@ -16,11 +16,11 @@
         }
       },
       "EMPTY_STATE": {
-        "TITLE": "No live chat campaigns are available",
-        "SUBTITLE": "Connect with your customers using proactive messages.  Click 'Create campaign' to get started."
+        "TITLE": "Keine Live-Chat-Kampagnen vorhanden",
+        "SUBTITLE": "Sprechen Sie Ihre Kunden mit proaktiven Nachrichten an. Klicken Sie auf „Kampagne erstellen“, um loszulegen."
       },
       "CREATE": {
-        "TITLE": "Create a live chat campaign",
+        "TITLE": "Live-Chat-Kampagne erstellen",
         "CANCEL_BUTTON_TEXT": "Stornieren",
         "CREATE_BUTTON_TEXT": "Erstellen",
         "FORM": {
@@ -41,7 +41,7 @@
           },
           "SENT_BY": {
             "LABEL": "Gesendet von",
-            "PLACEHOLDER": "Please select sender",
+            "PLACEHOLDER": "Bitte Absender auswählen",
             "ERROR": "Absender ist erforderlich"
           },
           "END_POINT": {
@@ -55,7 +55,7 @@
             "ERROR": "Uhrzeit auf Seite ist erforderlich"
           },
           "OTHER_PREFERENCES": {
-            "TITLE": "Other preferences",
+            "TITLE": "Weitere Einstellungen",
             "ENABLED": "Kampagne aktivieren",
             "TRIGGER_ONLY_BUSINESS_HOURS": "Nur während Geschäftszeiten auslösen"
           },
@@ -64,16 +64,16 @@
             "CANCEL": "Stornieren"
           },
           "API": {
-            "SUCCESS_MESSAGE": "Live chat campaign created successfully",
+            "SUCCESS_MESSAGE": "Live-Chat-Kampagne erfolgreich erstellt",
             "ERROR_MESSAGE": "Es ist ein Fehler aufgetreten, bitte versuchen Sie es erneut."
           }
         }
       },
       "EDIT": {
-        "TITLE": "Edit live chat campaign",
+        "TITLE": "Live-Chat-Kampagne bearbeiten",
         "FORM": {
           "API": {
-            "SUCCESS_MESSAGE": "Live chat campaign updated successfully",
+            "SUCCESS_MESSAGE": "Live-Chat-Kampagne erfolgreich aktualisiert",
             "ERROR_MESSAGE": "Es ist ein Fehler aufgetreten, bitte versuchen Sie es erneut."
           }
         }
@@ -340,12 +340,12 @@
       }
     },
     "HISTORY": {
-      "LABEL": "Campaign",
-      "LOAD_MORE": "Load earlier campaigns"
+      "LABEL": "Kampagne",
+      "LOAD_MORE": "Frühere Kampagnen laden"
     },
     "CONFIRM_DELETE": {
       "TITLE": "Sind Sie sicher, dass Sie das löschen möchten?",
-      "DESCRIPTION": "The delete action is permanent and cannot be reversed.",
+      "DESCRIPTION": "Das Löschen ist endgültig und kann nicht rückgängig gemacht werden.",
       "WHATSAPP_DESCRIPTION": "Deleting this campaign will also remove its saved message history and delivery details. Messages already sent on WhatsApp will remain. This cannot be undone.",
       "CONFIRM": "Löschen",
       "API": {

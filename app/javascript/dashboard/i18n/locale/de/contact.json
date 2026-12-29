@@ -19,18 +19,18 @@
     "CREATED_AT_LABEL": "Erstellt",
     "NEW_MESSAGE": "Neue Nachricht",
     "CALL": "Anruf",
-    "CALL_INITIATED": "Calling the contact…",
-    "CALL_FAILED": "Unable to start the call. Please try again.",
+    "CALL_INITIATED": "Kontakt wird angerufen…",
+    "CALL_FAILED": "Der Anruf konnte nicht gestartet werden. Bitte versuchen Sie es erneut.",
     "WHATSAPP_CALL_PERMISSION_REQUESTED": "Eine Anfrage zur Anrufberechtigung wurde an den Kontakt gesendet. Versuche es erneut, sobald der Kontakt sie akzeptiert hat.",
     "WHATSAPP_CALL_PERMISSION_PENDING": "Vor Kurzem wurde bereits eine Anfrage zur Anrufberechtigung gesendet. Versuche es erneut, sobald der Kontakt sie akzeptiert hat.",
-    "CLICK_TO_EDIT": "Click to edit",
+    "CLICK_TO_EDIT": "Zum Bearbeiten klicken",
     "VOICE_INBOX_PICKER": {
       "TITLE": "Spracheingang wählen"
     },
     "CONVERSATIONS": {
       "NO_RECORDS_FOUND": "Es sind keine vorherigen Gespräche mit diesem Kontakt verbunden.",
       "TITLE": "Vorherige Gespräche",
-      "VIEW_ALL": "View all conversations"
+      "VIEW_ALL": "Alle Konversationen anzeigen"
     },
     "LABELS": {
       "CONTACT": {
@@ -386,8 +386,8 @@
       },
       "TITLE": "Kontakte filtern",
       "EDIT_SEGMENT": "Segment bearbeiten",
-      "INVALID_SEGMENT": "This segment has an invalid filter. Edit the segment to fix it.",
-      "LOAD_ERROR": "Could not load filtered contacts. Try again.",
+      "INVALID_SEGMENT": "Dieses Segment enthält einen ungültigen Filter. Bearbeiten Sie das Segment, um ihn zu korrigieren.",
+      "LOAD_ERROR": "Gefilterte Kontakte konnten nicht geladen werden. Bitte erneut versuchen.",
       "SEGMENT": {
         "LABEL": "Segmentname",
         "INPUT_PLACEHOLDER": "Geben Sie den Namen des Segments ein"
@@ -498,7 +498,7 @@
         "ATTRIBUTES": "Attribute",
         "HISTORY": "Verlauf",
         "NOTES": "Notizen",
-        "MEDIA": "Media",
+        "MEDIA": "Medien",
         "MERGE": "Zusammenführen"
       },
       "HISTORY": {
@@ -570,7 +570,7 @@
       "LIST_EMPTY_STATE_TITLE": "Keine Kontakte verfügbar in dieser Ansicht 📋",
       "ACTIVE_EMPTY_STATE_TITLE": "Im Moment sind keine Kontakte aktiv 🌙"
     },
-    "LOAD_MORE": "Load more"
+    "LOAD_MORE": "Mehr laden"
   },
   "CONTACTS_BULK_ACTIONS": {
     "ASSIGN_LABELS": "Labels zuweisen",
@@ -581,7 +581,7 @@
     "REMOVE_LABELS_FAILED": "Labels konnten nicht entfernt werden",
     "DESCRIPTION": "Wählen Sie die Labels aus, die zu den ausgewählten Kontakten hinzugefügt werden sollen.",
     "NO_LABELS_FOUND": "Noch keine Labels vorhanden.",
-    "SELECTED_COUNT": "{count} selected",
+    "SELECTED_COUNT": "{count} ausgewählt",
     "CLEAR_SELECTION": "Auswahl löschen",
     "SELECT_ALL": "Alle auswählen ({count})",
     "DELETE_CONTACTS": "Löschen",
@@ -610,20 +610,20 @@
       "NO_INBOX_ALERT": "Es sind keine Posteingänge vorhanden, um eine Unterhaltung mit diesem Kontakt zu starten.",
       "CONTACT_SELECTOR": {
         "LABEL": "An:",
-        "TAG_INPUT_PLACEHOLDER": "Enter at least 2 characters to search by name, email, or phone number",
+        "TAG_INPUT_PLACEHOLDER": "Mindestens 2 Zeichen eingeben, um nach Name, E-Mail oder Telefonnummer zu suchen",
         "CONTACT_CREATING": "Neuen Kontakt erstellen..."
       },
       "INBOX_SELECTOR": {
-        "LABEL": "Via:",
+        "LABEL": "Über:",
         "BUTTON": "Posteingänge anzeigen"
       },
       "EMAIL_OPTIONS": {
         "SUBJECT_LABEL": "Betreff :",
         "SUBJECT_PLACEHOLDER": "E-Mail Betreff hier eingeben",
         "CC_LABEL": "Cc:",
-        "CC_PLACEHOLDER": "Enter at least 2 characters to search by email",
+        "CC_PLACEHOLDER": "Mindestens 2 Zeichen eingeben, um nach E-Mail zu suchen",
         "BCC_LABEL": "Bcc:",
-        "BCC_PLACEHOLDER": "Enter at least 2 characters to search by email",
+        "BCC_PLACEHOLDER": "Mindestens 2 Zeichen eingeben, um nach E-Mail zu suchen",
         "BCC_BUTTON": "Bcc"
       },
       "MESSAGE_EDITOR": {

@@ -93,9 +93,9 @@ de:
         action: 'View usage and add credits'
   inbox:
     reauthorization:
-      success: 'Channel reauthorized successfully'
-      not_required: 'Reauthorization is not required for this inbox'
-      invalid_channel: 'Invalid channel type for reauthorization'
+      success: 'Kanal erfolgreich neu autorisiert'
+      not_required: 'Für diesen Posteingang ist keine erneute Autorisierung nötig'
+      invalid_channel: 'Ungültiger Kanaltyp für die erneute Autorisierung'
     voice_settings:
       unsupported_inbox: 'This setting requires an inbox with calling turned on'
     call_announcements:
@@ -117,11 +117,11 @@ de:
       invalid_email: 'Bitte geben Sie eine gültige E-Mail-Adresse ein'
       authentication_failed: 'Authentication failed. Please check your credentials and try again.'
   messages:
-    reset_password: Request for password reset is successful. A email with instructions will be sent to your email if it exists.
+    reset_password: 'Die Anfrage zum Zurücksetzen des Passworts war erfolgreich. Falls Ihre E-Mail-Adresse bei uns bekannt ist, erhalten Sie eine E-Mail mit einer Anleitung.'
     reset_password_saml_user: This account uses SAML authentication. Password reset is not available. Please contact your administrator.
     login_saml_user: This account uses SAML authentication. Please sign in through your organization's SAML provider.
     saml_not_available: SAML authentication is not available in this installation.
-    mfa_sign_in_required: Two-factor authentication is required for your account. Sign in to continue.
+    mfa_sign_in_required: 'Ihr Konto verlangt die Zwei-Faktor-Authentifizierung. Melden Sie sich an, um fortzufahren.'
     inbox_deletetion_response: Die Löschanfrage Ihres Posteingangs wird in Kürze bearbeitet.
   data_imports:
     intercom:
@@ -149,7 +149,7 @@ de:
       cannot_revoke_current: Du kannst die aktuelle Sitzung nicht widerrufen.
   errors:
     agents:
-      shared_name_update: 'This agent belongs to multiple accounts. Their name can only be changed from their profile.'
+      shared_name_update: 'Dieser Agent gehört zu mehreren Konten. Der Name kann nur im eigenen Profil geändert werden.'
     installation_config:
       invalid_dpa_signing_url: 'DPA Signing URL must be an HTTPS link to %{host}.'
       invalid_billing_help: 'Billing Help must be a JSON object of markdown by locale, e.g. {"en": "..."}.'
@@ -169,22 +169,22 @@ de:
     notification_subscription:
       voip_attributes_required: A VoIP push subscription needs a device_id and a push_token
     account_user:
-      no_work_preference: Receive conversations or Receive voice calls must stay on
-      invalid_work_preference: Receive conversations and Receive voice calls must be true or false
+      no_work_preference: '„Konversationen annehmen“ oder „Anrufe annehmen“ muss eingeschaltet bleiben'
+      invalid_work_preference: '„Konversationen annehmen“ und „Anrufe annehmen“ müssen true oder false sein'
     account:
       not_authorized: Du bist nicht berechtigt, auf dieses Konto zuzugreifen
       email_limit_exceeded: Das tägliche E-Mail-Limit für dieses Konto wurde erreicht
       reporting_timezone:
-        invalid: is not a valid timezone
+        invalid: 'ist keine gültige Zeitzone'
       support_email:
-        invalid: is not a valid email address
+        invalid: 'ist keine gültige E-Mail-Adresse'
     validations:
       presence: darf nicht leer sein
     webhook:
       invalid: Ungültige Events
     signup:
       disposable_email: Wir erlauben keine Einweg-E-Mails
-      blocked_domain: This domain is not allowed. If you believe this is a mistake, please contact support.
+      blocked_domain: 'Diese Domain ist nicht erlaubt. Wenn Sie das für einen Fehler halten, wenden Sie sich bitte an den Support.'
       invalid_email: Sie haben eine ungültige E-Mail-Adresse eingegeben
       email_already_exists: 'Sie haben sich bereits für ein Konto bei %{email} angemeldet.'
       invalid_params: 'Ungültig, bitte überprüfen Sie die Anmeldeparameter und versuchen Sie es erneut'
@@ -199,18 +199,18 @@ de:
       cannot_end_call: 'Only the agent handling the call can end it.'
       hold_failed: 'Could not update the hold. Please try again.'
     assignment_policy:
-      not_found: Assignment policy not found
+      not_found: 'Zuweisungsrichtlinie nicht gefunden'
     attachments:
-      invalid: Invalid attachment
-      too_many: 'cannot be more than %{limit}'
+      invalid: 'Ungültiger Anhang'
+      too_many: 'dürfen höchstens %{limit} sein'
     upload:
-      missing_input: 'No file or URL provided'
-      invalid_url: 'Invalid URL provided'
-      fetch_failed: 'Failed to fetch file from URL'
-      fetch_failed_with_message: 'Failed to fetch file from URL: %{message}'
-      file_too_large: 'File exceeds the maximum allowed size'
-      unsupported_content_type: 'File type not supported (only images and videos are allowed)'
-      unexpected: 'An unexpected error occurred'
+      missing_input: 'Keine Datei oder URL angegeben'
+      invalid_url: 'Ungültige URL angegeben'
+      fetch_failed: 'Datei konnte nicht von der URL abgerufen werden'
+      fetch_failed_with_message: 'Datei konnte nicht von der URL abgerufen werden: %{message}'
+      file_too_large: 'Die Datei überschreitet die maximal erlaubte Größe'
+      unsupported_content_type: 'Dateityp nicht unterstützt (nur Bilder und Videos sind erlaubt)'
+      unexpected: 'Ein unerwarteter Fehler ist aufgetreten'
     database:
       query_canceled: 'Die Verarbeitung der Anfrage hat zu lange gedauert. Versuche es erneut.'
     saml:
@@ -220,22 +220,22 @@ de:
       saml_user_invitation_not_allowed: This user signs in with SAML through another account and cannot be added to this account
     csat_survey:
       expired:
-        one: 'You cannot update the CSAT survey after %{count} day'
-        other: 'You cannot update the CSAT survey after %{count} days'
-      invalid_response_window: 'Response window must be a positive whole number of days'
+        one: 'Nach %{count} Tag können Sie die CSAT-Umfrage nicht mehr ändern'
+        other: 'Nach %{count} Tagen können Sie die CSAT-Umfrage nicht mehr ändern'
+      invalid_response_window: 'Der Antwortzeitraum muss eine positive ganze Zahl von Tagen sein'
     conversations:
       anonymous_caller_reply: 'Messages cannot be sent because this caller’s phone number is unavailable.'
-      resolved: Conversation is resolved and does not accept new messages
+      resolved: 'Die Konversation ist gelöst und nimmt keine neuen Nachrichten an'
       unread_counts:
         feature_not_enabled: Die Funktion für die Anzahl ungelesener Unterhaltungen ist für dieses Konto nicht aktiviert
     data_import:
       data_type:
         invalid: Ungültiger Datentyp
       csv:
-        blank_format_marker: 'Record %{row_number} has a blank %{column} value. Keep %{version} in this column for every row. Import new contacts in a separate CSV without this column.'
+        blank_format_marker: 'Datensatz %{row_number} hat keinen Wert für %{column}. Lassen Sie in dieser Spalte in jeder Zeile %{version} stehen. Neue Kontakte importieren Sie in einer eigenen CSV-Datei ohne diese Spalte.'
     contact_identity:
       signing_key:
-        limit_reached: 'An inbox can have at most %{limit} signing keys'
+        limit_reached: 'Ein Posteingang kann höchstens %{limit} Signaturschlüssel haben'
     contacts:
       import:
         failed: Datei ist leer
@@ -247,11 +247,11 @@ de:
         invalid: sollte im e164-Format vorliegen
     companies:
       domain:
-        invalid: must be a valid domain name
+        invalid: 'muss ein gültiger Domainname sein'
       search:
-        query_missing: Specify search string with parameter q
+        query_missing: 'Geben Sie den Suchbegriff im Parameter q an'
       social_profiles:
-        invalid: Social profile links must start with http:// or https://
+        invalid: 'Links zu sozialen Profilen müssen mit http:// oder https:// beginnen'
       enrichment:
         plan_required: Company enrichment is available on the Business and Enterprise plans
         not_configured: Company enrichment is not configured for this installation
@@ -259,16 +259,16 @@ de:
         not_found: Could not find profile information for this company's domain
     messages:
       search:
-        time_range_limit_exceeded: 'Search is limited to the last %{days} days'
+        time_range_limit_exceeded: 'Die Suche ist auf die letzten %{days} Tage begrenzt'
       message_type:
-        unsupported: 'Invalid message_type "%{message_type}". Use one of: outgoing, incoming.'
-        incoming_api_inbox_only: 'message_type "incoming" is only allowed in API inboxes.'
+        unsupported: 'Ungültiger message_type „%{message_type}“. Möglich sind: outgoing, incoming.'
+        incoming_api_inbox_only: 'message_type „incoming“ ist nur in API-Posteingängen erlaubt.'
     categories:
       locale:
         unique: sollte in der Kategorie und im Portal eindeutig sein
     articles:
       meta:
-        noindex_not_boolean: noindex must be true or false
+        noindex_not_boolean: 'noindex muss true oder false sein'
     dyte:
       invalid_message_type: 'Ungültiger Nachrichtentyp. Aktion nicht erlaubt'
       realtimekit_credentials_required: 'Cloudflare RealtimeKit-Anmeldedaten sind erforderlich. Lösche die vorhandene Dyte-Integration und erstelle sie mit Cloudflare RealtimeKit-Anmeldedaten erneut.'
@@ -328,46 +328,48 @@ de:
         host_unreachable_error: Host nicht erreichbar. Bitte überprüfen Sie die IMAP-Adresse und den IMAP-Port und versuchen Sie es erneut.
         connection_timed_out_error: Zeitüberschreitung der Verbindung für %{address}:%{port}
         connection_closed_error: Verbindung geschlossen.
-        connection_error: Could not connect to IMAP server. Please check the IMAP address and port.
-        ssl_error: SSL/TLS error. Please verify your encryption settings.
+        connection_error: 'Verbindung zum IMAP-Server nicht möglich. Bitte prüfen Sie Adresse und Port.'
+        ssl_error: 'SSL/TLS-Fehler. Bitte prüfen Sie Ihre Verschlüsselungseinstellungen.'
       smtp:
-        authentication_error: SMTP authentication failed. Please verify your login credentials.
-        connection_error: Could not connect to SMTP server. Please check the server address and port.
-        ssl_error: SSL/TLS error. Please verify your encryption settings.
-        smtp_error: SMTP server error. Please check your configuration and try again.
+        authentication_error: 'SMTP-Anmeldung fehlgeschlagen. Bitte prüfen Sie Ihre Zugangsdaten.'
+        connection_error: 'Verbindung zum SMTP-Server nicht möglich. Bitte prüfen Sie Adresse und Port.'
+        ssl_error: 'SSL/TLS-Fehler. Bitte prüfen Sie Ihre Verschlüsselungseinstellungen.'
+        smtp_error: 'Fehler des SMTP-Servers. Bitte prüfen Sie Ihre Konfiguration und versuchen Sie es erneut.'
       validations:
         name: Sollte nicht mit Symbolen beginnen oder enden, und es sollte keine < > / \ @ Zeichen enthalten.
+      portal:
+        password_protected: 'darf nicht passwortgeschützt sein'
     custom_filters:
       number_of_records: Limit erreicht. Die maximale Anzahl an benutzerdefinierten Filtern pro Benutzerkonto beträgt 1000.
       invalid_attribute: Ungültiger Attribut schlüssel - [%{key}]. Der Schlüssel sollte einer von [%{allowed_keys}] oder ein benutzerdefiniertes Attribut sein, das im Konto definiert ist.
       invalid_operator: Ungültiger Operator. Die erlaubten Operatoren für %{attribute_name} sind [%{allowed_keys}].
-      invalid_query_operator: Query operator must be either "AND" or "OR".
+      invalid_query_operator: 'Der Abfrageoperator muss „AND“ oder „OR“ sein.'
       invalid_value: Ungültiger Wert. Die Werte für %{attribute_name} sind ungültig
     custom_attribute_definition:
-      attribute_key_format: must only contain letters, numbers, underscores, hyphens, and dots
-      key_conflict: The provided key is not allowed as it might conflict with default attributes.
+      attribute_key_format: 'darf nur Buchstaben, Ziffern, Unterstriche, Bindestriche und Punkte enthalten'
+      key_conflict: 'Der angegebene Schlüssel ist nicht erlaubt, da er mit Standardattributen kollidieren könnte.'
     mfa:
-      already_enabled: MFA is already enabled
-      not_enabled: MFA is not enabled
-      invalid_code: Invalid verification code
-      invalid_backup_code: Invalid backup code
-      invalid_token: Invalid or expired MFA token
-      invalid_credentials: Invalid credentials or verification code
-      feature_unavailable: MFA feature is not available. Please configure encryption keys.
-      setup_required: Your account requires two-factor authentication. Set it up to continue signing in.
-      enrollment_required: This account requires two-factor authentication. Set it up in your profile settings to restore API access.
-      interactive_session_required: Two-factor authentication settings cannot be managed with an API access token. Sign in to the dashboard instead.
-      enforced_cannot_disable: Two-factor authentication is required by your account and cannot be disabled.
+      already_enabled: 'MFA ist bereits aktiviert'
+      not_enabled: 'MFA ist nicht aktiviert'
+      invalid_code: 'Ungültiger Bestätigungscode'
+      invalid_backup_code: 'Ungültiger Backup-Code'
+      invalid_token: 'Ungültiges oder abgelaufenes MFA-Token'
+      invalid_credentials: 'Ungültige Zugangsdaten oder ungültiger Bestätigungscode'
+      feature_unavailable: 'MFA ist nicht verfügbar. Bitte richten Sie die Verschlüsselungsschlüssel ein.'
+      setup_required: 'Ihr Konto verlangt die Zwei-Faktor-Authentifizierung. Richten Sie sie ein, um die Anmeldung fortzusetzen.'
+      enrollment_required: 'Dieses Konto verlangt die Zwei-Faktor-Authentifizierung. Richten Sie sie in Ihren Profileinstellungen ein, um den API-Zugriff wiederherzustellen.'
+      interactive_session_required: 'Die Zwei-Faktor-Authentifizierung kann nicht mit einem API-Zugriffstoken verwaltet werden. Melden Sie sich stattdessen im Dashboard an.'
+      enforced_cannot_disable: 'Ihr Konto verlangt die Zwei-Faktor-Authentifizierung, sie kann nicht deaktiviert werden.'
     auto_translate:
-      invalid_messages: Invalid messages
+      invalid_messages: 'Ungültige Nachrichten'
     device_verification:
-      invalid_token: Invalid or expired verification token, sign in again to get a new code
-      invalid_code: Incorrect code. Enter the 6-digit code we sent to your email.
-      expired: Verification code expired, sign in again to get a new one
-      locked: Too many incorrect codes, sign in again to get a new one
-      stale: Your account changed since this code was issued, sign in again
-      rate_limited: Too many verification attempts, try again later or reset your password
-      code_field_required: Enter the 6-digit code from your email in the verification code field, not the backup code field
+      invalid_token: 'Ungültiges oder abgelaufenes Bestätigungstoken, melden Sie sich erneut an, um einen neuen Code zu erhalten'
+      invalid_code: 'Falscher Code. Geben Sie den 6-stelligen Code ein, den wir Ihnen per E-Mail gesendet haben.'
+      expired: 'Der Bestätigungscode ist abgelaufen, melden Sie sich erneut an, um einen neuen zu erhalten'
+      locked: 'Zu viele falsche Codes, melden Sie sich erneut an, um einen neuen zu erhalten'
+      stale: 'Ihr Konto wurde geändert, seit dieser Code ausgestellt wurde, melden Sie sich erneut an'
+      rate_limited: 'Zu viele Versuche, versuchen Sie es später erneut oder setzen Sie Ihr Passwort zurück'
+      code_field_required: 'Geben Sie den 6-stelligen Code aus Ihrer E-Mail in das Feld für den Bestätigungscode ein, nicht in das für den Backup-Code'
     billing:
       invalid_currency: Ungültige Abrechnungswährung
       currency_locked: Die Abrechnungswährung kann nach der Einrichtung der Abrechnung nicht mehr geändert werden
@@ -382,11 +384,11 @@ de:
       stripe_customer_not_configured: Stripe customer not configured
       no_payment_method: No payment methods found. Please add a payment method before making a purchase.
     reports:
-      date_range_too_long: Date range cannot exceed 6 months
+      date_range_too_long: 'Der Zeitraum darf höchstens 6 Monate umfassen'
   profile:
     mfa:
-      enabled: MFA enabled successfully
-      disabled: MFA disabled successfully
+      enabled: 'MFA erfolgreich aktiviert'
+      disabled: 'MFA erfolgreich deaktiviert'
   reports:
     period: Berichtszeitraum von %{since} bis %{until}
     utc_warning: Der generierte Bericht ist in UTC-Zeitzone
@@ -408,7 +410,7 @@ de:
       conversations_count: Anzahl der Konversationen
       avg_first_response_time: Durchschnittliche Zeit bis zur ersten Antwort
       avg_resolution_time: Durchschnittliche Auflösung
-      avg_reply_time: Avg reply time
+      avg_reply_time: 'Ø Antwortzeit'
       resolution_count: Auflösungsanzahl
     team_csv:
       team_name: Teamname
@@ -423,7 +425,7 @@ de:
       outgoing_messages_count: Ausgehende Nachrichten
       avg_first_response_time: Durchschnittliche Zeit bis zur ersten Antwort
       avg_resolution_time: Durchschnittliche Auflösung
-      resolution_count: Resolution count
+      resolution_count: 'Anzahl gelöst'
       avg_customer_waiting_time: Durchschnittliche Kundenwartezeit
     conversation_traffic_csv:
       timezone: Zeitzone
@@ -462,7 +464,7 @@ de:
     no_content: 'Kein Inhalt'
   conversations:
     captain:
-      handoff: 'Transferring to another agent for further assistance.'
+      handoff: 'Sie werden zur weiteren Unterstützung an einen anderen Mitarbeiter übergeben.'
     messages:
       instagram_story_content: '%{story_sender} erwähnte sie in der Geschichte: '
       instagram_deleted_story_content: Diese Geschichte ist nicht mehr verfügbar.
@@ -470,27 +472,27 @@ de:
       instagram_shared_post_content: 'Shared post'
       deleted: Diese Nachricht wurde gelöscht
       whatsapp:
-        list_button_label: 'Choose an item'
+        list_button_label: 'Bitte auswählen'
         call_permission_request_body: 'Wir würden dich gerne zu deiner Unterhaltung anrufen.'
         flow_response: 'Flow-Antwort übermittelt'
-        request_contact_info: 'Would you like to share your phone number with us?'
+        request_contact_info: 'Möchten Sie uns Ihre Telefonnummer mitteilen?'
         unsupported_message: 'Diese Nachricht ist nicht verfügbar.'
       voice_call:
-        unknown_caller: 'Unknown caller'
+        unknown_caller: 'Unbekannter Anrufer'
         twilio: 'Sprachanruf'
         whatsapp: 'WhatsApp-Anruf'
       delivery_status:
         error_code: 'Fehlercode: %{error_code}'
     activity:
       captain:
-        resolved: 'Conversation was marked resolved by %{user_name} due to inactivity'
-        resolved_with_reason: 'Conversation was marked resolved by %{user_name} (%{reason})'
-        resolved_by_tool: 'Conversation was marked resolved by %{user_name}: %{reason}'
-        open: 'Conversation was marked open by %{user_name}'
-        open_with_reason: 'Conversation was marked open by %{user_name} (%{reason})'
-        auto_opened_after_agent_reply: 'Conversation was marked open automatically after an agent reply'
+        resolved: 'Die Konversation wurde von %{user_name} wegen Inaktivität als gelöst markiert'
+        resolved_with_reason: 'Die Konversation wurde von %{user_name} als gelöst markiert (%{reason})'
+        resolved_by_tool: 'Die Konversation wurde von %{user_name} als gelöst markiert: %{reason}'
+        open: 'Die Konversation wurde von %{user_name} als offen markiert'
+        open_with_reason: 'Die Konversation wurde von %{user_name} als offen markiert (%{reason})'
+        auto_opened_after_agent_reply: 'Die Konversation wurde nach der Antwort eines Agenten automatisch als offen markiert'
       agent_bot:
-        error_moved_to_open: 'Conversation was marked open by system due to an error with the agent bot.'
+        error_moved_to_open: 'Die Konversation wurde vom System wegen eines Fehlers des Agenten-Bots als offen markiert.'
       status:
         resolved: 'Das Gespräch wurde von %{user_name} gelöst'
         contact_resolved: 'Konversation wurde von %{contact_name} gelöst'
@@ -498,8 +500,8 @@ de:
         pending: 'Das Gespräch wurde von %{user_name} als ausstehend markiert'
         snoozed: 'Das Gespräch wurde von %{user_name} zur Erinnerung markiert'
         auto_resolved_days: 'Das Gespräch wurde vom System aufgrund von %{count} Tagen Inaktivität gelöst'
-        auto_resolved_hours: 'Conversation was marked resolved by system due to %{count} hours of inactivity'
-        auto_resolved_minutes: 'Conversation was marked resolved by system due to %{count} minutes of inactivity'
+        auto_resolved_hours: 'Die Konversation wurde vom System nach %{count} Stunden Inaktivität als gelöst markiert'
+        auto_resolved_minutes: 'Die Konversation wurde vom System nach %{count} Minuten Inaktivität als gelöst markiert'
         system_auto_open: Das System hat die Unterhaltung aufgrund einer neuen eingehenden Nachricht wieder geöffnet.
       priority:
         added: '%{user_name} hat die Priorität auf %{new_priority} gesetzt'
@@ -520,8 +522,8 @@ de:
         added: '%{user_name} hat SLA-Richtlinie %{sla_name} hinzugefügt'
         removed: '%{user_name} hat SLA-Richtlinie %{sla_name} entfernt'
       auto_translate:
-        disabled: '%{user_name} turned off auto-translate for this conversation'
-        enabled: '%{user_name} turned on auto-translate for this conversation'
+        disabled: '%{user_name} hat die automatische Übersetzung für diese Konversation ausgeschaltet'
+        enabled: '%{user_name} hat die automatische Übersetzung für diese Konversation eingeschaltet'
       linear:
         issue_created: 'Linear issue %{issue_id} was created by %{user_name}'
         issue_linked: 'Linear issue %{issue_id} was linked by %{user_name}'
@@ -530,13 +532,13 @@ de:
         permission_requested: 'Eine Anfrage zur Anrufberechtigung wurde an %{contact_name} gesendet.'
         permission_granted: '%{contact_name} hat die Anfrage zur Anrufberechtigung angenommen.'
       csat:
-        not_sent_due_to_messaging_window: 'CSAT survey not sent due to outgoing message restrictions'
+        not_sent_due_to_messaging_window: 'CSAT-Umfrage wegen Einschränkungen für ausgehende Nachrichten nicht gesendet'
       auto_resolve:
-        not_sent_due_to_messaging_window: 'Auto-resolve message not sent due to outgoing message restrictions'
+        not_sent_due_to_messaging_window: 'Nachricht zum automatischen Lösen wegen Einschränkungen für ausgehende Nachrichten nicht gesendet'
       muted: '%{user_name} hat das Gespräch stumm geschaltet'
       unmuted: '%{user_name} hat das Gespräch laut gestellt'
-      via_copilot: '%{activity} via Copilot'
-      auto_resolution_message: 'Resolving the conversation as it has been inactive for a while. Please start a new conversation if you need further assistance.'
+      via_copilot: '%{activity} über Copilot'
+      auto_resolution_message: 'Diese Unterhaltung wird geschlossen, da sie seit einiger Zeit inaktiv ist. Wenn Sie weitere Hilfe benötigen, beginnen Sie bitte eine neue.'
     templates:
       greeting_message_body: '%{account_name} antwortet in der Regel in wenigen Stunden.'
       ways_to_reach_you_message_body: 'Geben Sie dem Team einen Weg, Sie zu erreichen.'
@@ -762,7 +764,7 @@ de:
       results_for: "Suchergebnisse für '%{query}'"
       no_results: "Keine Ergebnisse für '%{query}' gefunden"
       found_results:
-        one: 'Found %{count} result'
+        one: '%{count} Ergebnis gefunden'
         other: '%{count} Ergebnisse gefunden'
       submit: Suchen
     toc_header: 'Auf dieser Seite'
@@ -799,8 +801,8 @@ de:
       others: andere
       by: Von
       no_articles: Keine Artikel vorhanden
-      previous: Previous
-      next: Next
+      previous: 'Zurück'
+      next: 'Weiter'
     article_actions:
       label: Öffnen in
       view_markdown: Als Markdown anzeigen
@@ -811,7 +813,7 @@ de:
       made_with: Erstellt mit
     header:
       go_to_homepage: Webseite
-      visit_website: Visit website
+      visit_website: 'Website besuchen'
       appearance:
         title: Darstellung
         system: System
@@ -825,9 +827,15 @@ de:
       description: Wir konnten die von Ihnen gesuchte Seite nicht finden.
       back_to_home: Zur Startseite wechseln
     not_active:
-      title: Help Center Unavailable
-      description: Please contact the site administrator for more information.
-      action: If you are the administrator, please upgrade your plan to restore access.
+      title: 'Hilfezentrum nicht verfügbar'
+      description: 'Bitte wenden Sie sich für weitere Informationen an die Administration der Website.'
+      action: 'Wenn Sie das Hilfezentrum verwalten, wechseln Sie bitte den Tarif, um den Zugriff wiederherzustellen.'
+    password:
+      title: 'Dieses Hilfezentrum ist passwortgeschützt'
+      description: 'Geben Sie zum Fortfahren das Passwort ein.'
+      placeholder: 'Passwort'
+      submit: 'Weiter'
+      invalid: 'Das Passwort ist falsch. Bitte versuchen Sie es erneut.'
   slack_unfurl:
     fields:
       name: Name
@@ -851,13 +859,13 @@ de:
       one: '%{count} Sekunde'
       other: '%{count} Sekunden'
   auto_assignment:
-    default_policy_name: 'Default Policy'
-    policy_actor: 'Automation System via %{policy_name}'
+    default_policy_name: 'Standardrichtlinie'
+    policy_actor: 'Automatisierung über %{policy_name}'
   automation:
-    system_name: 'Automation System'
+    system_name: 'Automatisierung'
   crm:
-    no_message: 'No messages in conversation'
-    attachment: '[Attachment: %{type}]'
+    no_message: 'Keine Nachrichten in der Konversation'
+    attachment: '[Anhang: %{type}]'
     no_content: '[Kein Inhalt]'
     created_activity: |
       New conversation started on %{brand_name}
@@ -876,27 +884,29 @@ de:
       Transcript:
       %{format_messages}
   agent_capacity_policy:
-    inbox_already_assigned: 'Inbox has already been assigned to this policy'
+    inbox_already_assigned: 'Der Posteingang ist dieser Richtlinie bereits zugewiesen'
   portals:
     analytics:
       invalid_configuration: 'Ungültige Analytics-Konfiguration'
     articles:
       captain_not_available: 'Für die Übersetzung muss Captain für dieses Konto aktiviert sein'
-      cannot_overwrite_original: "Can't translate into the original article's language. Edit the original directly."
+      cannot_overwrite_original: 'Eine Übersetzung in die Sprache des Originalartikels ist nicht möglich. Bearbeiten Sie direkt das Original.'
       locale_not_available: 'Diese Sprache ist in diesem Portal nicht verfügbar'
       category_not_found: 'Kategorie in diesem Portal nicht gefunden'
       no_articles_found: 'Keine Artikel zur Verarbeitung gefunden'
       invalid_status: 'Ungültiger Statuswert'
     send_instructions:
       email_required: 'E-Mail ist erforderlich'
-      invalid_email_format: 'Invalid email format'
-      custom_domain_not_configured: 'Custom domain is not configured'
-      instructions_sent_successfully: 'Instructions sent successfully'
-      subject: 'Finish setting up %{custom_domain}'
+      invalid_email_format: 'Ungültiges E-Mail-Format'
+      custom_domain_not_configured: 'Eigene Domain ist nicht eingerichtet'
+      instructions_sent_successfully: 'Anleitung erfolgreich gesendet'
+      subject: 'Einrichtung von %{custom_domain} abschließen'
     ssl_status:
-      custom_domain_not_configured: 'Custom domain is not configured'
+      custom_domain_not_configured: 'Eigene Domain ist nicht eingerichtet'
     remove_locale:
-      default_locale: 'The default locale cannot be removed'
+      default_locale: 'Die Standardsprache kann nicht entfernt werden'
+    password_protected:
+      linked_to_inboxes: 'Entfernen Sie dieses Hilfezentrum aus seinen Posteingängen, bevor Sie es mit einem Passwort schützen'
   installation:
     onboarding:
       heading: 'Howdy, Welcome to Chatwoot 👋'

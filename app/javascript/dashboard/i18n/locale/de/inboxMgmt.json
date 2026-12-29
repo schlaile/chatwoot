@@ -1,15 +1,15 @@
 {
   "INBOX_MGMT": {
     "HEADER": "Posteingänge",
-    "DESCRIPTION": "A channel is the mode of communication your customer chooses to interact with you. An inbox is where you manage interactions for a specific channel. It can include communications from various sources such as email, live chat, and social media.",
+    "DESCRIPTION": "Ein Kanal ist der Weg, auf dem Ihre Kunden mit Ihnen in Kontakt treten. In einem Posteingang verwalten Sie die Anfragen eines bestimmten Kanals, zum Beispiel E-Mail, Live-Chat oder soziale Medien.",
     "LEARN_MORE": "Mehr über Posteingänge erfahren",
-    "COUNT": "{n} inbox | {n} inboxes",
-    "SEARCH_PLACEHOLDER": "Search inbox name, channel, or identifier...",
-    "NO_RESULTS": "No inboxes found matching your search",
+    "COUNT": "{n} Posteingang | {n} Posteingänge",
+    "SEARCH_PLACEHOLDER": "Nach Name, Kanal oder Kennung suchen...",
+    "NO_RESULTS": "Keine passenden Posteingänge gefunden",
     "RECONNECTION_REQUIRED": "Ihr Posteingang ist nicht verbunden. Sie erhalten keine neuen Nachrichten, bis Sie ihn erneut autorisieren.",
     "CLICK_TO_RECONNECT": "Klicken Sie hier, um die Verbindung wiederherzustellen.",
     "WHATSAPP_REGISTRATION_INCOMPLETE": "Your WhatsApp Business registration isn’t complete. Please check your display name status in Meta Business Manager before reconnecting.",
-    "COMPLETE_REGISTRATION": "Complete Registration",
+    "COMPLETE_REGISTRATION": "Registrierung abschließen",
     "LIST": {
       "404": "Diesem Konto sind keine Posteingänge zugeordnet."
     },
@@ -27,7 +27,7 @@
         "BODY": "Fügen Sie dem erstellten Posteingang Agenten hinzu."
       },
       "FINISH": {
-        "TITLE": "Voilà!",
+        "TITLE": "Geschafft!",
         "BODY": "Geschafft!"
       }
     },
@@ -96,12 +96,12 @@
           "ERROR": "Bitte geben Sie eine gültige URL ein"
         },
         "CHANNEL_WEBHOOK_SECRET": {
-          "LABEL": "Webhook Secret",
-          "COPY": "Copy secret to clipboard",
-          "COPY_SUCCESS": "Secret copied to clipboard",
-          "TOGGLE": "Toggle secret visibility",
-          "RESET_SUCCESS": "Webhook secret regenerated successfully",
-          "RESET_ERROR": "Unable to regenerate webhook secret. Please try again"
+          "LABEL": "Webhook-Geheimnis",
+          "COPY": "Geheimnis in die Zwischenablage kopieren",
+          "COPY_SUCCESS": "Geheimnis in die Zwischenablage kopiert",
+          "TOGGLE": "Geheimnis ein-/ausblenden",
+          "RESET_SUCCESS": "Webhook-Geheimnis erfolgreich neu erzeugt",
+          "RESET_ERROR": "Webhook-Geheimnis konnte nicht neu erzeugt werden. Bitte versuchen Sie es erneut"
         },
         "CHANNEL_DOMAIN": {
           "LABEL": "Website-Domain",
@@ -605,12 +605,12 @@
       "AUTH": {
         "TITLE": "Wählen Sie einen Kanal",
         "DESC": "Chatwoot unterstützt Live-Chat-Widgets, Facebook Messenger, Twitter-Profile, WhatsApp, E-Mails usw. als Kanäle. Wenn Sie einen benutzerdefinierten Kanal erstellen möchten, können Sie ihn mithilfe des API-Kanals erstellen. Wählen Sie zunächst einen der folgenden Kanäle aus.",
-        "TITLE_NEXT": "Complete the setup",
-        "TITLE_FINISH": "Voilà!",
+        "TITLE_NEXT": "Einrichtung abschließen",
+        "TITLE_FINISH": "Geschafft!",
         "CHANNEL": {
           "WEBSITE": {
             "TITLE": "Webseite",
-            "DESCRIPTION": "Create a live-chat widget"
+            "DESCRIPTION": "Live-Chat-Widget erstellen"
           },
           "FACEBOOK": {
             "TITLE": "Facebook",
@@ -626,7 +626,7 @@
           },
           "EMAIL": {
             "TITLE": "E-Mail",
-            "DESCRIPTION": "Connect with Gmail, Outlook, or other providers"
+            "DESCRIPTION": "Mit Gmail, Outlook oder anderen Anbietern verbinden"
           },
           "SMS": {
             "TITLE": "SMS",
@@ -634,7 +634,7 @@
           },
           "API": {
             "TITLE": "API",
-            "DESCRIPTION": "Make a custom channel using our API"
+            "DESCRIPTION": "Eigenen Kanal über unsere API anbinden"
           },
           "TELEGRAM": {
             "TITLE": "Telegramm",
@@ -642,7 +642,7 @@
           },
           "LINE": {
             "TITLE": "Line",
-            "DESCRIPTION": "Integrate your Line channel"
+            "DESCRIPTION": "Ihren Line-Kanal anbinden"
           },
           "INSTAGRAM": {
             "TITLE": "Instagram",
@@ -699,7 +699,7 @@
       "ERROR_FB_AUTH": "Es ist ein Fehler aufgetreten. Bitte Seite aktualisieren ...",
       "ERROR_FB_UNAUTHORIZED": "Sie sind nicht berechtigt, diese Aktion auszuführen. ",
       "ERROR_FB_UNAUTHORIZED_HELP": "Bitte stellen Sie sicher, dass Sie vollen Zugriff auf die Facebook-Seite haben. Weitere Informationen zu Facebook-Rollen finden Sie <a href=\" https://www.facebook.com/help/187316341316631\">here</a>.",
-      "ERROR_CHANNEL_CREATION": "We were unable to create the inbox. Please try again.",
+      "ERROR_CHANNEL_CREATION": "Der Posteingang konnte nicht erstellt werden. Bitte versuchen Sie es erneut.",
       "CREATING_CHANNEL": "Erstellen Sie Ihren Posteingang ...",
       "TITLE": "Posteingangsdetails konfigurieren",
       "DESC": ""
@@ -718,7 +718,7 @@
       "SMS_QR_INSTRUCTION": "Scan the QR code above to quickly test your SMS inbox",
       "SMS_QR_ALT": "QR code to test the SMS inbox",
       "TWILIO_CALLBACK_FALLBACK": "Webhooks are configured automatically. If incoming messages do not arrive, use this callback URL in Twilio.",
-      "MESSENGER_QR_INSTRUCTION": "Scan the QR code above to quickly test your Facebook Messenger inbox",
+      "MESSENGER_QR_INSTRUCTION": "Scannen Sie den QR-Code oben, um Ihren Facebook-Messenger-Posteingang schnell zu testen",
       "TELEGRAM_QR_INSTRUCTION": "Scan the QR code above to quickly test your Telegram inbox"
     },
     "REAUTH": "Neu autorisieren",
@@ -765,10 +765,10 @@
         "DISABLED": "Deaktiviert"
       },
       "LOCK_TO_SINGLE_CONVERSATION": {
-        "ENABLED": "Reopen same conversation",
-        "DISABLED": "Create new conversations",
-        "ENABLED_DESCRIPTION": "When a contact messages again, the previous conversation will be reopened.",
-        "DISABLED_DESCRIPTION": "A new conversation will be created each time after the previous one is resolved."
+        "ENABLED": "Dieselbe Konversation wieder öffnen",
+        "DISABLED": "Neue Konversationen erstellen",
+        "ENABLED_DESCRIPTION": "Wenn sich ein Kontakt erneut meldet, wird die vorherige Konversation wieder geöffnet.",
+        "DISABLED_DESCRIPTION": "Nach jeder gelösten Konversation wird eine neue erstellt."
       },
       "ENABLE_HMAC": {
         "LABEL": "Aktivieren"
@@ -908,8 +908,8 @@
     "WHATSAPP_CALLING": {
       "ENABLE_FAILED": "Sprachanrufe konnten für diese Nummer nicht aktiviert werden – sie ist noch nicht für die WhatsApp Business Calling API registriert. Wende dich an Meta oder deinen WhatsApp Business Solution Provider, um sie zu registrieren, und versuche es dann erneut."
     },
-    "CHANNEL_PREFERENCES": "Channel Preferences",
-    "WIDGET_FEATURES": "Widget features",
+    "CHANNEL_PREFERENCES": "Kanaleinstellungen",
+    "WIDGET_FEATURES": "Widget-Funktionen",
     "TWILIO_HEALTH": {
       "TITLE": "Manage your Twilio number",
       "DESCRIPTION": "Review the Twilio account, sender and webhooks backing this inbox. Anything Chatwoot cannot receive is flagged here",
@@ -1244,7 +1244,7 @@
       }
     },
     "SETTINGS": "Einstellungen",
-    "VIEW_CONVERSATIONS": "View conversations",
+    "VIEW_CONVERSATIONS": "Konversationen anzeigen",
     "FEATURES": {
       "LABEL": "Funktionen",
       "DISPLAY_FILE_PICKER": "Dateiauswahl im Widget anzeigen",
@@ -1256,31 +1256,31 @@
       "MESSENGER_HEADING": "Messenger-Skript",
       "MESSENGER_SUB_HEAD": "Platzieren Sie diese Schaltfläche in Ihrem Body-Tag",
       "ALLOWED_DOMAINS": {
-        "TITLE": "Allowed Domains",
-        "DESCRIPTION": "Restrict which websites can embed your chat widget. For security, only add domains you own and trust. Add one or more domains separated by commas. Leave blank to allow all domains (not recommended for production).",
+        "TITLE": "Erlaubte Domains",
+        "DESCRIPTION": "Legen Sie fest, welche Websites Ihr Chat-Widget einbinden dürfen. Tragen Sie zur Sicherheit nur eigene, vertrauenswürdige Domains ein, mehrere durch Kommas getrennt. Leer lassen, um alle Domains zu erlauben (im Produktivbetrieb nicht empfohlen).",
         "PLACEHOLDER": "example.com, www.example.com, app.example.com"
       },
       "ALLOW_MOBILE_WEBVIEW": {
-        "LABEL": "Enable widget in mobile apps",
-        "SUBTITLE": "Check this if you embed the widget in iOS or Android apps. Mobile apps don't send domain information, so they would be blocked by domain restrictions unless this is enabled."
+        "LABEL": "Widget in mobilen Apps erlauben",
+        "SUBTITLE": "Aktivieren Sie dies, wenn Sie das Widget in iOS- oder Android-Apps einbinden. Mobile Apps übermitteln keine Domain und würden sonst durch die Beschränkung blockiert."
       },
       "IDENTITY_VALIDATION": {
-        "TITLE": "Identity Validation",
-        "DESCRIPTION": "Verify user authenticity by generating secure tokens. This prevents unauthorized users from impersonating others in your chat.",
-        "SECRET_KEY": "Secret Key",
-        "VIEW_DOCS": "View documentation",
-        "REQUIRE_LABEL": "Require identity validation for all conversations",
-        "REQUIRE_DESCRIPTION": "When enabled, users must provide a valid identity token to start conversations. Requests without valid tokens will be rejected.",
+        "TITLE": "Identitätsprüfung",
+        "DESCRIPTION": "Prüfen Sie mit sicheren Token, ob Benutzer echt sind. So kann sich niemand in Ihrem Chat als jemand anderes ausgeben.",
+        "SECRET_KEY": "Geheimer Schlüssel",
+        "VIEW_DOCS": "Dokumentation anzeigen",
+        "REQUIRE_LABEL": "Identitätsprüfung für alle Konversationen verlangen",
+        "REQUIRE_DESCRIPTION": "Wenn aktiviert, benötigen Benutzer ein gültiges Identitätstoken, um eine Konversation zu beginnen. Anfragen ohne gültiges Token werden abgelehnt.",
         "ROTATE": {
-          "BUTTON": "Rotate key",
-          "TITLE": "Rotate secret key?",
-          "WARNING": "The current key is revoked the instant you rotate it.",
-          "WARNING_DETAIL": "There is no overlap period and it cannot be restored.",
-          "IMPACT": "Your servers must sign users with the new key. Anyone still signed with the old one fails verification. If identity validation is required, they cannot start a conversation.",
-          "CONFIRM": "Rotate key",
+          "BUTTON": "Schlüssel erneuern",
+          "TITLE": "Geheimen Schlüssel erneuern?",
+          "WARNING": "Der bisherige Schlüssel wird mit dem Erneuern sofort ungültig.",
+          "WARNING_DETAIL": "Es gibt keine Übergangszeit, und er lässt sich nicht wiederherstellen.",
+          "IMPACT": "Ihre Server müssen Benutzer dann mit dem neuen Schlüssel signieren. Wer noch mit dem alten signiert ist, wird nicht anerkannt. Ist die Identitätsprüfung Pflicht, kann diese Person keine Konversation beginnen.",
+          "CONFIRM": "Schlüssel erneuern",
           "CANCEL": "Abbrechen",
-          "SUCCESS": "Secret key rotated successfully",
-          "ERROR": "Could not rotate the secret key, please try again"
+          "SUCCESS": "Geheimer Schlüssel erfolgreich erneuert",
+          "ERROR": "Der geheime Schlüssel konnte nicht erneuert werden, bitte versuchen Sie es erneut"
         }
       },
       "INBOX_AGENTS": "Agenten",
@@ -1301,8 +1301,8 @@
       "ENABLE_CONTINUITY_VIA_EMAIL": "Konversationskontinuität per E-Mail aktivieren",
       "ENABLE_CONTINUITY_VIA_EMAIL_SUB_TEXT": "Konversationen werden per E-Mail fortgesetzt, wenn die Kontakt-E-Mail-Adresse verfügbar ist.",
       "ENABLE_CONTINUITY_VIA_EMAIL_DISABLED_TEXT": "Diese Funktion ist in einem kostenpflichtigen Tarif verfügbar. Führe ein Upgrade durch, um die Unterhaltung per E-Mail fortsetzen zu können.",
-      "LOCK_TO_SINGLE_CONVERSATION": "Conversation Routing",
-      "LOCK_TO_SINGLE_CONVERSATION_SUB_TEXT": "Configure conversation creation for existing contacts",
+      "LOCK_TO_SINGLE_CONVERSATION": "Zuordnung von Konversationen",
+      "LOCK_TO_SINGLE_CONVERSATION_SUB_TEXT": "Festlegen, wie Konversationen für vorhandene Kontakte erstellt werden",
       "INBOX_UPDATE_TITLE": "Posteingangseinstellungen",
       "INBOX_UPDATE_SUB_TEXT": "Posteingangseinstellungen aktualisieren",
       "AUTO_ASSIGNMENT_SUB_TEXT": "Aktivieren oder deaktivieren Sie die automatische Zuweisung verfügbarer Agenten für neue Konversationen",
@@ -1315,7 +1315,7 @@
       "INBOX_IDENTIFIER_SUB_TEXT": "Verwenden Sie den hier angezeigten `inbox_identifier`-Token zur Authentifizierung Ihrer API-Clients.",
       "FORWARD_EMAIL_TITLE": "Weiterleitung an E-Mail",
       "FORWARD_EMAIL_SUB_TEXT": "Starten Sie die Weiterleitung Ihrer E-Mails an die folgende E-Mail-Adresse.",
-      "FORWARD_EMAIL_NOT_CONFIGURED": "Forwarding emails to your inbox is currently disabled on this installation. To use this feature, it must be enabled by your administrator. Please get in touch with them to proceed.",
+      "FORWARD_EMAIL_NOT_CONFIGURED": "Das Weiterleiten von E-Mails an Ihren Posteingang ist in dieser Installation deaktiviert. Um die Funktion zu nutzen, muss sie von der Administration aktiviert werden. Bitte wenden Sie sich dorthin.",
       "ALLOW_MESSAGES_AFTER_RESOLVED": "Nachrichten zulassen, nachdem die Konversation gelöst wurde",
       "ALLOW_MESSAGES_AFTER_RESOLVED_SUB_TEXT": "Den Endbenutzern erlauben, Nachrichten zu versenden, auch wenn die Unterhaltung abgeschlossen ist.",
       "WHATSAPP_SECTION_SUBHEADER": "Dieser API Key wird für die Integration mit den WhatsApp APIs verwendet.",
@@ -1455,53 +1455,53 @@
     },
     "ASSIGNMENT": {
       "TITLE": "Konversationssauftrag",
-      "DESCRIPTION": "Automatically assign incoming conversations to available agents based on assignment policies",
-      "ENABLE_AUTO_ASSIGNMENT": "Enable automatic conversation assignment",
-      "DEFAULT_RULES_TITLE": "Default assignment rules",
-      "DEFAULT_RULES_DESCRIPTION": "Using the default assignment behavior for all conversations",
-      "DEFAULT_RULE_1": "Earliest created conversations first",
-      "DEFAULT_RULE_2": "Round robin distribution",
-      "CUSTOMIZE_WITH_POLICY": "Customize with assignment policy",
-      "USING_POLICY": "Using custom assignment policy for this inbox",
-      "CUSTOMIZE_POLICY": "Customize with assignment policy",
-      "DELETE_POLICY": "Delete policy",
-      "POLICY_LABEL": "Assignment policy",
-      "ASSIGNMENT_ORDER_LABEL": "Assignment Order",
-      "ASSIGNMENT_METHOD_LABEL": "Assignment Method",
+      "DESCRIPTION": "Eingehende Konversationen anhand von Zuweisungsrichtlinien automatisch verfügbaren Agenten zuweisen",
+      "ENABLE_AUTO_ASSIGNMENT": "Automatische Zuweisung von Konversationen aktivieren",
+      "DEFAULT_RULES_TITLE": "Standardregeln für die Zuweisung",
+      "DEFAULT_RULES_DESCRIPTION": "Für alle Konversationen gilt das Standardverhalten",
+      "DEFAULT_RULE_1": "Älteste Konversationen zuerst",
+      "DEFAULT_RULE_2": "Verteilung reihum",
+      "CUSTOMIZE_WITH_POLICY": "Mit Zuweisungsrichtlinie anpassen",
+      "USING_POLICY": "Für diesen Posteingang gilt eine eigene Zuweisungsrichtlinie",
+      "CUSTOMIZE_POLICY": "Mit Zuweisungsrichtlinie anpassen",
+      "DELETE_POLICY": "Richtlinie löschen",
+      "POLICY_LABEL": "Zuweisungsrichtlinie",
+      "ASSIGNMENT_ORDER_LABEL": "Reihenfolge der Zuweisung",
+      "ASSIGNMENT_METHOD_LABEL": "Methode der Zuweisung",
       "POLICY_STATUS": {
         "ACTIVE": "Aktiv",
-        "INACTIVE": "Inactive"
+        "INACTIVE": "Inaktiv"
       },
       "PRIORITY": {
-        "EARLIEST_CREATED": "Earliest created",
-        "LONGEST_WAITING": "Longest waiting"
+        "EARLIEST_CREATED": "Zuerst erstellt",
+        "LONGEST_WAITING": "Am längsten wartend"
       },
       "METHOD": {
-        "ROUND_ROBIN": "Round robin",
-        "BALANCED": "Balanced assignment"
+        "ROUND_ROBIN": "Reihum",
+        "BALANCED": "Ausgewogene Zuweisung"
       },
       "UPGRADE_PROMPT": "Custom assignment policies are available on the Business plan",
-      "SELF_HOSTED_PROMPT": "Custom assignment policies are available on the Premium plan",
-      "FEATURE_DISABLED_PROMPT": "Custom assignment policies are not enabled for this account.",
+      "SELF_HOSTED_PROMPT": "Eigene Zuweisungsrichtlinien gibt es im Premium-Tarif",
+      "FEATURE_DISABLED_PROMPT": "Eigene Zuweisungsrichtlinien sind für dieses Konto nicht freigeschaltet.",
       "UPGRADE_TO_BUSINESS": "Upgrade to Business",
       "UPGRADE_TO_PREMIUM": "Upgrade to Premium",
-      "DEFAULT_POLICY_LINKED": "Default policy linked",
-      "DEFAULT_POLICY_DESCRIPTION": "Link a custom assignment policy to customize how conversations are assigned to agents in this inbox.",
-      "LINK_EXISTING_POLICY": "Link existing policy",
-      "CREATE_NEW_POLICY": "Create new policy",
-      "NO_POLICIES": "No assignment policies found",
-      "VIEW_ALL_POLICIES": "View all policies",
-      "CURRENT_BEHAVIOR": "Currently using default assignment behavior:",
-      "LINK_SUCCESS": "Assignment policy linked successfully",
-      "LINK_ERROR": "Failed to link assignment policy"
+      "DEFAULT_POLICY_LINKED": "Standardrichtlinie verknüpft",
+      "DEFAULT_POLICY_DESCRIPTION": "Verknüpfen Sie eine eigene Zuweisungsrichtlinie, um festzulegen, wie Konversationen in diesem Posteingang Agenten zugewiesen werden.",
+      "LINK_EXISTING_POLICY": "Vorhandene Richtlinie verknüpfen",
+      "CREATE_NEW_POLICY": "Neue Richtlinie erstellen",
+      "NO_POLICIES": "Keine Zuweisungsrichtlinien gefunden",
+      "VIEW_ALL_POLICIES": "Alle Richtlinien anzeigen",
+      "CURRENT_BEHAVIOR": "Derzeit gilt das Standardverhalten:",
+      "LINK_SUCCESS": "Zuweisungsrichtlinie erfolgreich verknüpft",
+      "LINK_ERROR": "Zuweisungsrichtlinie konnte nicht verknüpft werden"
     },
     "ASSIGNMENT_POLICY": {
-      "DELETE_CONFIRM_TITLE": "Delete assignment policy?",
-      "DELETE_CONFIRM_MESSAGE": "Are you sure you want to remove this assignment policy from this inbox? The inbox will revert to default assignment rules.",
+      "DELETE_CONFIRM_TITLE": "Zuweisungsrichtlinie löschen?",
+      "DELETE_CONFIRM_MESSAGE": "Möchten Sie diese Zuweisungsrichtlinie wirklich aus diesem Posteingang entfernen? Danach gelten wieder die Standardregeln.",
       "CANCEL": "Stornieren",
       "CONFIRM_DELETE": "Löschen",
-      "DELETE_SUCCESS": "Assignment policy removed successfully",
-      "DELETE_ERROR": "Failed to remove assignment policy"
+      "DELETE_SUCCESS": "Zuweisungsrichtlinie erfolgreich entfernt",
+      "DELETE_ERROR": "Zuweisungsrichtlinie konnte nicht entfernt werden"
     },
     "FACEBOOK_REAUTHORIZE": {
       "TITLE": "Neu autorisieren",
@@ -1514,7 +1514,7 @@
       "SET_FIELDS": "Formularfelder vor dem Chat",
       "SET_FIELDS_HEADER": {
         "FIELDS": "Felder",
-        "LABEL": "Label",
+        "LABEL": "Bezeichnung",
         "PLACE_HOLDER": "Platzhalter",
         "KEY": "Schlüssel",
         "TYPE": "Typ",
@@ -1537,29 +1537,29 @@
     },
     "CSAT": {
       "RESPONSE_WINDOW": {
-        "LABEL": "Survey response window (days)",
-        "DESCRIPTION": "Customers can submit or change their rating within this many days after the survey is sent. Changes also apply to surveys already sent.",
-        "ERROR": "Enter a whole number of days greater than zero."
+        "LABEL": "Antwortzeitraum der Umfrage (Tage)",
+        "DESCRIPTION": "So viele Tage nach dem Versand können Kunden ihre Bewertung abgeben oder ändern. Änderungen gelten auch für bereits versendete Umfragen.",
+        "ERROR": "Geben Sie eine ganze Zahl größer als null ein."
       },
       "TITLE": "CSAT aktivieren",
-      "SUBTITLE": "Automatically trigger CSAT surveys at the end of conversations to understand how customers feel about their support experience. Track satisfaction trends and identify areas for improvement over time.",
+      "SUBTITLE": "Senden Sie am Ende von Konversationen automatisch CSAT-Umfragen, um zu erfahren, wie zufrieden Ihre Kunden mit dem Service sind. Verfolgen Sie die Entwicklung und erkennen Sie Verbesserungsmöglichkeiten.",
       "DISPLAY_TYPE": {
-        "LABEL": "Display type"
+        "LABEL": "Darstellung"
       },
       "MESSAGE": {
         "LABEL": "Nachricht",
-        "PLACEHOLDER": "Please enter a message to show users with the form"
+        "PLACEHOLDER": "Bitte geben Sie eine Nachricht ein, die mit dem Formular angezeigt wird"
       },
       "BUTTON_TEXT": {
-        "LABEL": "Button text",
-        "PLACEHOLDER": "Please rate us"
+        "LABEL": "Text der Schaltfläche",
+        "PLACEHOLDER": "Bitte bewerten Sie uns"
       },
       "LANGUAGE": {
         "LABEL": "Sprache",
-        "PLACEHOLDER": "Select template language"
+        "PLACEHOLDER": "Sprache der Vorlage auswählen"
       },
       "MESSAGE_PREVIEW": {
-        "LABEL": "Message preview",
+        "LABEL": "Nachrichtenvorschau",
         "TOOLTIP": "This may vary slightly when rendered on WhatsApp's platform."
       },
       "TEMPLATE_STATUS": {
@@ -1594,20 +1594,20 @@
         }
       },
       "SURVEY_RULE": {
-        "LABEL": "Survey rule",
-        "DESCRIPTION_PREFIX": "Send the survey if the conversation",
-        "DESCRIPTION_SUFFIX": "any of the labels",
+        "LABEL": "Umfrageregel",
+        "DESCRIPTION_PREFIX": "Umfrage senden, wenn die Konversation",
+        "DESCRIPTION_SUFFIX": "eines dieser Labels",
         "OPERATOR": {
           "CONTAINS": "enthält",
           "DOES_NOT_CONTAINS": "beinhaltet nicht"
         },
-        "SELECT_PLACEHOLDER": "select labels"
+        "SELECT_PLACEHOLDER": "Labels auswählen"
       },
-      "NOTE": "Note: CSAT surveys are sent only once per conversation",
+      "NOTE": "Hinweis: CSAT-Umfragen werden je Konversation nur einmal gesendet",
       "WHATSAPP_NOTE": "Note: When you save, the system creates a dedicated CSAT template in WhatsApp (used to capture rating and feedback in reports) and submits it as Utility for approval. Meta may still classify it as Marketing based on content. After approval, surveys are sent only once per conversation as per the survey rule.",
       "API": {
-        "SUCCESS_MESSAGE": "CSAT settings updated successfully",
-        "ERROR_MESSAGE": "We couldn't update CSAT settings. Please try again later."
+        "SUCCESS_MESSAGE": "CSAT-Einstellungen erfolgreich aktualisiert",
+        "ERROR_MESSAGE": "Die CSAT-Einstellungen konnten nicht aktualisiert werden. Bitte versuchen Sie es später erneut."
       }
     },
     "BUSINESS_HOURS": {
@@ -1622,7 +1622,7 @@
       "DAY": {
         "DAY": "Tag",
         "AVAILABILITY": "Verfügbarkeit",
-        "HOURS": "Hours",
+        "HOURS": "Stunden",
         "ENABLE": "Verfügbarkeit für diesen Tag aktivieren",
         "UNAVAILABLE": "Nicht verfügbar",
         "VALIDATION_ERROR": "Die Startzeit sollte vor der Schließzeit liegen.",
@@ -1633,7 +1633,7 @@
     "IMAP": {
       "TITLE": "IMAP",
       "SUBTITLE": "Setzen Sie Ihre IMAP-Daten",
-      "NOTE_TEXT": "Configure IMAP to receive emails directly from your mailbox. Leave it disabled if you use email forwarding.",
+      "NOTE_TEXT": "Richten Sie IMAP ein, um E-Mails direkt aus Ihrem Postfach zu empfangen. Lassen Sie es deaktiviert, wenn Sie E-Mails weiterleiten.",
       "UPDATE": "IMAP-Einstellungen aktualisieren",
       "TOGGLE_AVAILABILITY": "IMAP-Konfiguration für diesen Posteingang aktivieren",
       "TOGGLE_HELP": "Wenn IMAP aktiviert ist, kann der Benutzer E-Mails empfangen",
@@ -1732,12 +1732,12 @@
           "IN_A_DAY": "Innerhalb eines Tages"
         },
         "WIDGET_COLOR_LABEL": "Widget Farbe",
-        "WIDGET_BUBBLE": "Bubble",
+        "WIDGET_BUBBLE": "Blase",
         "WIDGET_BUBBLE_POSITION_LABEL": "Position:",
         "WIDGET_BUBBLE_TYPE_LABEL": "Typ:",
         "WIDGET_BUBBLE_LAUNCHER_TITLE": {
           "DEFAULT": "Chatten Sie mit uns",
-          "LABEL": "Launcher Title",
+          "LABEL": "Titel der Schaltfläche",
           "PLACE_HOLDER": "Chatten Sie mit uns"
         },
         "UPDATE": {
@@ -1749,7 +1749,7 @@
         },
         "WIDGET_VIEW_OPTION": {
           "PREVIEW": "Vorschau",
-          "SCRIPT": "Script"
+          "SCRIPT": "Skript"
         },
         "WIDGET_BUBBLE_POSITION": {
           "LEFT": "Links",
@@ -1762,7 +1762,7 @@
       },
       "WIDGET_SCREEN": {
         "DEFAULT": "Standard",
-        "CHAT": "Chat mode"
+        "CHAT": "Chat-Modus"
       },
       "REPLY_TIME": {
         "IN_A_FEW_MINUTES": "Wir antworten üblicherweise innerhalb weniger Minuten",
@@ -1787,15 +1787,15 @@
     "EMAIL_PROVIDERS": {
       "MICROSOFT": {
         "TITLE": "Microsoft",
-        "DESCRIPTION": "Connect with Microsoft"
+        "DESCRIPTION": "Mit Microsoft verbinden"
       },
       "GOOGLE": {
         "TITLE": "Google",
-        "DESCRIPTION": "Connect with Google"
+        "DESCRIPTION": "Mit Google verbinden"
       },
       "OTHER_PROVIDERS": {
         "TITLE": "Andere Anbieter",
-        "DESCRIPTION": "Connect with Other Providers"
+        "DESCRIPTION": "Mit anderen Anbietern verbinden"
       }
     },
     "CHANNELS": {

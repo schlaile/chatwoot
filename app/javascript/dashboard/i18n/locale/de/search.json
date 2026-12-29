@@ -1,7 +1,7 @@
 {
   "SEARCH": {
     "TABS": {
-      "ALL": "All results",
+      "ALL": "Alle Ergebnisse",
       "CONTACTS": "Kontakte",
       "CONVERSATIONS": "Gespräche",
       "MESSAGES": "Nachrichten",
@@ -13,56 +13,56 @@
       "MESSAGES": "Nachrichten",
       "ARTICLES": "Artikel"
     },
-    "VIEW_MORE": "View more",
-    "LOAD_MORE": "Load more",
+    "VIEW_MORE": "Mehr anzeigen",
+    "LOAD_MORE": "Mehr laden",
     "SEARCHING_DATA": "Suchen",
     "LOADING_DATA": "Wird geladen",
     "EMPTY_STATE": "Keine {item} für Abfrage '{query} ' gefunden",
     "EMPTY_STATE_FULL": "Kein Ergebnis für Abfrage '{query} ' gefunden",
     "PLACEHOLDER_KEYBINDING": "/fokussieren",
     "INPUT_PLACEHOLDER": "Search messages, contacts or conversations",
-    "RECENT_SEARCHES": "Recent searches",
+    "RECENT_SEARCHES": "Letzte Suchen",
     "CLEAR_ALL": "Alle löschen",
-    "MOST_RECENT": "Most recent",
+    "MOST_RECENT": "Neueste",
     "EMPTY_STATE_DEFAULT": "Search by conversation id, email, phone number, messages for better search results.",
     "BOT_LABEL": "Bot",
     "READ_MORE": "Mehr erfahren",
-    "READ_LESS": "Read less",
+    "READ_LESS": "Weniger anzeigen",
     "WROTE": "schrieb:",
     "FROM": "Von",
     "EMAIL": "E-Mail",
     "EMAIL_SUBJECT": "Betreff",
-    "PRIVATE": "Private note",
-    "TRANSCRIPT": "Transcript",
+    "PRIVATE": "Private Notiz",
+    "TRANSCRIPT": "Transkript",
     "CREATED_AT": "erstellt am {time}",
-    "UPDATED_AT": "updated {time}",
+    "UPDATED_AT": "aktualisiert {time}",
     "SORT_BY": {
-      "RELEVANCE": "Relevance"
+      "RELEVANCE": "Relevanz"
     },
     "DATE_RANGE": {
       "LAST_7_DAYS": "Letzte 7 Tage",
       "LAST_30_DAYS": "Letzte 30 Tage",
       "LAST_60_DAYS": "Letzten 60 Tage",
       "LAST_90_DAYS": "Letzten 90 Tage",
-      "CUSTOM_RANGE": "Custom range:",
-      "CREATED_BETWEEN": "Created between",
+      "CUSTOM_RANGE": "Eigener Zeitraum:",
+      "CREATED_BETWEEN": "Erstellt zwischen",
       "AND": "und",
       "APPLY": "Übernehmen",
-      "BEFORE_DATE": "Before {date}",
-      "AFTER_DATE": "After {date}",
-      "TIME_RANGE": "Filter by time",
+      "BEFORE_DATE": "Vor {date}",
+      "AFTER_DATE": "Nach {date}",
+      "TIME_RANGE": "Nach Zeit filtern",
       "CLEAR_FILTER": "Filter löschen"
     },
     "FILTERS": {
-      "FILTER_MESSAGE": "Filter messages by:",
+      "FILTER_MESSAGE": "Nachrichten filtern nach:",
       "FROM": "Absender",
       "IN": "Posteingang",
       "AGENTS": "Agenten",
       "CONTACTS": "Kontakte",
       "INBOXES": "Posteingänge",
       "NO_AGENTS": "Keine Agenten gefunden",
-      "NO_CONTACTS": "Start by searching to see results",
-      "NO_INBOXES": "No inboxes found"
+      "NO_CONTACTS": "Suchen Sie, um Ergebnisse zu sehen",
+      "NO_INBOXES": "Keine Posteingänge gefunden"
     }
   }
 }

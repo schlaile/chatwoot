@@ -3,7 +3,7 @@
     "TITLE": "Melden Sie sich bei Chatwoot an",
     "EMAIL": {
       "LABEL": "E-Mail",
-      "PLACEHOLDER": "example{'@'}companyname.com",
+      "PLACEHOLDER": "beispiel{'@'}firmenname.de",
       "ERROR": "Bitte geben Sie eine gültige E-Mail-Adresse ein"
     },
     "PASSWORD": {
@@ -20,7 +20,7 @@
       "BUSINESS_ACCOUNTS_ONLY": "Du kannst mit einer privaten E-Mail-Adresse kein neues Konto erstellen. Bitte registriere dich mit deiner geschäftlichen E-Mail-Adresse.",
       "NO_ACCOUNT_FOUND": "Wir konnten kein Konto für Ihre E-Mail-Adresse finden.",
       "SHOPIFY_INSTALLATION_FAILED": "We couldn't complete your Shopify installation. Please restart installation from Shopify.",
-      "SIGN_IN_FAILED": "We couldn't complete your sign in. Please try again."
+      "SIGN_IN_FAILED": "Die Anmeldung konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut."
     },
     "FORGOT_PASSWORD": "Haben Sie Ihr Passwort vergessen?",
     "CREATE_NEW_ACCOUNT": "Neuen Account erstellen",

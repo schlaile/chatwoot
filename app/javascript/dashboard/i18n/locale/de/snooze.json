@@ -2,16 +2,16 @@
   "SNOOZE_PARSER": {
     "UNITS": {
       "MINUTE": "Minute",
-      "MINUTES": "minutes",
+      "MINUTES": "Minuten",
       "HOUR": "Stunde",
       "HOURS": "Stunden",
       "DAY": "Tag",
-      "DAYS": "days",
-      "WEEK": "tag",
+      "DAYS": "Tage",
+      "WEEK": "Woche",
       "WEEKS": "Wochen",
-      "MONTH": "woche",
+      "MONTH": "Monat",
       "MONTHS": "Monate",
-      "YEAR": "monat",
+      "YEAR": "Jahr",
       "YEARS": "Jahre"
     },
     "HALF": "halb",
@@ -66,7 +66,7 @@
     },
     "OF": "von",
     "AFTER": "nach",
-    "WEEK": "tag",
+    "WEEK": "Woche",
     "DAY": "Tag"
   }
 }
