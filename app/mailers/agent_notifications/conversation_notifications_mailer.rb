@@ -91,7 +91,7 @@ class AgentNotifications::ConversationNotificationsMailer < ApplicationMailer
     I18n.t(TRANSLATIONS_KEY).merge(
       greeting: I18n.t("#{TRANSLATIONS_KEY}.greeting", name: @agent.available_name),
       conversation_creation_after_id: I18n.t(
-        "#{TRANSLATIONS_KEY}.conversation_creation_after_id", inbox_name: @conversation.inbox&.sanitized_name
+        "#{TRANSLATIONS_KEY}.conversation_creation_after_id", inbox_name: @conversation.inbox&.name
       )
     ).merge(sla_notification_translations).stringify_keys
   end
@@ -105,7 +105,7 @@ class AgentNotifications::ConversationNotificationsMailer < ApplicationMailer
   def sla_interpolation
     {
       conversation_id: @conversation.display_id,
-      inbox_name: @conversation.inbox&.sanitized_name,
+      inbox_name: @conversation.inbox&.name,
       policy_name: @sla_policy&.name
     }
   end

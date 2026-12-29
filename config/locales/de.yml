@@ -19,10 +19,59 @@
 de:
   mailers:
     data_export:
-      subject: "Your %{type} export is ready"
+      subject: "Ihr Export ist fertig: %{type}"
       types:
-        contacts: kontakt
-        conversations: konversation
+        contacts: Kontakte
+        conversations: Unterhaltungen
+    layout:
+      sent_by: 'Diese E-Mail wurde gesendet von'
+      notification_reason: 'Sie erhalten diese E-Mail, weil Benachrichtigungen für Ihr Konto aktiviert sind.'
+      manage_notification_preferences: 'Benachrichtigungseinstellungen verwalten'
+    agent_notifications:
+      greeting: 'Hallo %{name},'
+      assigned_new_message: 'Sie haben eine neue Nachricht in einer Ihnen zugewiesenen Unterhaltung erhalten.'
+      participating_new_message: 'Sie haben eine neue Nachricht in einer Unterhaltung erhalten, an der Sie beteiligt sind.'
+      open_conversation: 'Unterhaltung öffnen'
+      conversation_creation_before_id: 'Eine neue Unterhaltung'
+      conversation_creation_after_id: 'wurde in %{inbox_name} erstellt.'
+      wrote: 'schrieb:'
+      conversation_assigned: 'Ihnen wurde eine neue Unterhaltung zugewiesen.'
+      you: 'Sie'
+      attachment: 'Anhang'
+      view_attachment: 'Anhang ansehen'
+      mentioned: 'Sie wurden in einer Unterhaltung erwähnt.'
+      previous_messages: 'Vorherige Nachrichten:'
+      view_message: 'Nachricht anzeigen'
+      sla_missed_first_response: 'Die Unterhaltung #%{conversation_id} in %{inbox_name} hat unter der SLA-Richtlinie %{policy_name} das Ziel für die erste Antwort verfehlt.'
+      sla_missed_next_response: 'Die Unterhaltung #%{conversation_id} in %{inbox_name} hat unter der SLA-Richtlinie %{policy_name} das Ziel für die nächste Antwort verfehlt.'
+      sla_missed_resolution: 'Die Unterhaltung #%{conversation_id} in %{inbox_name} hat unter der SLA-Richtlinie %{policy_name} das Ziel für die Lösungszeit verfehlt.'
+      address_immediately: 'Bitte kümmern Sie sich umgehend darum.'
+    subjects:
+      agent_notifications:
+        conversation_creation: '%{agent_name}, eine neue Unterhaltung [ID – %{conversation_id}] wurde in %{inbox_name} erstellt.'
+        conversation_assignment: '%{agent_name}, dir wurde eine neue Unterhaltung [ID – %{conversation_id}] zugewiesen.'
+        conversation_mention: '%{agent_name}, du wurdest in Unterhaltung [ID – %{conversation_id}] erwähnt.'
+        assigned_conversation_new_message: '%{agent_name}, neue Nachricht in deiner zugewiesenen Unterhaltung [ID – %{conversation_id}].'
+        participating_conversation_new_message: '%{agent_name}, neue Nachricht in einer Unterhaltung, an der du beteiligt bist [ID – %{conversation_id}].'
+      team_notifications:
+        automation_rule: 'Diese E-Mail wurde durch eine Automatisierungsregel ausgelöst.'
+      channel_notifications:
+        facebook_disconnect: 'Die Verbindung zu deiner Facebook-Seite ist abgelaufen'
+        instagram_disconnect: 'Die Instagram-Verbindung ist abgelaufen'
+        tiktok_disconnect: 'Die TikTok-Verbindung ist abgelaufen'
+        whatsapp_disconnect: 'Die WhatsApp-Verbindung ist abgelaufen'
+        email_disconnect: 'Dein E-Mail-Postfach wurde getrennt. Bitte aktualisiere die SMTP-/IMAP-Zugangsdaten.'
+      integration_notifications:
+        slack_disconnect: 'Die Slack-Integration ist abgelaufen'
+        dialogflow_disconnect: 'Die Dialogflow-Integration wurde getrennt'
+        openai_disconnect: 'Die OpenAI-Integration wurde getrennt'
+      account_notifications:
+        account_deletion_user_initiated: 'Die Löschung deines Chatwoot-Kontos wurde geplant'
+        account_deletion_for_inactivity: 'Dein Chatwoot-Konto wird wegen Inaktivität zur Löschung vorgemerkt'
+        contact_import_complete: 'Kontaktimport abgeschlossen'
+        contact_import_failed: 'Kontaktimport fehlgeschlagen'
+        contact_export_complete: 'Die Exportdatei deiner Kontakte steht zum Herunterladen bereit.'
+        automation_rule_disabled: 'Automatisierungsregel wegen Validierungsfehlern deaktiviert.'
   instagram:
     no_accounts: 'No Instagram accounts were shared. Connect again and select an Instagram professional account.'
     connection_expired: 'This Instagram connection has expired. Please start again.'
@@ -1263,53 +1312,3 @@ de:
         test_email:
           queued: 'Test email on its way to %{email}. Ask the user to check their inbox and spam folder.'
           subject: 'Test email from %{brand_name} support'
-  mailers:
-    layout:
-      sent_by: 'Diese E-Mail wurde gesendet von'
-      notification_reason: 'Sie erhalten diese E-Mail, weil Benachrichtigungen für Ihr Konto aktiviert sind.'
-      manage_notification_preferences: 'Benachrichtigungseinstellungen verwalten'
-    agent_notifications:
-      greeting: 'Hallo %{name},'
-      assigned_new_message: 'Sie haben eine neue Nachricht in einer Ihnen zugewiesenen Unterhaltung erhalten.'
-      participating_new_message: 'Sie haben eine neue Nachricht in einer Unterhaltung erhalten, an der Sie beteiligt sind.'
-      open_conversation: 'Unterhaltung öffnen'
-      conversation_creation_before_id: 'Eine neue Unterhaltung'
-      conversation_creation_after_id: 'wurde in %{inbox_name} erstellt.'
-      wrote: 'schrieb:'
-      conversation_assigned: 'Ihnen wurde eine neue Unterhaltung zugewiesen.'
-      you: 'Sie'
-      attachment: 'Anhang'
-      view_attachment: 'Anhang ansehen'
-      mentioned: 'Sie wurden in einer Unterhaltung erwähnt.'
-      previous_messages: 'Vorherige Nachrichten:'
-      view_message: 'Nachricht anzeigen'
-      sla_missed_first_response: 'Die Unterhaltung #%{conversation_id} in %{inbox_name} hat unter der SLA-Richtlinie %{policy_name} das Ziel für die erste Antwort verfehlt.'
-      sla_missed_next_response: 'Die Unterhaltung #%{conversation_id} in %{inbox_name} hat unter der SLA-Richtlinie %{policy_name} das Ziel für die nächste Antwort verfehlt.'
-      sla_missed_resolution: 'Die Unterhaltung #%{conversation_id} in %{inbox_name} hat unter der SLA-Richtlinie %{policy_name} das Ziel für die Lösungszeit verfehlt.'
-      address_immediately: 'Bitte kümmern Sie sich umgehend darum.'
-    subjects:
-      agent_notifications:
-        conversation_creation: '%{agent_name}, eine neue Unterhaltung [ID – %{conversation_id}] wurde in %{inbox_name} erstellt.'
-        conversation_assignment: '%{agent_name}, dir wurde eine neue Unterhaltung [ID – %{conversation_id}] zugewiesen.'
-        conversation_mention: '%{agent_name}, du wurdest in Unterhaltung [ID – %{conversation_id}] erwähnt.'
-        assigned_conversation_new_message: '%{agent_name}, neue Nachricht in deiner zugewiesenen Unterhaltung [ID – %{conversation_id}].'
-        participating_conversation_new_message: '%{agent_name}, neue Nachricht in einer Unterhaltung, an der du beteiligt bist [ID – %{conversation_id}].'
-      team_notifications:
-        automation_rule: 'Diese E-Mail wurde durch eine Automatisierungsregel ausgelöst.'
-      channel_notifications:
-        facebook_disconnect: 'Die Verbindung zu deiner Facebook-Seite ist abgelaufen'
-        instagram_disconnect: 'Die Instagram-Verbindung ist abgelaufen'
-        tiktok_disconnect: 'Die TikTok-Verbindung ist abgelaufen'
-        whatsapp_disconnect: 'Die WhatsApp-Verbindung ist abgelaufen'
-        email_disconnect: 'Dein E-Mail-Postfach wurde getrennt. Bitte aktualisiere die SMTP-/IMAP-Zugangsdaten.'
-      integration_notifications:
-        slack_disconnect: 'Die Slack-Integration ist abgelaufen'
-        dialogflow_disconnect: 'Die Dialogflow-Integration wurde getrennt'
-        openai_disconnect: 'Die OpenAI-Integration wurde getrennt'
-      account_notifications:
-        account_deletion_user_initiated: 'Die Löschung deines Chatwoot-Kontos wurde geplant'
-        account_deletion_for_inactivity: 'Dein Chatwoot-Konto wird wegen Inaktivität zur Löschung vorgemerkt'
-        contact_import_complete: 'Kontaktimport abgeschlossen'
-        contact_import_failed: 'Kontaktimport fehlgeschlagen'
-        contact_export_complete: 'Die Exportdatei deiner Kontakte steht zum Herunterladen bereit.'
-        automation_rule_disabled: 'Automatisierungsregel wegen Validierungsfehlern deaktiviert.'
